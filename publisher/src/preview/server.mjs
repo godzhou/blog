@@ -1,4 +1,5 @@
 import { createServer } from 'node:http';
+import { exec } from 'node:child_process';
 import path from 'node:path';
 import { parsePost, listPosts } from '../core/parse.mjs';
 import { buildAll } from '../adapters/index.mjs';
@@ -225,11 +226,29 @@ const server = createServer(async (req, res) => {
   }
 });
 
+/** 用系统默认浏览器打开，失败也不影响服务运行 */
+function openBrowser(url) {
+  if (process.env.NO_OPEN === '1') return;
+  const command =
+    process.platform === 'win32'
+      ? `start "" "${url}"`
+      : process.platform === 'darwin'
+        ? `open "${url}"`
+        : `xdg-open "${url}"`;
+  exec(command, () => {
+    /* 打不开就算了，地址已经打印在下面 */
+  });
+}
+
 server.listen(PORT, () => {
+  const url = `http://localhost:${PORT}`;
   console.log('');
-  console.log(`  发布预览  http://localhost:${PORT}`);
+  console.log(`  发布预览  ${url}`);
   console.log(`  文章目录  ${path.resolve(SOURCE)}`);
   console.log('');
   console.log('  左侧切文章和平台，右侧检查排版，复制按钮直接复制成品。');
+  console.log('  改完 Markdown 刷新页面即可，不用重启。');
+  console.log('  停止服务：Ctrl + C');
   console.log('');
+  openBrowser(url);
 });

@@ -39,6 +39,47 @@ npm run build -- ../content/posts --out dist
 PUB_SOURCE=/path/to/posts npm run preview
 ```
 
+## 日常怎么用
+
+先说清楚：**这不是编辑器，没有写作界面**。写作还是在你原来的编辑器里（VS Code、Typora、Obsidian 都行），这个工具负责写完之后的三步。
+
+一次完整的循环：
+
+1. 在编辑器里写完，保存成 `.md`，放进文章目录
+2. 启动预览（双击 `start.cmd`，浏览器自动打开）
+3. 左侧切平台，检查排版，点「复制」
+4. 粘到平台编辑器，点发布
+
+**预览页开着不用关**。改完 Markdown 直接刷新浏览器，服务每次请求都重新读文件，不用重启也不用重新 build。
+
+### 双击启动（Windows）
+
+| 双击 | 作用 |
+| --- | --- |
+| `start.cmd` | 启动预览服务并自动打开浏览器 |
+| `build.cmd` | 生成所有平台产物，然后打开 `out/` 目录 |
+
+第一次双击会自动装依赖（一两分钟），之后就是秒开。窗口关掉服务就停了，要停止按 `Ctrl + C`。
+
+### 命令行（macOS / Linux / 习惯终端）
+
+```bash
+npm run preview    # 起预览，默认开浏览器
+npm run build      # 只生成产物，不起服务
+NO_OPEN=1 npm run preview   # 不想自动开浏览器时
+```
+
+### 文章放哪
+
+默认读 `../content/posts`。三种改法，按需要选：
+
+```bash
+PUB_SOURCE=D:/notes/blog npm run preview     # 环境变量，最灵活
+npm run preview -- ../my-notes               # 命令行传参
+```
+
+如果你用 Obsidian，直接让 `PUB_SOURCE` 指向 vault 里的笔记目录，不用把文件复制出来。工具只需要 `title`、`tags`、`draft` 这几个 frontmatter 字段，缺了会用文件名兜底，不会报错。
+
 ## 产物长什么样
 
 每篇文章生成一个目录：

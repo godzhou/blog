@@ -1,0 +1,16 @@
+{
+  "name": "publisher",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "把本地 Markdown 文章转换成掘金 / 知乎 / CSDN 可直接粘贴的版本",
+  "scripts": {
+    "list": "node src/cli.mjs list",
+    "build": "node src/cli.mjs build",
+    "preview": "node src/preview/server.mjs"
+  },
+  "dependencies": {
+    "gray-matter": "^4.0.3",
+    "markdown-it": "^14.1.0"
+  }
+}

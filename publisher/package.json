@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "type": "module",
-  "description": "把本地 Markdown 文章转换成掘金 / 知乎 / CSDN 可直接粘贴的版本",
+  "description": "本地写作工作台：Markdown 编辑 + 掘金 / 知乎 / CSDN 三平台实时预览与一键复制",
   "scripts": {
     "list": "node src/cli.mjs list",
     "build": "node src/cli.mjs build",

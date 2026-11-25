@@ -1,0 +1,76 @@
+---
+import { render } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getPublishedPosts, excerpt, formatDate } from '../../utils/posts';
+
+export async function getStaticPaths() {
+  const posts = await getPublishedPosts();
+  return posts.map((post) => ({ params: { id: post.id }, props: { post } }));
+}
+
+const { post } = Astro.props;
+const { Content } = await render(post);
+
+const all = await getPublishedPosts();
+const position = all.findIndex((item) => item.id === post.id);
+const older = position >= 0 && position < all.length - 1 ? all[position + 1] : null;
+const newer = position > 0 ? all[position - 1] : null;
+
+const description = excerpt(post, 150);
+---
+
+<BaseLayout
+  title={post.data.title}
+  description={description}
+  type="article"
+  publishedTime={post.data.date}
+>
+  <article>
+    <header class="article-header">
+      <h1 class="article-title">{post.data.title}</h1>
+      <div class="article-meta">
+        <time datetime={post.data.date.toISOString()}>{formatDate(post.data.date)}</time>
+        {
+          post.data.updated && (
+            <span>更新于 {formatDate(post.data.updated)}</span>
+          )
+        }
+        {
+          post.data.tags.length > 0 && (
+            <>
+              <span aria-hidden="true">·</span>
+              {post.data.tags.map((tag) => (
+                <a class="tag-pill" href={`/tags/${tag}/`}>{tag}</a>
+              ))}
+            </>
+          )
+        }
+      </div>
+    </header>
+
+    <div class="prose">
+      <Content />
+    </div>
+  </article>
+
+  {(older || newer) && (
+    <nav class="post-nav" aria-label="上下篇">
+      {older ? (
+        <a href={`/posts/${older.id}/`}>
+          <span>← 更早</span>
+          {older.data.title}
+        </a>
+      ) : (
+        <span />
+      )}
+      {newer ? (
+        <a class="next" href={`/posts/${newer.id}/`}>
+          <span>更近 →</span>
+          {newer.data.title}
+        </a>
+      ) : (
+        <span />
+      )}
+    </nav>
+  )}
+</BaseLayout>

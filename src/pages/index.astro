@@ -1,0 +1,39 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PostItem from '../components/PostItem.astro';
+import { SITE } from '../consts';
+import { getPublishedPosts, excerpt } from '../utils/posts';
+
+const posts = await getPublishedPosts();
+const tagCount = new Set(posts.flatMap((p) => p.data.tags)).size;
+---
+
+<BaseLayout>
+  <section class="hero">
+    <h1>{SITE.description}</h1>
+  </section>
+
+  <p class="section-label">文章 · {posts.length}</p>
+
+  {
+    posts.length === 0 ? (
+      <p class="empty">
+        还没有文章。运行 <code>npm run new</code> 建第一篇。
+      </p>
+    ) : (
+      <ul class="post-list">
+        {posts.map((post) => (
+          <PostItem post={post} excerpt={excerpt(post)} />
+        ))}
+      </ul>
+    )
+  }
+
+  {
+    tagCount > 0 && (
+      <p style="margin-top: 32px; font-size: 0.875rem;">
+        <a href="/tags" style="color: var(--muted);">按标签浏览 ({tagCount}) →</a>
+      </p>
+    )
+  }
+</BaseLayout>

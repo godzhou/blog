@@ -1,0 +1,14 @@
+---
+import { SITE } from '../consts';
+
+const year = new Date().getFullYear();
+---
+
+<footer class="site-footer wrap">
+  <span>© {year} {SITE.author}</span>
+  <span>
+    <a href="/rss.xml">RSS</a>
+    <span aria-hidden="true"> · </span>
+    <a href="/sitemap.xml">Sitemap</a>
+  </span>
+</footer>

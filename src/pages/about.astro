@@ -1,0 +1,26 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { SITE } from '../consts';
+---
+
+<BaseLayout title="关于" description={`关于 ${SITE.title}`}>
+  <h1 class="page-title">关于</h1>
+
+  <div class="prose" style="margin-top: 32px;">
+    <p>{SITE.description}</p>
+
+    <h2>关于我</h2>
+    <p>这里写你是谁、在做什么、为什么开这个博客。—— 打开 <code>src/pages/about.astro</code> 直接改这段。</p>
+
+    <h2>关于这个站</h2>
+    <ul>
+      <li>用 <a href="https://astro.build" target="_blank" rel="noopener">Astro</a> 构建，输出纯静态 HTML</li>
+      <li>文章是 <code>content/posts/</code> 下的 Markdown 文件，没有数据库、没有后台</li>
+      <li>写作流程：<code>npm run new</code> 建稿 → 写 → <code>npm run publish</code> 发布</li>
+      <li>部署：git push 之后自动构建上线</li>
+    </ul>
+
+    <h2>联系</h2>
+    <p>邮箱 / 社交账号写在这里。</p>
+  </div>
+</BaseLayout>

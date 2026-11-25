@@ -1,0 +1,15 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+
+  // Cloudflare Pages 项目名。
+  // 必须和 Cloudflare 控制台里的项目名完全一致；如果你在 Dashboard 里
+  // 已经建了别的名字，改这里去对齐，否则部署会失败或新建一个项目。
+  // 只能用字母、数字、短横线。
+  "name": "blog",
+
+  // 构建输出目录，与 astro 的 outDir 保持一致
+  "pages_build_output_dir": "./dist",
+
+  // 决定使用哪个版本的 Workers 运行时（静态站用不到，但字段必填）
+  "compatibility_date": "2026-11-25"
+}

@@ -1,0 +1,34 @@
+---
+import { SITE } from '../../consts';
+
+interface Post {
+  id: string;
+  data: {
+    title: string;
+    date: Date;
+  };
+}
+
+interface Props {
+  post: Post;
+  excerpt?: string;
+}
+
+const { post, excerpt } = Astro.props;
+const href = `/posts/${post.id}/`;
+const year = post.data.date.getFullYear();
+const month = post.data.date.getMonth() + 1;
+const day = post.data.date.getDate();
+---
+
+<li>
+  <a class="post-item" href={href}>
+    <h2>{post.data.title}</h2>
+    <div class="post-meta">
+      <time datetime={post.data.date.toISOString()}>
+        {year}年{month}月{day}日
+      </time>
+    </div>
+    {excerpt && <p class="post-excerpt">{excerpt}</p>}
+  </a>
+</li>

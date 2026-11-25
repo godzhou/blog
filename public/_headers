@@ -1,0 +1,25 @@
+# Cloudflare Pages 响应头配置
+# 语法：路径行 + 缩进两格的「名称: 值」，同一路径可以写多条
+# 更多规则见 https://developers.cloudflare.com/pages/configuration/headers/
+
+/*
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: SAMEORIGIN
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: geolocation=(), microphone=(), camera=()
+
+# Astro 产出的静态资源文件名带内容哈希，内容一变文件名就变，
+# 所以可以放心让浏览器和 CDN 缓存一年。
+/_astro/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# 图片等静态资源同样可以长缓存（前提是文件名不改）
+/images/*
+  Cache-Control: public, max-age=604800
+
+# 订阅源和站点地图变化不频繁，缓存一小时就够
+/rss.xml
+  Cache-Control: public, max-age=3600
+
+/sitemap.xml
+  Cache-Control: public, max-age=3600

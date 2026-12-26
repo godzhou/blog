@@ -4,7 +4,7 @@
  *
  *   node scripts/webmd.mjs <文章.md> [--slug dsh-notes] [--out xxx.md]
  *                          [--scale 3] [--ref main] [--user u] [--repo r]
- *                          [--cdn https://cdn.jsdelivr.net/gh/u/r@main/public]
+ *                          [--cdn https://gcore.jsdelivr.net/gh/u/r@main/public]
  *
  * 做三件事：
  *   1. 扫描正文里的本地图片（Markdown 的 ![]() 与 HTML 的 <img src>）
@@ -75,7 +75,7 @@ const HELP = `
   --scale <n>     SVG 渲染倍数，默认 3（720 宽的图导出 2160px）
   --ref <ref>     jsDelivr 引用的分支 / tag，默认当前 git 分支
   --user/--repo   覆盖从 git remote 自动识别的 GitHub 用户名 / 仓库名
-  --cdn <前缀>    覆盖 CDN 前缀，默认 https://cdn.jsdelivr.net/gh/<user>/<repo>@<ref>/public
+  --cdn <前缀>    覆盖 CDN 前缀，默认 https://gcore.jsdelivr.net/gh/<user>/<repo>@<ref>/public
 
 说明：
   · 只处理本地图片；已经是 http(s):// 或 data: 的引用保持原样
@@ -339,7 +339,7 @@ if (!opts.cdn && (!user || !repo)) {
   fail('没能从 git remote 识别出 GitHub 仓库，请补 --user <用户名> --repo <仓库名>，或直接用 --cdn <前缀> 指定图片地址前缀');
 }
 const ref = opts.ref || git(['rev-parse', '--abbrev-ref', 'HEAD']) || 'main';
-const cdnBase = (opts.cdn || `https://cdn.jsdelivr.net/gh/${user}/${repo}@${ref}/public`).replace(/\/+$/, '');
+const cdnBase = (opts.cdn || `https://gcore.jsdelivr.net/gh/${user}/${repo}@${ref}/public`).replace(/\/+$/, '');
 
 const slug = opts.slug || deriveSlug(inputAbs);
 if (!slug) fail('文件名推不出纯英文的目录名，请用 --slug <英文短名> 指定（例如 --slug dsh-notes）');

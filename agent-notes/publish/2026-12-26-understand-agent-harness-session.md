@@ -29,7 +29,7 @@ draft: true
 
 但裸的大模型（LLM）只有「大脑」：会推理、会写代码、看得懂报错；没有手脚，也没有「一直干下去」的机制。把它套成 Agent 的那一层，通常叫 Harness（原意是马具——套在马上、让它能拉车的装备）。它负责：给什么指令、开哪些工具、跑不跑循环、出错怎么办、什么时候停。
 
-![图 1 Agent = LLM + Harness](https://cdn.jsdelivr.net/gh/godzhou/blog@main/public/images/agent-notes/fig1-agent-llm-harness.png)
+![图 1 Agent = LLM + Harness](https://gcore.jsdelivr.net/gh/godzhou/blog@main/public/images/agent-notes/fig1-agent-llm-harness.png)
 
 图：Agent = LLM + Harness
 
@@ -50,7 +50,7 @@ draft: true
 | 会不会变 | 研发可以改 | 创建时固化当时的配置快照，之后改配置只影响新会话 |
 | 打个比方 | 类（class） | 对象（object） |
 
-![图 2 Agent 是「模板」，Session 是「实例」](https://cdn.jsdelivr.net/gh/godzhou/blog@main/public/images/agent-notes/fig2-agent-template-session-instance.png)
+![图 2 Agent 是「模板」，Session 是「实例」](https://gcore.jsdelivr.net/gh/godzhou/blog@main/public/images/agent-notes/fig2-agent-template-session-instance.png)
 
 图：Agent 是模板，Session 是实例
 
@@ -67,7 +67,7 @@ draft: true
 
 先看一份「分层」模型。从上到下，大致是从最固定到最动态：
 
-![图 3 上下文分层加载模型——左边是来源，右边是装载时机](https://cdn.jsdelivr.net/gh/godzhou/blog@main/public/images/agent-notes/fig3-context-layers.png)
+![图 3 上下文分层加载模型——左边是来源，右边是装载时机](https://gcore.jsdelivr.net/gh/godzhou/blog@main/public/images/agent-notes/fig3-context-layers.png)
 
 图：上下文分层加载模型——左边是来源，右边是装载时机
 
@@ -101,7 +101,7 @@ draft: true
 
 层一多容易晕。还可以换个角度：按「这东西归谁、谁改了影响谁」分成五组。
 
-![图 4 五组作用域甘特图——横条是它在上下文里存在的区间](https://cdn.jsdelivr.net/gh/godzhou/blog@main/public/images/agent-notes/fig4-scope-groups-gantt.png)
+![图 4 五组作用域甘特图——横条是它在上下文里存在的区间](https://gcore.jsdelivr.net/gh/godzhou/blog@main/public/images/agent-notes/fig4-scope-groups-gantt.png)
 
 图：五组作用域甘特图——横条是它在上下文里存在的区间
 
@@ -126,7 +126,7 @@ draft: true
 
 ## 五、上下文窗口是怎么被撑大又压回去的
 
-![图 5 上下文窗口的演化：固定层常驻、历史累积、按需块进出、超限后压缩](https://cdn.jsdelivr.net/gh/godzhou/blog@main/public/images/agent-notes/fig5-context-window-evolution.png)
+![图 5 上下文窗口的演化：固定层常驻、历史累积、按需块进出、超限后压缩](https://gcore.jsdelivr.net/gh/godzhou/blog@main/public/images/agent-notes/fig5-context-window-evolution.png)
 
 图：上下文窗口的演化
 

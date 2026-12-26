@@ -61,7 +61,7 @@ npm run webmd -- "dsh-notes/读懂dsh-Cordis插件Skill与Agent的关系.md" --s
 ```
 
 脚本会：把正文里的本地 SVG 用本机 Edge（或 Chrome）无头渲染成 3 倍 PNG（透明圆角底），位图原样复制，统一放进 `public/images/<slug>/`；再生成一份 `<原文件名>.upload.md`，其中所有图片地址换成
-`https://cdn.jsdelivr.net/gh/<user>/<repo>@<分支>/public/images/<slug>/...png`。
+`https://gcore.jsdelivr.net/gh/<user>/<repo>@<分支>/public/images/<slug>/...png`。
 
 然后按脚本打印的 `git add / commit / push` 把图片推上去（约 1 分钟生效），直接上传 `.upload.md` 即可：
 

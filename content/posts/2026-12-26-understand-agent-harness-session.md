@@ -1,7 +1,7 @@
 ---
 title: "读懂 Agent：Harness、Session 与一次对话的上下文"
 date: 2026-12-26T14:30:00+08:00
-description: "Agent = LLM + Harness，Agent 是模板、Session 是实例，上下文是每轮调用前现拼的「快照」——用打比方的方式讲清 Harness、Session，以及一次对话里的上下文从哪来、何时进、冲突时听谁的。"
+description: "Agent = LLM + Harness，Agent 是模板、Session 是实例，上下文是每轮调用前现拼的「快照」——用打比方的方式讲清 Harness、Session 和一次对话里的上下文。"
 tags: ["Agent", "Harness", "Session", "上下文", "LLM"]
 draft: true
 ---

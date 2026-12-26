@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="336" viewBox="0 0 720 336" role="img" aria-label="工具执行的「四道关卡」，和「分人」的工具箱">
+  <defs>
+    <marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#5b6474"/></marker>
+  </defs>
+  <style>
+    text{font-family:"PingFang SC","Microsoft YaHei","Noto Sans SC","Hiragino Sans GB",sans-serif;fill:#1f2430}
+    .title{font-size:18px;font-weight:700;fill:#1a1f2b}
+    .sub{font-size:11px;fill:#6b7280}
+    .sh{font-size:12px;font-weight:700;fill:#2a3140}
+    .gate-no{font-size:10.5px;font-weight:700}
+    .gate-t{font-size:12.5px;font-weight:700}
+    .h{font-size:12.5px;font-weight:700}
+    .b{font-size:9.5px;fill:#2a3140}
+    .s{font-size:10px;fill:#566071}
+    .xs{font-size:9.5px;fill:#566071}
+  </style>
+  <rect x="0" y="0" width="720" height="336" rx="14" fill="#fbfaf7"/>
+
+  <text class="title" x="20" y="30">工具执行的「四道关卡」，和「分人」的工具箱</text>
+  <text class="sub" x="20" y="50">模型说「要用工具」，不等于工具一定真的能跑 —— 中间有四道关卡，每一道插件都能插手</text>
+
+  <!-- 四道关卡 -->
+  <rect x="22" y="62" width="159" height="92" rx="9" fill="#fbf0e6" stroke="#ecd2bb"/>
+  <text class="gate-no" x="34" y="83" fill="#b4531f">① 执行前</text>
+  <text class="gate-t" x="34" y="102" fill="#8a3f16">审批与策略</text>
+  <text class="b" x="34" y="123">放行 · 拒绝 · 问人</text>
+  <text class="b" x="34" y="139">被拒绝，工具根本没跑</text>
+
+  <rect x="193" y="62" width="159" height="92" rx="9" fill="#eef1f9" stroke="#c9d2e8"/>
+  <text class="gate-no" x="205" y="83" fill="#34508f">② 执行</text>
+  <text class="gate-t" x="205" y="102" fill="#2b4278">超时与重试</text>
+  <text class="b" x="205" y="123">套上超时和重试</text>
+  <text class="b" x="205" y="139">然后真正调用</text>
+
+  <rect x="364" y="62" width="159" height="92" rx="9" fill="#eef5ea" stroke="#c9dfc0"/>
+  <text class="gate-no" x="376" y="83" fill="#2f7a45">③ 执行后</text>
+  <text class="gate-t" x="376" y="102" fill="#256338">检查与改写</text>
+  <text class="b" x="376" y="123">检查结果，必要时改写</text>
+  <text class="b" x="376" y="139">成功也能被改成失败</text>
+
+  <rect x="535" y="62" width="159" height="92" rx="9" fill="#f3f4f7" stroke="#d9dce4"/>
+  <text class="gate-no" x="547" y="83" fill="#4b5563">④ 结果</text>
+  <text class="gate-t" x="547" y="102" fill="#374151">只读观察</text>
+  <text class="b" x="547" y="123">记日志、做统计</text>
+  <text class="b" x="547" y="139">只看不改</text>
+
+  <line x1="183" y1="108" x2="191" y2="108" stroke="#5b6474" stroke-width="1.4" marker-end="url(#ak)"/>
+  <line x1="354" y1="108" x2="362" y2="108" stroke="#5b6474" stroke-width="1.4" marker-end="url(#ak)"/>
+  <line x1="525" y1="108" x2="533" y2="108" stroke="#5b6474" stroke-width="1.4" marker-end="url(#ak)"/>
+
+  <text class="s" x="22" y="173">这种「接过接力棒，可以继续往下传、也可以直接拦下或改写」的钩子叫 waterfall（瀑布式钩子），工具执行就是四段这样的钩子串起来的。</text>
+
+  <!-- 工具箱 -->
+  <text class="sh" x="22" y="203">每个会话能看到的工具，是三层叠加出来的</text>
+
+  <rect x="22" y="214" width="146" height="64" rx="9" fill="#eef1f9" stroke="#c9d2e8"/>
+  <text class="h" x="34" y="236" fill="#34508f">① 全局工具</text>
+  <text class="s" x="34" y="255">公共的那些</text>
+
+  <text x="184" y="252" text-anchor="middle" fill="#4b5563" style="font-size:15px">+</text>
+
+  <rect x="200" y="214" width="166" height="64" rx="9" fill="#eef5ea" stroke="#c9dfc0"/>
+  <text class="h" x="212" y="236" fill="#2f7a45">② 组合包层的工具</text>
+  <text class="s" x="212" y="255">这个会话所在组合包</text>
+  <text class="s" x="212" y="268">额外加的</text>
+
+  <line x1="369" y1="246" x2="396" y2="246" stroke="#5b6474" stroke-width="1.4" marker-end="url(#ak)"/>
+
+  <rect x="402" y="214" width="136" height="64" rx="9" fill="#fbf0e6" stroke="#ecd2bb"/>
+  <text class="h" x="414" y="236" fill="#b4531f">③ 访问权限过滤</text>
+  <text class="s" x="414" y="255">只留允许它用的</text>
+
+  <line x1="541" y1="246" x2="568" y2="246" stroke="#5b6474" stroke-width="1.4" marker-end="url(#ak)"/>
+
+  <rect x="574" y="214" width="120" height="64" rx="9" fill="#eef5ea" stroke="#c9dfc0"/>
+  <text class="h" x="586" y="236" fill="#2f7a45" style="font-size:11.5px">这个会话的工具箱</text>
+  <text class="s" x="586" y="255">此刻能看、能用的</text>
+
+  <text class="s" x="22" y="300">所以同一个工具服务可以同时服务多个会话：A 只能读文件，B 还能跑命令 —— 各看各的工具箱，互不影响。</text>
+  <text class="s" x="22" y="317">小细节：这一步能用的工具，是在问模型之前就定好的；中途新加的工具，要到下一步才生效。</text>
+</svg>

@@ -34,3 +34,6 @@ pnpm-debug.log*
 # publisher 的产物与临时截图
 publisher/out/
 publisher/.shots/
+
+# 工作台给图片生成的 .miora 索引旁文件，不是内容
+*.miora

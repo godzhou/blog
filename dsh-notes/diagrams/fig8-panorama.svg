@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="482" viewBox="0 0 720 482" role="img" aria-label="一张全景图：从你说一句话，到活被干完">
+  <defs>
+    <marker id="ap" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#5b3fb0"/></marker>
+    <marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#b4531f"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#2f7a45"/></marker>
+  </defs>
+  <style>
+    text{font-family:"PingFang SC","Microsoft YaHei","Noto Sans SC","Hiragino Sans GB",sans-serif;fill:#1f2430}
+    .title{font-size:18px;font-weight:700;fill:#1a1f2b}
+    .sub{font-size:11px;fill:#6b7280}
+    .h{font-size:12.5px;font-weight:700}
+    .h11{font-size:11px;font-weight:700}
+    .b{font-size:10px;fill:#2a3140}
+    .b95{font-size:9.5px;fill:#2a3140}
+    .s{font-size:10px;fill:#566071}
+    .xs{font-size:9.5px;fill:#566071}
+    .x8{font-size:9px;fill:#566071}
+  </style>
+  <rect x="0" y="0" width="720" height="482" rx="14" fill="#fbfaf7"/>
+
+  <text class="title" x="20" y="30">一张全景图：从你说一句话，到活被干完</text>
+  <text class="sub" x="20" y="50">界面插件 ↔ Host（Cordis 容器）↔ 大模型 / 工作区</text>
+
+  <!-- 用户 -->
+  <rect x="250" y="58" width="220" height="30" rx="15" fill="#f1f2f5" stroke="#cfd3dc"/>
+  <text class="h11" x="360" y="77" text-anchor="middle">用户：在对话框里提要求</text>
+  <line x1="360" y1="88" x2="360" y2="101" stroke="#5b3fb0" stroke-width="1.4" marker-end="url(#ap)"/>
+
+  <!-- 界面 -->
+  <rect x="22" y="104" width="676" height="70" rx="12" fill="#f3effa" stroke="#d9ccef"/>
+  <text class="h" x="38" y="126" fill="#4b3fb0">界面（浏览器 / 桌面窗口）—— 也全是插件拼出来的</text>
+
+  <rect x="38" y="136" width="152" height="26" rx="6" fill="#fbfaff" stroke="#d9ccef"/>
+  <text class="xs" x="114" y="153" text-anchor="middle">聊天窗口</text>
+
+  <rect x="202" y="136" width="152" height="26" rx="6" fill="#fbfaff" stroke="#d9ccef"/>
+  <text class="xs" x="278" y="153" text-anchor="middle">工具卡片 / 审批</text>
+
+  <rect x="366" y="136" width="152" height="26" rx="6" fill="#fbfaff" stroke="#d9ccef"/>
+  <text class="xs" x="442" y="153" text-anchor="middle">设置 / 模型选择</text>
+
+  <rect x="530" y="136" width="152" height="26" rx="6" fill="#fbfaff" stroke="#d9ccef"/>
+  <text class="x8" x="606" y="153" text-anchor="middle">第三方插件面板（Credit Hub）</text>
+
+  <!-- 上下行箭头 -->
+  <line x1="72" y1="174" x2="72" y2="192" stroke="#5b3fb0" stroke-width="1.4" marker-end="url(#ap)"/>
+  <text class="xs" x="80" y="188" fill="#4b3fb0">发消息 / 点审批</text>
+  <line x1="640" y1="194" x2="640" y2="176" stroke="#5b3fb0" stroke-width="1.4" marker-end="url(#ap)"/>
+  <text class="xs" x="632" y="188" text-anchor="end" fill="#4b3fb0">回复 / 流式文字 / 状态</text>
+
+  <!-- Host -->
+  <rect x="22" y="198" width="676" height="190" rx="12" fill="#f4f4f7" stroke="#d5d8e0"/>
+  <text class="h" x="38" y="221" fill="#2a3140">Host 进程 —— 一个 Cordis 容器（插件树）</text>
+  <text class="xs" x="682" y="220" text-anchor="end">dsh-base 打底 + 界面 / 桌面宿主 + 你装的插件</text>
+
+  <!-- 五个插件 -->
+  <rect x="38" y="232" width="120" height="86" rx="8" fill="#fbfbfd" stroke="#c9d2e8"/>
+  <text class="h11" x="48" y="252" fill="#34508f">主循环</text>
+  <text class="b95" x="48" y="271">开一轮、一步步来</text>
+  <text class="b95" x="48" y="288">调模型想 → 让工具做</text>
+
+  <rect x="169" y="232" width="120" height="86" rx="8" fill="#fbfbfd" stroke="#c9dfc0"/>
+  <text class="h11" x="179" y="252" fill="#2f7a45">上下文</text>
+  <text class="b95" x="179" y="271">系统提示词</text>
+  <text class="b95" x="179" y="288">Skill 目录</text>
+  <text class="b95" x="179" y="305">历史消息</text>
+
+  <rect x="300" y="232" width="120" height="86" rx="8" fill="#fbfbfd" stroke="#ecd2bb"/>
+  <text class="h11" x="310" y="252" fill="#b4531f">模型接入</text>
+  <text class="b95" x="310" y="271">统一对接大模型</text>
+  <text class="b95" x="310" y="288">流式拿回复</text>
+
+  <rect x="431" y="232" width="120" height="86" rx="8" fill="#fbfbfd" stroke="#c9dfc0"/>
+  <text class="h11" x="441" y="252" fill="#2f7a45">工具执行</text>
+  <text class="b95" x="441" y="271">读文件 / 跑命令</text>
+  <text class="b95" x="441" y="288">审批 · 沙箱</text>
+
+  <rect x="562" y="232" width="120" height="86" rx="8" fill="#fbfbfd" stroke="#d9dce4"/>
+  <text class="h11" x="572" y="252" fill="#4b5563">会话账本</text>
+  <text class="b95" x="572" y="271">每一步都记账</text>
+  <text class="b95" x="572" y="288">可回放恢复</text>
+
+  <!-- Cordis 内核条 -->
+  <rect x="38" y="328" width="644" height="46" rx="8" fill="#ebe4f8" stroke="#d3c3ee"/>
+  <text class="h" x="50" y="348" fill="#4b3fb0" style="font-size:11.5px">Cordis 内核：注册服务 · 管生命周期 · 分发事件 · 装卸插件</text>
+  <text class="xs" x="670" y="348" text-anchor="end">一切能力都是挂在它上面的插件</text>
+  <text class="xs" x="50" y="364" fill="#6b7280">Context · Service · Fiber · Event · Loader</text>
+
+  <!-- 底部三箭头 -->
+  <line x1="130" y1="388" x2="130" y2="408" stroke="#b4531f" stroke-width="1.4" marker-end="url(#ao)"/>
+  <text class="xs" x="137" y="404" fill="#b4531f">模型调用</text>
+  <line x1="360" y1="388" x2="360" y2="408" stroke="#2f7a45" stroke-width="1.4" marker-end="url(#ag)"/>
+  <text class="xs" x="367" y="404" fill="#2f7a45">执行落盘</text>
+  <line x1="590" y1="388" x2="590" y2="408" stroke="#b4531f" stroke-width="1.4" marker-end="url(#ao)"/>
+  <text class="xs" x="597" y="404" fill="#b4531f">按需扩展</text>
+
+  <!-- 底部三块 -->
+  <rect x="23" y="412" width="214" height="50" rx="9" fill="#fbf0e6" stroke="#ecd2bb"/>
+  <text class="h11" x="37" y="432" fill="#b4531f">LLM 大模型</text>
+  <text class="xs" x="37" y="449">DeepSeek API 或其他 provider</text>
+
+  <rect x="253" y="412" width="214" height="50" rx="9" fill="#eef5ea" stroke="#c9dfc0"/>
+  <text class="h11" x="267" y="432" fill="#2f7a45">本机工作区</text>
+  <text class="xs" x="267" y="449">文件 · 命令行 · 网络（沙箱内）</text>
+
+  <rect x="483" y="412" width="214" height="50" rx="9" fill="#f3effa" stroke="#d9ccef"/>
+  <text class="h11" x="497" y="432" fill="#4b3fb0">其他外部能力</text>
+  <text class="xs" x="497" y="449">MCP 服务 · 浏览器 · 搜索</text>
+</svg>

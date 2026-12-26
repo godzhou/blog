@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="372" viewBox="0 0 720 372" role="img" aria-label="Skill 和插件：一个是用电器，一个是说明书">
+  <style>
+    text{font-family:"PingFang SC","Microsoft YaHei","Noto Sans SC","Hiragino Sans GB",sans-serif;fill:#1f2430}
+    .title{font-size:18px;font-weight:700;fill:#1a1f2b}
+    .sub{font-size:11px;fill:#6b7280}
+    .sh{font-size:12px;font-weight:700;fill:#2a3140}
+    .h{font-size:13px;font-weight:700}
+    .h12{font-size:12px;font-weight:700}
+    .b{font-size:10.5px;fill:#2a3140}
+    .s{font-size:10px;fill:#566071}
+    .xs{font-size:9.5px;fill:#566071}
+  </style>
+  <rect x="0" y="0" width="720" height="372" rx="14" fill="#fbfaf7"/>
+
+  <text class="title" x="20" y="30">Skill 和插件：一个是用电器，一个是说明书</text>
+  <text class="sub" x="20" y="50">Skill 不是插件；但一个插件完全可以内嵌一份 Skill，顺手交付</text>
+
+  <!-- Skill -->
+  <rect x="20" y="62" width="334" height="128" rx="10" fill="#eef5ea" stroke="#c9dfc0"/>
+  <text class="h" x="36" y="86" fill="#2f7a45">Skill（技能）</text>
+  <text class="b" x="36" y="107">· 一份写给模型看的 Markdown 说明书</text>
+  <text class="b" x="36" y="124">· 管「怎么做」：什么场景用、步骤、注意</text>
+  <text class="b" x="36" y="141">· 不是代码：不能加工具、不能改界面</text>
+  <text class="b" x="36" y="158">· 模型先看到目录，需要时再读全文</text>
+  <text class="b" x="36" y="175">· 放进约定目录就生效，改完即刷新</text>
+
+  <!-- Plugin -->
+  <rect x="366" y="62" width="334" height="128" rx="10" fill="#eef1f9" stroke="#c9d2e8"/>
+  <text class="h" x="382" y="86" fill="#34508f">插件（Plugin）</text>
+  <text class="b" x="382" y="107">· 一个跑在 dsh 里的 npm 包（工程代码）</text>
+  <text class="b" x="382" y="124">· 管「有什么能力」：工具、界面、服务、事件</text>
+  <text class="b" x="382" y="141">· 有生命周期、能声明依赖</text>
+  <text class="b" x="382" y="158">· 卸载自动回滚，热插拔</text>
+  <text class="b" x="382" y="175">· 装 / 卸都在插件树里完成</text>
+
+  <!-- 怎么搭 -->
+  <text class="sh" x="20" y="214">它们可以怎么搭在一起</text>
+
+  <rect x="20" y="224" width="214" height="54" rx="9" fill="#f3effa" stroke="#d9ccef"/>
+  <text class="h12" x="34" y="244" fill="#4b3fb0">① 插件里内嵌</text>
+  <text class="s" x="34" y="260">apply 时注册一份</text>
+  <text class="s" x="34" y="273">内存里的技能</text>
+
+  <rect x="250" y="224" width="214" height="54" rx="9" fill="#eef1f9" stroke="#c9d2e8"/>
+  <text class="h12" x="264" y="244" fill="#34508f">② 插件当技能来源</text>
+  <text class="s" x="264" y="260">从远程或数据库</text>
+  <text class="s" x="264" y="273">提供技能目录</text>
+
+  <rect x="480" y="224" width="214" height="54" rx="9" fill="#eef5ea" stroke="#c9dfc0"/>
+  <text class="h12" x="494" y="244" fill="#2f7a45">③ 放对目录就行</text>
+  <text class="s" x="494" y="260">SKILL.md 放进约定目录</text>
+  <text class="s" x="494" y="273">不用写代码</text>
+
+  <!-- 例子 -->
+  <rect x="20" y="290" width="674" height="66" rx="9" fill="#f3f4f7" stroke="#d9dce4"/>
+  <text class="b" x="36" y="311">官方例子：dsh-skill-office 插件 = 3 个文档工具 + 一份 office 说明书；</text>
+  <text class="b" x="36" y="328">dsh-skill-badge 插件 = 一枚徽章 + 一份 dsh-badge 说明书。</text>
+  <text class="s" x="36" y="346">你做的 Credit Hub 插件，也可以顺手附一份「什么时候查额度、字段怎么读」的说明书。</text>
+</svg>

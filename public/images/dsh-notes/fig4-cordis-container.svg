@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="356" viewBox="0 0 720 356" role="img" aria-label="Cordis：dsh 背后的容器，只做三件事">
+  <defs>
+    <marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#6b7280"/></marker>
+  </defs>
+  <style>
+    text{font-family:"PingFang SC","Microsoft YaHei","Noto Sans SC","Hiragino Sans GB",sans-serif;fill:#1f2430}
+    .title{font-size:18px;font-weight:700;fill:#1a1f2b}
+    .sub{font-size:11px;fill:#6b7280}
+    .sh{font-size:12px;font-weight:700;fill:#2a3140}
+    .h{font-size:12.5px;font-weight:700}
+    .b10{font-size:10px;fill:#2a3140}
+    .b95{font-size:9.8px;fill:#2a3140}
+    .s{font-size:10px;fill:#566071}
+    .xs{font-size:9.5px;fill:#566071}
+    .mono{font-family:"SFMono-Regular",Consolas,"Liberation Mono",Menlo,monospace}
+  </style>
+  <rect x="0" y="0" width="720" height="356" rx="14" fill="#fbfaf7"/>
+
+  <text class="title" x="20" y="30">Cordis：dsh 背后的「容器」，只做三件事</text>
+  <text class="sub" x="20" y="50">dsh 的「容器层」不是 dsh 自己写的，而是 Cordis 给的 —— 一个通用的插件内核</text>
+
+  <!-- 三件事 -->
+  <rect x="20" y="62" width="216" height="112" rx="10" fill="#eef1f9" stroke="#c9d2e8"/>
+  <text class="h" x="36" y="86" fill="#34508f">① 服务注册表</text>
+  <text class="b95" x="36" y="106">插件把能力注册成「服务」，</text>
+  <text class="b95" x="36" y="120">别人按名字取用，不用 import</text>
+  <text class="xs mono" x="36" y="141">ctx.agents · ctx.llm · ctx.tools</text>
+  <text class="xs mono" x="36" y="156">ctx.skills · ctx.sessions …</text>
+
+  <rect x="252" y="62" width="216" height="112" rx="10" fill="#f3effa" stroke="#d9ccef"/>
+  <text class="h" x="268" y="86" fill="#4b3fb0">② 生命周期</text>
+  <text class="b95" x="268" y="106">先等依赖就绪，再上岗</text>
+  <text class="b95" x="268" y="120">卸载时自动收摊、回滚</text>
+  <text class="b95" x="268" y="138">每个插件一个 Fiber 管到底</text>
+
+  <rect x="484" y="62" width="216" height="112" rx="10" fill="#eef5ea" stroke="#c9dfc0"/>
+  <text class="h" x="500" y="86" fill="#2f7a45">③ 事件与钩子</text>
+  <text class="b95" x="500" y="106">不改别人代码，也能在关键</text>
+  <text class="b95" x="500" y="120">节点插一脚</text>
+  <text class="xs" x="500" y="140">例：每轮开始前 · 工具调用前</text>
+  <text class="xs" x="500" y="155">例：技能目录变化时</text>
+
+  <!-- 生命周期 -->
+  <text class="sh" x="20" y="203">一个插件的生命周期（Fiber）</text>
+
+  <rect x="20" y="212" width="120" height="46" rx="8" fill="#f1f2f5" stroke="#d7dae2"/>
+  <text class="h mono" x="80" y="232" text-anchor="middle" fill="#4b5563" style="font-size:11px">PENDING</text>
+  <text class="xs" x="80" y="248" text-anchor="middle">等待依赖</text>
+
+  <rect x="160" y="212" width="120" height="46" rx="8" fill="#eef1f9" stroke="#c9d2e8"/>
+  <text class="h mono" x="220" y="232" text-anchor="middle" fill="#34508f" style="font-size:11px">LOADING</text>
+  <text class="xs" x="220" y="248" text-anchor="middle">正在上岗</text>
+
+  <rect x="300" y="212" width="120" height="46" rx="8" fill="#eef5ea" stroke="#c9dfc0"/>
+  <text class="h mono" x="360" y="232" text-anchor="middle" fill="#2f7a45" style="font-size:11px">ACTIVE</text>
+  <text class="xs" x="360" y="248" text-anchor="middle">在岗干活</text>
+
+  <rect x="440" y="212" width="120" height="46" rx="8" fill="#f3effa" stroke="#d9ccef"/>
+  <text class="h mono" x="500" y="232" text-anchor="middle" fill="#4b3fb0" style="font-size:11px">UNLOADING</text>
+  <text class="xs" x="500" y="248" text-anchor="middle">收摊回滚</text>
+
+  <rect x="580" y="212" width="120" height="46" rx="8" fill="#f1f2f5" stroke="#d7dae2"/>
+  <text class="h mono" x="640" y="232" text-anchor="middle" fill="#4b5563" style="font-size:11px">DISPOSED</text>
+  <text class="xs" x="640" y="248" text-anchor="middle">已移除</text>
+
+  <line x1="142" y1="235" x2="156" y2="235" stroke="#6b7280" stroke-width="1.4" marker-end="url(#ak)"/>
+  <line x1="282" y1="235" x2="296" y2="235" stroke="#6b7280" stroke-width="1.4" marker-end="url(#ak)"/>
+  <line x1="422" y1="235" x2="436" y2="235" stroke="#6b7280" stroke-width="1.4" marker-end="url(#ak)"/>
+  <line x1="562" y1="235" x2="576" y2="235" stroke="#6b7280" stroke-width="1.4" marker-end="url(#ak)"/>
+
+  <!-- 注 -->
+  <rect x="20" y="274" width="680" height="44" rx="9" fill="#f3f4f7" stroke="#d9dce4"/>
+  <text class="b10" x="36" y="292">依赖没来就等着；依赖走了自动跟着收摊。</text>
+  <text class="s" x="36" y="308">在 ctx 上注册的一切都记在它的名下，卸载时统一回滚 —— 这就是热插拔、卸干净的秘密。</text>
+
+  <text class="s" x="20" y="340" fill="#7a8291">写过 Java 的同学：Context = Spring 容器，Service = Bean，inject = @Autowired，Fiber = Bean 的生命周期，钩子 = 拦截器链</text>
+</svg>

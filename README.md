@@ -52,6 +52,25 @@ npm run publish -- 2026-11   # 按文件名直接发布
 npm run build                # 本地构建，输出到 dist/
 ```
 
+## 发到其他平台：外链版 Markdown
+
+能直接导入 `.md` 的平台通常读不到本地相对路径的图片，很多也不收 SVG。把图变成公网 PNG 外链，上传时平台会自己抓图：
+
+```bash
+npm run webmd -- "dsh-notes/读懂dsh-Cordis插件Skill与Agent的关系.md" --slug dsh-notes
+```
+
+脚本会：把正文里的本地 SVG 用本机 Edge（或 Chrome）无头渲染成 3 倍 PNG（透明圆角底），位图原样复制，统一放进 `public/images/<slug>/`；再生成一份 `<原文件名>.upload.md`，其中所有图片地址换成
+`https://cdn.jsdelivr.net/gh/<user>/<repo>@<分支>/public/images/<slug>/...png`。
+
+然后按脚本打印的 `git add / commit / push` 把图片推上去（约 1 分钟生效），直接上传 `.upload.md` 即可：
+
+- 仓库必须是 **public**，否则 jsDelivr 返回 404；用户名、仓库、分支默认从 git remote 和当前分支识别，可用 `--user/--repo/--ref` 覆盖
+- 中文文件名推不出目录名，用 `--slug` 指定英文短名；`--scale` 改导出倍数，`--out` 改输出路径
+- 本来就在 `public/images/` 下的位图不挪位置，直接换成 CDN 地址
+- 已有 `https://` 外链和代码块里的图片语法不动；原文件不改
+- 知乎外链会被防盗链拦，仍需手动传图；掘金、CSDN 等导入时会自动收外链图
+
 ## 改站点信息
 
 四处，改完就完事：

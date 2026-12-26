@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="582" viewBox="0 0 720 582" role="img" aria-label="一次对话的旅程：Session 是怎么把活干完的">
+  <defs>
+    <marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#5b6474"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#2f7a45"/></marker>
+    <marker id="ad" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#2a3140"/></marker>
+  </defs>
+  <style>
+    text{font-family:"PingFang SC","Microsoft YaHei","Noto Sans SC","Hiragino Sans GB",sans-serif;fill:#1f2430}
+    .title{font-size:18px;font-weight:700;fill:#1a1f2b}
+    .sub{font-size:11px;fill:#6b7280}
+    .h{font-size:12.5px;font-weight:700}
+    .s{font-size:10px;fill:#566071}
+    .xs{font-size:9.5px;fill:#566071}
+  </style>
+  <rect x="0" y="0" width="720" height="582" rx="14" fill="#fbfaf7"/>
+
+  <text class="title" x="20" y="30">一次对话的旅程：Session 是怎么把活干完的</text>
+  <text class="sub" x="20" y="50">一个 turn（一轮）= 若干 step（步）；每一步 = 一次问模型 + 可能的一批工具执行</text>
+
+  <!-- ① -->
+  <rect x="30" y="62" width="330" height="48" rx="9" fill="#f3effa" stroke="#d9ccef"/>
+  <text class="h" x="46" y="82" fill="#4b3fb0">① 你发了一句话</text>
+  <text class="s" x="46" y="100">界面 → 消息进入收件箱，把会话叫醒</text>
+
+  <!-- ② -->
+  <rect x="30" y="122" width="330" height="48" rx="9" fill="#eef1f9" stroke="#c9d2e8"/>
+  <text class="h" x="46" y="142" fill="#34508f">② 会话开一轮，开始第一步</text>
+  <text class="s" x="46" y="160">从收件箱领走消息</text>
+
+  <!-- ③ -->
+  <rect x="30" y="182" width="330" height="58" rx="9" fill="#eef5ea" stroke="#c9dfc0"/>
+  <text class="h" x="46" y="202" fill="#2f7a45">③ 准备上下文</text>
+  <text class="s" x="46" y="219">摆好这一轮要给模型看的东西：</text>
+  <text class="s" x="46" y="233">系统提示词、可用技能目录、项目约定…</text>
+
+  <!-- ④ -->
+  <rect x="30" y="252" width="330" height="58" rx="9" fill="#eef1f9" stroke="#c9d2e8"/>
+  <text class="h" x="46" y="272" fill="#34508f">④ 组装请求</text>
+  <text class="s" x="46" y="289">从会话账本还原历史消息，</text>
+  <text class="s" x="46" y="303">附上可用工具清单，打包交给模型</text>
+
+  <!-- ⑤ -->
+  <rect x="30" y="322" width="330" height="48" rx="9" fill="#fbf0e6" stroke="#ecd2bb"/>
+  <text class="h" x="46" y="342" fill="#b4531f">⑤ 问模型</text>
+  <text class="s" x="46" y="360">流式返回，文字一边生成一边显示在界面上</text>
+
+  <line x1="195" y1="111" x2="195" y2="120" stroke="#5b6474" stroke-width="1.4" marker-end="url(#ak)"/>
+  <line x1="195" y1="171" x2="195" y2="180" stroke="#5b6474" stroke-width="1.4" marker-end="url(#ak)"/>
+  <line x1="195" y1="241" x2="195" y2="250" stroke="#5b6474" stroke-width="1.4" marker-end="url(#ak)"/>
+  <line x1="195" y1="311" x2="195" y2="320" stroke="#5b6474" stroke-width="1.4" marker-end="url(#ak)"/>
+  <line x1="195" y1="370" x2="195" y2="381" stroke="#5b6474" stroke-width="1.4" marker-end="url(#ak)"/>
+
+  <!-- 判断 -->
+  <polygon points="195,384 290,412 195,440 100,412" fill="#f6f9f3" stroke="#b9d3b0"/>
+  <text class="h" x="195" y="409" text-anchor="middle" fill="#2f7a45" style="font-size:11px">要调用</text>
+  <text class="h" x="195" y="423" text-anchor="middle" fill="#2f7a45" style="font-size:11px">工具吗？</text>
+
+  <!-- ⑥ -->
+  <rect x="392" y="384" width="300" height="92" rx="9" fill="#eef5ea" stroke="#c9dfc0"/>
+  <text class="h" x="408" y="405" fill="#2f7a45">⑥ 执行工具</text>
+  <text class="s" x="408" y="423">校验参数 → 需要时弹审批 → 沙箱里执行</text>
+  <text class="s" x="408" y="437">（读文件 / 跑命令 / 查数据…）</text>
+  <text class="s" x="408" y="451">→ 结果记入账本，回到 ③ 进入下一步，</text>
+  <text class="s" x="408" y="465">让模型看到工具结果，继续想</text>
+
+  <line x1="292" y1="412" x2="388" y2="412" stroke="#2f7a45" stroke-width="1.4" marker-end="url(#ag)"/>
+  <text class="xs" x="338" y="405" text-anchor="middle" fill="#2f7a45">要</text>
+
+  <!-- ⑦ -->
+  <line x1="195" y1="441" x2="195" y2="488" stroke="#5b6474" stroke-width="1.4" marker-end="url(#ak)"/>
+  <text class="xs" x="203" y="468" fill="#566071">不要</text>
+  <rect x="30" y="490" width="330" height="46" rx="9" fill="#eef1f9" stroke="#c9d2e8"/>
+  <text class="h" x="46" y="510" fill="#34508f">⑦ 不需要工具 → 这一轮结束</text>
+  <text class="s" x="46" y="527">回复落盘，等你的下一句话</text>
+
+  <!-- 回环 -->
+  <path d="M692,402 H706 V211 H368" fill="none" stroke="#2a3140" stroke-width="1.3" stroke-dasharray="5 4" marker-end="url(#ad)"/>
+  <text class="xs" x="700" y="356" text-anchor="end" fill="#4b5563">下一步（同一轮）</text>
+
+  <!-- 脚注 -->
+  <text class="s" x="30" y="558">全程记账：每一步、每次工具调用都写进会话日志。</text>
+  <text class="s" x="30" y="574">界面看到的是账本的投影：刷新或恢复，重放账本就能重建。</text>
+</svg>

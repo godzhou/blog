@@ -13,6 +13,7 @@
     "new": "node scripts/blog.mjs new",
     "publish": "node scripts/blog.mjs publish",
     "status": "node scripts/blog.mjs status",
+    "webmd": "node scripts/webmd.mjs",
     "deploy": "npm run build && wrangler pages deploy dist",
     "preview:cf": "wrangler pages dev dist"
   },

@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="462" viewBox="0 0 720 462" role="img" aria-label="四个角色：谁托着谁">
+  <defs>
+    <marker id="ap" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#5b3fb0"/></marker>
+    <marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#b4531f"/></marker>
+  </defs>
+  <style>
+    text{font-family:"PingFang SC","Microsoft YaHei","Noto Sans SC","Hiragino Sans GB",sans-serif;fill:#1f2430}
+    .title{font-size:18px;font-weight:700;fill:#1a1f2b}
+    .sub{font-size:11px;fill:#6b7280}
+    .h{font-size:13px;font-weight:700}
+    .b10{font-size:10px;fill:#2a3140}
+    .s{font-size:10px;fill:#566071}
+    .xs{font-size:9.5px;fill:#566071}
+    .chip-t{font-size:11px;font-weight:700}
+  </style>
+  <rect x="0" y="0" width="720" height="462" rx="14" fill="#fbfaf7"/>
+
+  <text class="title" x="20" y="30">四个角色：谁托着谁</text>
+  <text class="sub" x="20" y="50">自下而上看：Cordis 托起 dsh，dsh 托起一次会话（Session），Session 调用外部的 LLM</text>
+
+  <!-- Session -->
+  <rect x="20" y="64" width="360" height="90" rx="10" fill="#f3effa" stroke="#d9ccef"/>
+  <text class="h" x="36" y="88" fill="#4b3fb0">Session —— 一次会话的运行实例</text>
+  <text class="b10" x="36" y="108">只干一件事：循环「读模型想 → 让工具做 → 再想」，直到把活干完</text>
+  <text class="s" x="36" y="128">它自己不实现模型协议、工具、提示词 —— 全靠下面这台整机</text>
+
+  <!-- 用户 -->
+  <rect x="468" y="64" width="232" height="90" rx="10" fill="#f3effa" stroke="#d9ccef"/>
+  <text class="h" x="484" y="88" fill="#4b3fb0">用户 · 界面</text>
+  <text class="b10" x="484" y="108">在对话框里提要求</text>
+  <text class="b10" x="484" y="128">看回复、点审批、看面板</text>
+
+  <!-- 发消息 / 看回复 -->
+  <line x1="382" y1="92" x2="464" y2="92" stroke="#5b3fb0" stroke-width="1.4" marker-end="url(#ap)"/>
+  <text class="xs" x="424" y="85" text-anchor="middle" fill="#4b3fb0">发消息</text>
+  <line x1="466" y1="127" x2="384" y2="127" stroke="#5b3fb0" stroke-width="1.4" marker-end="url(#ap)"/>
+  <text class="xs" x="424" y="142" text-anchor="middle" fill="#4b3fb0">看回复</text>
+
+  <!-- Session -> dsh -->
+  <line x1="200" y1="154" x2="200" y2="202" stroke="#5b3fb0" stroke-width="1.4" marker-end="url(#ap)"/>
+  <text class="xs" x="208" y="183" fill="#4b3fb0">会话跑在 dsh 这台整机上</text>
+
+  <!-- dsh -->
+  <rect x="20" y="206" width="608" height="136" rx="12" fill="#f2f3f6" stroke="#d5d8e0"/>
+  <text class="h" x="36" y="229" fill="#2a3140">dsh（DeepSeek Harness）—— 一台插满电器的整机</text>
+  <text class="xs" x="612" y="229" text-anchor="end">392 个插件包</text>
+
+  <!-- row 1 -->
+  <rect x="36" y="240" width="184" height="40" rx="8" fill="#fbfbfd" stroke="#dfe3ea"/>
+  <text class="chip-t" x="48" y="258" fill="#34508f">主循环</text>
+  <text class="xs" x="48" y="272">把「想」和「做」串成循环</text>
+
+  <rect x="232" y="240" width="184" height="40" rx="8" fill="#fbfbfd" stroke="#dfe3ea"/>
+  <text class="chip-t" x="244" y="258" fill="#2f7a45">工具集</text>
+  <text class="xs" x="244" y="272">读文件、跑命令、搜网页…</text>
+
+  <rect x="428" y="240" width="184" height="40" rx="8" fill="#fbfbfd" stroke="#dfe3ea"/>
+  <text class="chip-t" x="440" y="258" fill="#b4531f">模型接入</text>
+  <text class="xs" x="440" y="272">统一对接各家大模型</text>
+
+  <!-- row 2 -->
+  <rect x="36" y="288" width="184" height="40" rx="8" fill="#fbfbfd" stroke="#dfe3ea"/>
+  <text class="chip-t" x="48" y="306" fill="#2f7a45">Skill</text>
+  <text class="xs" x="48" y="320">给模型看的说明书</text>
+
+  <rect x="232" y="288" width="184" height="40" rx="8" fill="#fbfbfd" stroke="#dfe3ea"/>
+  <text class="chip-t" x="244" y="306" fill="#34508f">会话与账本</text>
+  <text class="xs" x="244" y="320">全程记账，可回放恢复</text>
+
+  <rect x="428" y="288" width="184" height="40" rx="8" fill="#fbfbfd" stroke="#dfe3ea"/>
+  <text class="chip-t" x="440" y="306" fill="#4b5563">权限 · 沙箱</text>
+  <text class="xs" x="440" y="320">危险动作先问再跑</text>
+
+  <!-- Cordis -->
+  <rect x="20" y="384" width="420" height="70" rx="10" fill="#f3effa" stroke="#d9ccef"/>
+  <text class="h" x="36" y="406" fill="#4b3fb0">Cordis —— 让整台机器转起来的内核</text>
+  <text class="b10" x="36" y="424">注册服务 · 管生命周期 · 分发事件</text>
+  <text class="s" x="36" y="441">dsh 的「容器层」就是它给的</text>
+
+  <!-- LLM -->
+  <rect x="452" y="384" width="176" height="70" rx="10" fill="#fbf0e6" stroke="#ecd2bb"/>
+  <text class="h" x="468" y="406" fill="#b4531f">LLM（外接的大脑）</text>
+  <text class="xs" x="468" y="424">DeepSeek API 或其他模型</text>
+  <text class="xs" x="468" y="441">由 dsh-llm 适配器流式调用</text>
+
+  <!-- arrows -->
+  <line x1="150" y1="382" x2="150" y2="346" stroke="#5b3fb0" stroke-width="1.4" marker-end="url(#ap)"/>
+  <text class="xs" x="158" y="368" fill="#4b3fb0">Cordis 托着 dsh 的全部插件</text>
+
+  <line x1="540" y1="344" x2="540" y2="380" stroke="#b4531f" stroke-width="1.4" marker-end="url(#ao)"/>
+  <text class="xs" x="532" y="368" text-anchor="end" fill="#b4531f">dsh-llm 适配器</text>
+</svg>

@@ -1,5 +1,5 @@
 ---
-title: "dsh 进阶补充：Skill 加载、Cordis 机制、运行预设与会话记忆"
+title: "读懂 dsh 进阶：Skill 加载、Cordis 机制、运行预设与会话记忆"
 date: 2026-12-27T13:30:00+08:00
 description: "Skill 怎么到模型手里、Cordis 靠哪两本账管插件、四种 Preset 差在哪、会话为什么能恢复——顺着上一篇 dsh 笔记，把四个进阶问题讲清楚。"
 tags: ["dsh", "Cordis", "Skill", "Preset", "Agent"]

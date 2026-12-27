@@ -1,4 +1,4 @@
-# dsh 进阶补充：Skill 加载、Cordis 机制、运行预设与会话记忆
+# 读懂 dsh 进阶：Skill 加载、Cordis 机制、运行预设与会话记忆
 
 ## 写在前面
 

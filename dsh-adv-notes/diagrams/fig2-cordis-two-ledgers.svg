@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="528" viewBox="0 0 860 528" role="img" aria-label="Cordis 的两本账：怎么撤，谁依赖谁">
+  <defs>
+    <marker id="m1" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#5b5348"/></marker>
+    <marker id="m2" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#4a5fb5"/></marker>
+    <marker id="m3" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#c0562b"/></marker>
+    <marker id="m4" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#8a8375"/></marker>
+    <marker id="m5" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#3f7a4a"/></marker>
+  </defs>
+  <style>text{font-family:"PingFang SC","Microsoft YaHei","Noto Sans SC","Hiragino Sans GB",sans-serif}</style>
+  <rect x="0" y="0" width="860" height="528" rx="16" fill="#fbf8f1"/>
+  <text x="24" y="36" font-size="19" font-weight="700" fill="#1c1812">Cordis 的两本账：怎么撤，谁依赖谁</text>
+  <text x="24" y="58" font-size="11" fill="#6e6557">左边管可逆装配，右边管运行期依赖；两本账一起托起插件生命周期</text>
+
+  <!-- 左：第一本账 -->
+  <rect x="24" y="80" width="392" height="352" rx="14" fill="#f6f3fc" stroke="#d9d0ef" stroke-width="1"/>
+  <text x="40" y="106" font-size="13" font-weight="700" fill="#312a78">第一本账：拆除说明</text>
+  <text x="40" y="123" font-size="10" fill="#6e6557">ctx.effect + disposer</text>
+
+  <rect x="40" y="136" width="360" height="52" rx="9" fill="#fffdf9" stroke="#cdbfeb" stroke-width="1"/>
+  <text x="54" y="158" font-size="11.5" font-weight="700" fill="#2f4490">正向操作</text>
+  <text x="54" y="174" font-size="9.8" fill="#3b352c">注册服务 · 挂监听器 · 装子插件</text>
+
+  <line x1="62" y1="188" x2="62" y2="211" stroke="#4a5fb5" stroke-width="1.2" marker-end="url(#m2)"/>
+  <text x="73" y="204" font-size="9.6" fill="#4a5fb5">同时登记</text>
+
+  <rect x="40" y="214" width="360" height="52" rx="9" fill="#fffdf9" stroke="#cdbfeb" stroke-width="1"/>
+  <text x="54" y="236" font-size="11.5" font-weight="700" fill="#2f4490">把撤销办法一起记账</text>
+  <text x="54" y="252" font-size="9.8" fill="#3b352c">不是卸载时，再临时想怎么收</text>
+
+  <line x1="62" y1="266" x2="62" y2="289" stroke="#4a5fb5" stroke-width="1.2" marker-end="url(#m2)"/>
+  <text x="73" y="282" font-size="9.6" fill="#4a5fb5">卸载 / 失败</text>
+
+  <rect x="40" y="292" width="360" height="52" rx="9" fill="#fffdf9" stroke="#cdbfeb" stroke-width="1"/>
+  <text x="54" y="314" font-size="11.5" font-weight="700" fill="#2f4490">照单收摊</text>
+  <text x="54" y="330" font-size="9.8" fill="#3b352c">成组清理 · 逆序执行 · 失败回滚</text>
+
+  <rect x="40" y="354" width="360" height="28" rx="14" fill="#e7e2fa" stroke="#b8ace6" stroke-width="1"/>
+  <text x="220" y="372" font-size="10.5" fill="#312a78" text-anchor="middle">安装当天，就贴好拆除说明</text>
+
+  <!-- 右：第二本账 -->
+  <rect x="434" y="80" width="402" height="352" rx="14" fill="#f8f4ee" stroke="#ddd2bf" stroke-width="1"/>
+  <text x="450" y="106" font-size="13" font-weight="700" fill="#4a3c22">第二本账：依赖工牌</text>
+  <text x="450" y="123" font-size="10" fill="#6e6557">inject + epoch + Fiber</text>
+
+  <!-- row 1 -->
+  <rect x="450" y="136" width="136" height="60" rx="9" fill="#fbeee2" stroke="#e8c9ac" stroke-width="1"/>
+  <text x="458" y="160" font-size="11" font-weight="700" fill="#8a4a1f">服务还没到</text>
+  <text x="458" y="177" font-size="9.6" fill="#3b352c">依赖未就绪</text>
+  <line x1="588" y1="166" x2="638" y2="166" stroke="#c0562b" stroke-width="1.3" marker-end="url(#m3)"/>
+  <rect x="642" y="136" width="178" height="60" rx="9" fill="#fff8ef" stroke="#e8c9ac" stroke-width="1"/>
+  <text x="650" y="160" font-size="11" font-weight="700" fill="#8a4a1f">插件排队等待</text>
+  <text x="650" y="177" font-size="9.6" fill="#3b352c">不硬着头皮上岗</text>
+
+  <!-- row 2 -->
+  <rect x="450" y="212" width="136" height="60" rx="9" fill="#f3f1ee" stroke="#d8d2c8" stroke-width="1"/>
+  <text x="458" y="236" font-size="11" font-weight="700" fill="#5b5348">服务被卸了</text>
+  <text x="458" y="253" font-size="9.6" fill="#3b352c">旧实现已失效</text>
+  <line x1="588" y1="242" x2="638" y2="242" stroke="#8a8375" stroke-width="1.3" marker-end="url(#m4)"/>
+  <rect x="642" y="212" width="178" height="60" rx="9" fill="#fbfaf7" stroke="#d8d2c8" stroke-width="1"/>
+  <text x="650" y="236" font-size="11" font-weight="700" fill="#5b5348">相关插件先歇着</text>
+  <text x="650" y="253" font-size="9.6" fill="#3b352c">不抱着失效实现干活</text>
+
+  <!-- row 3 -->
+  <rect x="450" y="288" width="136" height="60" rx="9" fill="#e9f4e3" stroke="#bfd9b1" stroke-width="1"/>
+  <text x="458" y="312" font-size="11" font-weight="700" fill="#2f6b3f">服务换了新实现</text>
+  <text x="458" y="329" font-size="9.6" fill="#3b352c">依赖工牌发生变化</text>
+  <line x1="588" y1="318" x2="638" y2="318" stroke="#3f7a4a" stroke-width="1.3" marker-end="url(#m5)"/>
+  <rect x="642" y="288" width="178" height="60" rx="9" fill="#f4faf1" stroke="#bfd9b1" stroke-width="1"/>
+  <text x="650" y="312" font-size="11" font-weight="700" fill="#2f6b3f">重新装配再上岗</text>
+  <text x="650" y="329" font-size="9.6" fill="#3b352c">不必重启整个应用</text>
+
+  <rect x="450" y="366" width="370" height="28" rx="14" fill="#f1ece2" stroke="#ddd2bf" stroke-width="1"/>
+  <text x="635" y="384" font-size="10.5" fill="#4a3c22" text-anchor="middle">不是启动时查一次，而是一直盯着依赖变化</text>
+
+  <!-- 边界 -->
+  <rect x="24" y="448" width="812" height="58" rx="10" fill="#fdf3ea" stroke="#ecd2b8" stroke-width="1"/>
+  <text x="40" y="472" font-size="11.5" font-weight="700" fill="#8a4a1f">边界：框架管不住你没告诉它的事</text>
+  <text x="40" y="492" font-size="10.2" fill="#3b352c">定时器、网络连接、文件监听和外部数据，仍需作者显式清理。</text>
+</svg>

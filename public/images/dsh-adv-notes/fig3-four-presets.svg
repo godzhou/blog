@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="500" viewBox="0 0 860 500" role="img" aria-label="四种 Preset：同一个模型，四张工作台">
+  <defs>
+    <marker id="m1" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#5b4fb0"/></marker>
+    <marker id="m2" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#4a5fb5"/></marker>
+    <marker id="m3" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#c0562b"/></marker>
+    <marker id="m4" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#5b5348"/></marker>
+    <marker id="m5" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#7a4fb0"/></marker>
+  </defs>
+  <style>text{font-family:"PingFang SC","Microsoft YaHei","Noto Sans SC","Hiragino Sans GB",sans-serif}</style>
+  <rect x="0" y="0" width="860" height="500" rx="16" fill="#fbf8f1"/>
+  <text x="24" y="36" font-size="19" font-weight="700" fill="#1c1812">四种 Preset：同一个模型，四张工作台</text>
+  <text x="24" y="58" font-size="11" fill="#6e6557">变的是工具、提示词和执行方式，不是模型的智力档位</text>
+
+  <rect x="260" y="72" width="340" height="34" rx="17" fill="#f1eefb" stroke="#d9d0ef" stroke-width="1"/>
+  <text x="430" y="94" font-size="11.5" font-weight="700" fill="#312a78" text-anchor="middle">同一套 dsh 代码 + 同一个 LLM</text>
+  <line x1="430" y1="106" x2="430" y2="125" stroke="#5b4fb0" stroke-width="1.3" marker-end="url(#m1)"/>
+
+  <rect x="24" y="128" width="812" height="36" rx="9" fill="#f4f1fb" stroke="#d9d0ef" stroke-width="1"/>
+  <text x="430" y="151" font-size="11.5" font-weight="700" fill="#312a78" text-anchor="middle">Profile 选 Bundle，Patch 调配置 —— 换的是整张工作台</text>
+
+  <line x1="121" y1="164" x2="121" y2="188" stroke="#4a5fb5" stroke-width="1.3" marker-end="url(#m2)"/>
+  <line x1="327" y1="164" x2="327" y2="188" stroke="#c0562b" stroke-width="1.3" marker-end="url(#m3)"/>
+  <line x1="533" y1="164" x2="533" y2="188" stroke="#5b5348" stroke-width="1.3" marker-end="url(#m4)"/>
+  <line x1="739" y1="164" x2="739" y2="188" stroke="#7a4fb0" stroke-width="1.3" marker-end="url(#m5)"/>
+
+  <!-- Standard -->
+  <rect x="28" y="190" width="186" height="230" rx="12" fill="#eef0fb" stroke="#c3c9ec" stroke-width="1"/>
+  <text x="42" y="218" font-size="14" font-weight="700" fill="#2f4490">Standard</text>
+  <text x="42" y="238" font-size="11" font-weight="700" fill="#2f4490">完整工作台</text>
+  <text x="42" y="270" font-size="10" fill="#3b352c">工具 + Skill</text>
+  <text x="42" y="290" font-size="10" fill="#3b352c">Subagent + Team</text>
+  <text x="42" y="310" font-size="10" fill="#3b352c">适合日常开发</text>
+  <rect x="40" y="376" width="162" height="26" rx="13" fill="#e1e6f8" stroke="#b9c3ea" stroke-width="1"/>
+  <text x="121" y="393" font-size="9.8" font-weight="700" fill="#2f4490" text-anchor="middle">能力配齐的默认形态</text>
+
+  <!-- PTC / Code Mode -->
+  <rect x="234" y="190" width="186" height="230" rx="12" fill="#fbf1e6" stroke="#e8cda9" stroke-width="1"/>
+  <text x="248" y="218" font-size="14" font-weight="700" fill="#8a4a1f">PTC / Code Mode</text>
+  <text x="248" y="238" font-size="11" font-weight="700" fill="#8a4a1f">批量小程序</text>
+  <text x="248" y="270" font-size="10" fill="#3b352c">工具变 TS SDK</text>
+  <text x="248" y="290" font-size="10" fill="#3b352c">中间结果少回填</text>
+  <text x="248" y="310" font-size="10" fill="#3b352c">适合批量聚合</text>
+  <rect x="246" y="376" width="162" height="26" rx="13" fill="#f8e4cf" stroke="#e5c39c" stroke-width="1"/>
+  <text x="327" y="393" font-size="9.8" font-weight="700" fill="#8a4a1f" text-anchor="middle">适合清晰编排的活</text>
+
+  <!-- Minimal -->
+  <rect x="440" y="190" width="186" height="230" rx="12" fill="#eef6ea" stroke="#c6dcb8" stroke-width="1"/>
+  <text x="454" y="218" font-size="14" font-weight="700" fill="#2f6b3f">Minimal</text>
+  <text x="454" y="238" font-size="11" font-weight="700" fill="#2f6b3f">清水房</text>
+  <text x="454" y="270" font-size="10" fill="#3b352c">仅 bash + 文件编辑器</text>
+  <text x="454" y="290" font-size="10" fill="#3b352c">极简系统提示词</text>
+  <text x="454" y="310" font-size="10" fill="#3b352c">适合模型评测</text>
+  <rect x="452" y="376" width="162" height="26" rx="13" fill="#e2f1da" stroke="#bfd9b1" stroke-width="1"/>
+  <text x="533" y="393" font-size="9.8" font-weight="700" fill="#2f6b3f" text-anchor="middle">尽量减「壳」的干扰</text>
+
+  <!-- Cordis -->
+  <rect x="646" y="190" width="186" height="230" rx="12" fill="#f5eefb" stroke="#d6c5e8" stroke-width="1"/>
+  <text x="660" y="218" font-size="14" font-weight="700" fill="#5b3f8a">Cordis</text>
+  <text x="660" y="238" font-size="11" font-weight="700" fill="#5b3f8a">可改的工具间</text>
+  <text x="660" y="270" font-size="10" fill="#3b352c">检查 / 定义 / 运行插件</text>
+  <text x="660" y="290" font-size="10" fill="#3b352c">适合动态扩展实验</text>
+  <text x="660" y="310" font-size="10" fill="#3b352c">权限沙箱仍需要</text>
+  <rect x="658" y="376" width="162" height="26" rx="13" fill="#ece2f7" stroke="#cfbde6" stroke-width="1"/>
+  <text x="739" y="393" font-size="9.8" font-weight="700" fill="#5b3f8a" text-anchor="middle">能改自己不等于没边界</text>
+
+  <rect x="24" y="436" width="812" height="40" rx="9" fill="#f8ecc9" stroke="#e0cc93" stroke-width="1"/>
+  <text x="430" y="461" font-size="11" font-weight="700" fill="#6e5414" text-anchor="middle">Preset 不是智力档位：你看到的是「模型 + Harness」的整体效果</text>
+</svg>

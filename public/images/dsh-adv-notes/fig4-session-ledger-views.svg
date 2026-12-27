@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="544" viewBox="0 0 860 544" role="img" aria-label="会话账本：一份事实，四种看法">
+  <defs>
+    <marker id="m1" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#4a5fb5"/></marker>
+    <marker id="m2" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#5b4fb0"/></marker>
+    <marker id="m3" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#3f7a4a"/></marker>
+    <marker id="m4" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#c0562b"/></marker>
+  </defs>
+  <style>text{font-family:"PingFang SC","Microsoft YaHei","Noto Sans SC","Hiragino Sans GB",sans-serif}</style>
+  <rect x="0" y="0" width="860" height="544" rx="16" fill="#fbf8f1"/>
+  <text x="24" y="36" font-size="19" font-weight="700" fill="#1c1812">会话账本：一份事实，四种看法</text>
+  <text x="24" y="58" font-size="11" fill="#6e6557">事件只往后追加；界面、上下文、恢复和 Fork，都从同一本账派生</text>
+
+  <!-- 左：事件账本 -->
+  <rect x="24" y="80" width="330" height="372" rx="14" fill="#fffdf9" stroke="#ddd2bf" stroke-width="1"/>
+  <text x="40" y="104" font-size="13" font-weight="700" fill="#312a78">只追加的事件账本</text>
+  <text x="40" y="121" font-size="10" fill="#6e6557">旧事件不原地改</text>
+
+  <rect x="40" y="134" width="298" height="46" rx="9" fill="#eef0fb" stroke="#c3c9ec" stroke-width="1"/>
+  <text x="52" y="154" font-size="10.8" font-weight="700" fill="#2f4490">① 用户消息</text>
+  <text x="52" y="170" font-size="9.4" fill="#3b352c">按项目规范修测试</text>
+
+  <rect x="40" y="198" width="298" height="46" rx="9" fill="#f2eefb" stroke="#d6c9ee" stroke-width="1"/>
+  <text x="52" y="218" font-size="10.8" font-weight="700" fill="#4a3a94">② 模型回复</text>
+  <text x="52" y="234" font-size="9.4" fill="#3b352c">准备调用测试工具</text>
+
+  <rect x="40" y="262" width="298" height="46" rx="9" fill="#fbeee2" stroke="#e8c9ac" stroke-width="1"/>
+  <text x="52" y="282" font-size="10.8" font-weight="700" fill="#8a4a1f">③ 工具调用</text>
+  <text x="52" y="298" font-size="9.4" fill="#3b352c">参数 · 审批 · 沙箱过程</text>
+
+  <rect x="40" y="326" width="298" height="46" rx="9" fill="#e9f4e3" stroke="#bfd9b1" stroke-width="1"/>
+  <text x="52" y="346" font-size="10.8" font-weight="700" fill="#2f6b3f">④ 工具结果</text>
+  <text x="52" y="362" font-size="9.4" fill="#3b352c">失败信息 / 修改结果</text>
+
+  <rect x="40" y="390" width="298" height="46" rx="9" fill="#f6f1ea" stroke="#ddd2bf" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="52" y="410" font-size="10.8" font-weight="700" fill="#5b5348">+ 新事件继续追加</text>
+  <text x="52" y="426" font-size="9.4" fill="#3b352c">同一本账，不另起一套事实</text>
+
+  <!-- 箭头 -->
+  <line x1="354" y1="128" x2="468" y2="128" stroke="#4a5fb5" stroke-width="1.3" marker-end="url(#m1)"/>
+  <line x1="354" y1="204" x2="468" y2="204" stroke="#5b4fb0" stroke-width="1.3" marker-end="url(#m2)"/>
+  <line x1="354" y1="280" x2="468" y2="280" stroke="#3f7a4a" stroke-width="1.3" marker-end="url(#m3)"/>
+  <line x1="354" y1="356" x2="468" y2="356" stroke="#c0562b" stroke-width="1.3" marker-end="url(#m4)"/>
+  <text x="413" y="271" font-size="9.6" font-weight="700" fill="#3f7a4a" text-anchor="middle">重放</text>
+  <text x="413" y="347" font-size="9.6" font-weight="700" fill="#c0562b" text-anchor="middle">分支</text>
+
+  <!-- 右：四种看法 -->
+  <rect x="472" y="94" width="364" height="68" rx="10" fill="#e6e9fa" stroke="#bcc4ea" stroke-width="1"/>
+  <text x="488" y="118" font-size="11.8" font-weight="700" fill="#2f4490">给模型看：当前上下文</text>
+  <text x="488" y="136" font-size="9.8" fill="#3b352c">从历史事件重建，窗口不够就 compact</text>
+  <text x="488" y="152" font-size="9.8" font-weight="700" fill="#2f4490">压缩的是投影</text>
+
+  <rect x="472" y="172" width="364" height="68" rx="10" fill="#f2eefb" stroke="#d6c9ee" stroke-width="1"/>
+  <text x="488" y="196" font-size="11.8" font-weight="700" fill="#4a3a94">给人看：会话界面</text>
+  <text x="488" y="214" font-size="9.8" fill="#3b352c">消息气泡 · 工具卡片 · 审批记录</text>
+  <text x="488" y="230" font-size="9.8" font-weight="700" fill="#4a3a94">同一份事件的另一种渲染</text>
+
+  <rect x="472" y="250" width="364" height="60" rx="10" fill="#e9f4e3" stroke="#bfd9b1" stroke-width="1"/>
+  <text x="488" y="276" font-size="11.8" font-weight="700" fill="#2f6b3f">恢复与回放</text>
+  <text x="488" y="294" font-size="9.8" fill="#3b352c">重新读取事件，重建会话状态</text>
+
+  <rect x="472" y="328" width="364" height="60" rx="10" fill="#fbeee2" stroke="#e8c9ac" stroke-width="1"/>
+  <text x="488" y="354" font-size="11.8" font-weight="700" fill="#8a4a1f">Fork：从历史点开新分支</text>
+  <text x="488" y="372" font-size="9.8" fill="#3b352c">旧分支不动，新事件往另一条线追加</text>
+
+  <!-- 底部提醒 -->
+  <rect x="24" y="466" width="812" height="58" rx="10" fill="#fdf3ea" stroke="#ecd2b8" stroke-width="1"/>
+  <text x="40" y="490" font-size="11.2" font-weight="700" fill="#8a4a1f">两个不要混：模型看不到原文 ≠ 账本删了；界面能回放 ≠ 每次全量发给模型</text>
+  <text x="40" y="510" font-size="10.2" fill="#3b352c">compact 管的是模型投影，会话存储负责保存事件。</text>
+</svg>

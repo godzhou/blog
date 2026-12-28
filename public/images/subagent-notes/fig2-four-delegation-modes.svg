@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="494" viewBox="0 0 860 494" role="img" aria-label="四种委派方式：子代理从哪儿开始、活怎么派">
+  <style>text{font-family:"PingFang SC","Microsoft YaHei","Noto Sans SC","Hiragino Sans GB",sans-serif}</style>
+  <rect x="0" y="0" width="860" height="494" rx="16" fill="#fbf8f1"/>
+  <text x="24" y="36" font-size="19" font-weight="700" fill="#1c1812">四种委派方式：子代理从哪儿开始、活怎么派</text>
+  <text x="24" y="58" font-size="11" fill="#6e6557">在 dsh 里由「provider」决定：前两种是本地会话，第三种借外部 agent，第四种用脚本批量派</text>
+
+  <!-- ① spawn -->
+  <rect x="24" y="78" width="398" height="110" rx="11" fill="#efeafb" stroke="#c9bcec" stroke-width="1"/>
+  <text x="42" y="104" font-size="13" font-weight="700" fill="#3f3390">① spawn（本地 · 最常用）</text>
+  <text x="42" y="129" font-size="10.2" fill="#3b352c">子代理从空对话开始，任务说明要能独立看懂</text>
+  <text x="42" y="149" font-size="10.2" fill="#3b352c">继承父的工作目录、模型、推理强度等（可覆盖）</text>
+  <text x="42" y="169" font-size="10.2" fill="#6b5a8f">适合：互相独立的子任务；成本最低</text>
+
+  <!-- ② fork -->
+  <rect x="438" y="78" width="398" height="110" rx="11" fill="#ecf6e7" stroke="#c1dcb4" stroke-width="1"/>
+  <text x="456" y="104" font-size="13" font-weight="700" fill="#2f6b3f">② fork（本地 · 接着聊）</text>
+  <text x="456" y="129" font-size="10.2" fill="#3b352c">以父级「已完成轮次」的对话作为初始快照</text>
+  <text x="456" y="149" font-size="10.2" fill="#3b352c">看不到进行中的轮次；之后父的新内容也不会传过来</text>
+  <text x="456" y="169" font-size="10.2" fill="#55704a">适合：在现有对话的基础上接着干</text>
+
+  <!-- ③ 外部一次性 -->
+  <rect x="24" y="200" width="398" height="110" rx="11" fill="#fbf1e6" stroke="#e8cda9" stroke-width="1"/>
+  <text x="42" y="226" font-size="13" font-weight="700" fill="#8a4a1f">③ 外部一次性（借别的 agent）</text>
+  <text x="42" y="251" font-size="10.2" fill="#3b352c">把任务交给 ACP / DSH SDK / Codex / Claude Code 等后端</text>
+  <text x="42" y="271" font-size="10.2" fill="#3b352c">跑一次就结束，不保留会话、不能追问</text>
+  <text x="42" y="291" font-size="10.2" fill="#8a6a4a">适合：想借用别家 agent 的能力</text>
+
+  <!-- ④ workflow -->
+  <rect x="438" y="200" width="398" height="110" rx="11" fill="#eef6ea" stroke="#c6dcb8" stroke-width="1"/>
+  <text x="456" y="226" font-size="13" font-weight="700" fill="#2f6b3f">④ workflow（脚本批量扇出）</text>
+  <text x="456" y="251" font-size="10.2" fill="#3b352c">模型写一段 JS：agent() · parallel() · pipeline()</text>
+  <text x="456" y="271" font-size="10.2" fill="#3b352c">父只看到最终 JSON，看不到中间过程</text>
+  <text x="456" y="291" font-size="10.2" fill="#55704a">适合：成批独立子任务（跨文件审计、迁移、多角度研究）</text>
+
+  <text x="24" y="340" font-size="12.5" font-weight="700" fill="#1c1812">不管哪种方式，都有一套控制与硬边界</text>
+
+  <rect x="24" y="354" width="194" height="84" rx="10" fill="#e6e9fa" stroke="#bcc4ea" stroke-width="1"/>
+  <text x="40" y="378" font-size="11" font-weight="700" fill="#2f4490">异步派发</text>
+  <text x="40" y="399" font-size="9.9" fill="#3b352c">立刻返回子代理名字</text>
+  <text x="40" y="417" font-size="9.9" fill="#3b352c">干完再通知父</text>
+
+  <rect x="230" y="354" width="194" height="84" rx="10" fill="#e6e9fa" stroke="#bcc4ea" stroke-width="1"/>
+  <text x="246" y="378" font-size="11" font-weight="700" fill="#2f4490">能协调</text>
+  <text x="246" y="399" font-size="9.9" fill="#3b352c">send_message 发消息</text>
+  <text x="246" y="417" font-size="9.9" fill="#3b352c">interrupt_agent 打断</text>
+
+  <rect x="436" y="354" width="194" height="84" rx="10" fill="#f5eefb" stroke="#d6c5e8" stroke-width="1"/>
+  <text x="452" y="378" font-size="11" font-weight="700" fill="#5b3f8a">硬边界</text>
+  <text x="452" y="399" font-size="9.9" fill="#3b352c">深度默认 1 层、并发 8</text>
+  <text x="452" y="417" font-size="9.9" fill="#3b352c">到上限就提示「自己干」</text>
+
+  <rect x="642" y="354" width="194" height="84" rx="10" fill="#e9f4e3" stroke="#bfd9b1" stroke-width="1"/>
+  <text x="658" y="378" font-size="11" font-weight="700" fill="#2f6b3f">可裁剪</text>
+  <text x="658" y="399" font-size="9.9" fill="#3b352c">子级 preset 白名单</text>
+  <text x="658" y="417" font-size="9.9" fill="#3b352c">可选模型路由</text>
+
+  <text x="24" y="470" font-size="10" fill="#6e6557">选择口诀：要沿用当前对话 → fork；独立跑 → spawn；成批并行 → workflow；借外部能力 → 外部后端。</text>
+</svg>

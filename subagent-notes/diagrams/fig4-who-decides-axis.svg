@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="506" viewBox="0 0 860 506" role="img" aria-label="要不要派子代理：谁来决定，各家把开关放在哪">
+  <style>text{font-family:"PingFang SC","Microsoft YaHei","Noto Sans SC","Hiragino Sans GB",sans-serif}</style>
+  <rect x="0" y="0" width="860" height="506" rx="16" fill="#fbf8f1"/>
+  <text x="24" y="36" font-size="19" font-weight="700" fill="#1c1812">要不要派子代理：谁来决定，各家把开关放在哪</text>
+  <text x="24" y="58" font-size="11" fill="#6e6557">判断标准不靠量，靠「原则 + 产品取舍 + 评测迭代」；各家把决定权放的位置不一样</text>
+
+  <!-- 轴 -->
+  <line x1="60" y1="118" x2="800" y2="118" stroke="#c9bfa8" stroke-width="1.5"/>
+  <line x1="60" y1="112" x2="60" y2="124" stroke="#c9bfa8" stroke-width="1.5"/>
+  <line x1="800" y1="112" x2="800" y2="124" stroke="#c9bfa8" stroke-width="1.5"/>
+
+  <text x="166" y="100" font-size="13" font-weight="700" fill="#2f4490" text-anchor="middle">模型自主</text>
+  <circle cx="166" cy="118" r="5.5" fill="#fffdf9" stroke="#2f4490" stroke-width="2"/>
+  <text x="166" y="146" font-size="10.8" font-weight="700" fill="#2f4490" text-anchor="middle">dsh · Claude Code</text>
+  <text x="166" y="164" font-size="9.8" fill="#6e6557" text-anchor="middle">给工具和简短指引，模型自己判断</text>
+
+  <text x="430" y="100" font-size="13" font-weight="700" fill="#8a4a1f" text-anchor="middle">用户下令</text>
+  <circle cx="430" cy="118" r="5.5" fill="#fffdf9" stroke="#8a4a1f" stroke-width="2"/>
+  <text x="430" y="146" font-size="10.8" font-weight="700" fill="#8a4a1f" text-anchor="middle">Codex</text>
+  <text x="430" y="164" font-size="9.8" fill="#6e6557" text-anchor="middle">只有你明确要求，才派子代理</text>
+
+  <text x="694" y="100" font-size="13" font-weight="700" fill="#5b3f8a" text-anchor="middle">模式菜单</text>
+  <circle cx="694" cy="118" r="5.5" fill="#fffdf9" stroke="#5b3f8a" stroke-width="2"/>
+  <text x="694" y="146" font-size="10.8" font-weight="700" fill="#5b3f8a" text-anchor="middle">Antigravity · Gemini CLI</text>
+  <text x="694" y="164" font-size="9.8" fill="#6e6557" text-anchor="middle">把组队做成命令 / 模式，自己选</text>
+
+  <text x="24" y="206" font-size="12.5" font-weight="700" fill="#1c1812">模型心里在比什么</text>
+
+  <!-- ① 上下文保护 -->
+  <rect x="24" y="220" width="194" height="100" rx="10" fill="#e6e9fa" stroke="#bcc4ea" stroke-width="1"/>
+  <text x="40" y="244" font-size="11.2" font-weight="700" fill="#2f4490">① 上下文保护</text>
+  <text x="40" y="264" font-size="9.8" fill="#3b352c">子过程会产生大量</text>
+  <text x="40" y="280" font-size="9.8" fill="#3b352c">与主线无关的上下文</text>
+  <text x="40" y="300" font-size="9.8" font-weight="700" fill="#2f4490">→ 派，只拿结论</text>
+
+  <!-- ② 并行 -->
+  <rect x="230" y="220" width="194" height="100" rx="10" fill="#e9f4e3" stroke="#bfd9b1" stroke-width="1"/>
+  <text x="246" y="244" font-size="11.2" font-weight="700" fill="#2f6b3f">② 并行</text>
+  <text x="246" y="264" font-size="9.8" fill="#3b352c">几个子任务互不依赖</text>
+  <text x="246" y="280" font-size="9.8" fill="#3b352c">可以同时跑</text>
+  <text x="246" y="300" font-size="9.8" font-weight="700" fill="#2f6b3f">→ 一起派出去</text>
+
+  <!-- ③ 专业化 -->
+  <rect x="436" y="220" width="194" height="100" rx="10" fill="#fbf1e6" stroke="#e8cda9" stroke-width="1"/>
+  <text x="452" y="244" font-size="11.2" font-weight="700" fill="#8a4a1f">③ 专业化</text>
+  <text x="452" y="264" font-size="9.8" fill="#3b352c">工具太多、跨领域、</text>
+  <text x="452" y="280" font-size="9.8" fill="#3b352c">行为模式互相冲突</text>
+  <text x="452" y="300" font-size="9.8" font-weight="700" fill="#8a4a1f">→ 派专才</text>
+
+  <!-- ④ 成本 -->
+  <rect x="642" y="220" width="194" height="100" rx="10" fill="#f3eee3" stroke="#ddd2bf" stroke-width="1"/>
+  <text x="658" y="244" font-size="11.2" font-weight="700" fill="#5b5348">④ 成本</text>
+  <text x="658" y="264" font-size="9.8" fill="#3b352c">小活、强耦合、</text>
+  <text x="658" y="280" font-size="9.8" fill="#3b352c">要共享细粒度状态</text>
+  <text x="658" y="300" font-size="9.8" font-weight="700" fill="#5b5348">→ 自己干</text>
+
+  <!-- 权威定性 -->
+  <rect x="24" y="338" width="812" height="112" rx="10" fill="#fffdf9" stroke="#ddd2bf" stroke-width="1"/>
+  <text x="40" y="364" font-size="11.5" font-weight="700" fill="#4a3c22">几句值得记住的「权威定性」</text>
+  <text x="40" y="388" font-size="10" fill="#3b352c">Anthropic：单代理优先；按信息流拆，而不是按角色拆；适合广度优先，不适合强耦合。</text>
+  <text x="40" y="408" font-size="10" fill="#3b352c">OpenAI：先最大化单代理；复杂条件逻辑 / 工具易混 / 指令遵循失败时再拆。</text>
+  <text x="40" y="428" font-size="10" fill="#3b352c">Cognition：编码这种强耦合任务，子代理共享不了「隐含决策」，多代理脆弱。</text>
+
+  <text x="24" y="480" font-size="10" fill="#6e6557">所以「何时派」没有唯一正确答案：原则定边界 → 各家选落点 → 评测再校准。</text>
+</svg>

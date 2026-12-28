@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="494" viewBox="0 0 860 494" role="img" aria-label="收益有多大：公开数字看「整体多代理」，场景决定正负">
+  <defs>
+    <marker id="mAxis" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#8a7f6c"/></marker>
+    <marker id="mRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#b03a2e"/></marker>
+  </defs>
+  <style>text{font-family:"PingFang SC","Microsoft YaHei","Noto Sans SC","Hiragino Sans GB",sans-serif}</style>
+  <rect x="0" y="0" width="860" height="494" rx="16" fill="#fbf8f1"/>
+  <text x="24" y="36" font-size="19" font-weight="700" fill="#1c1812">收益有多大：公开数字看「整体多代理」，场景决定正负</text>
+  <text x="24" y="58" font-size="11" fill="#6e6557">坐标是示意，不是实测；数字来自公开材料（见正文）</text>
+
+  <!-- 图表区 -->
+  <rect x="24" y="78" width="422" height="360" rx="12" fill="#fffdf9" stroke="#e4dac8" stroke-width="1"/>
+
+  <!-- 参考虚线 -->
+  <line x1="108" y1="314" x2="108" y2="388" stroke="#e3d8c2" stroke-width="1" stroke-dasharray="3 3"/>
+  <line x1="334" y1="166" x2="334" y2="388" stroke="#e3d8c2" stroke-width="1" stroke-dasharray="3 3"/>
+
+  <!-- 坐标轴 -->
+  <line x1="74" y1="388" x2="74" y2="108" stroke="#8a7f6c" stroke-width="1.3" marker-end="url(#mAxis)"/>
+  <line x1="74" y1="388" x2="424" y2="388" stroke="#8a7f6c" stroke-width="1.3" marker-end="url(#mAxis)"/>
+  <text x="46" y="250" font-size="9.8" fill="#6e6557" text-anchor="middle" transform="rotate(-90 46 250)">任务表现（相对，示意）</text>
+  <text x="248" y="428" font-size="9.8" fill="#6e6557" text-anchor="middle">总 token 成本（相对单代理，示意）</text>
+  <text x="108" y="404" font-size="9.5" fill="#6e6557" text-anchor="middle">1x</text>
+  <text x="334" y="404" font-size="9.5" fill="#6e6557" text-anchor="middle">≈15x</text>
+
+  <!-- 增长箭头 -->
+  <line x1="118" y1="296" x2="320" y2="168" stroke="#b03a2e" stroke-width="1.3" stroke-dasharray="4 3" marker-end="url(#mRed)"/>
+  <text font-size="9.6" font-weight="700" fill="#b03a2e" text-anchor="middle" transform="translate(214,222) rotate(-32.5)">用 ≈15 倍成本换 +90.2%</text>
+
+  <!-- 数据点 -->
+  <circle cx="108" cy="306" r="5.5" fill="#4a5fb5"/>
+  <text x="120" y="302" font-size="10.5" font-weight="700" fill="#2f4490">单代理</text>
+
+  <circle cx="334" cy="158" r="5.5" fill="#b03a2e"/>
+  <text x="408" y="146" font-size="10.5" font-weight="700" fill="#b03a2e" text-anchor="end">多代理 · 广度优先任务（+90.2%）</text>
+
+  <circle cx="334" cy="306" r="5.5" fill="#b03a2e"/>
+  <text x="322" y="300" font-size="10.5" font-weight="700" fill="#b03a2e" text-anchor="end">多代理 · 强耦合任务</text>
+  <text x="322" y="318" font-size="9.4" fill="#c0562b" text-anchor="end">可能为负：52% 成功率 / 14 类失败模式</text>
+
+  <!-- 右侧卡片 -->
+  <rect x="460" y="78" width="376" height="88" rx="10" fill="#e6e9fa" stroke="#bcc4ea" stroke-width="1"/>
+  <text x="476" y="102" font-size="11" font-weight="700" fill="#2f4490">① 整体多代理（Anthropic）</text>
+  <text x="476" y="125" font-size="9.8" fill="#3b352c">内部研究评测：+90.2%（Opus 主 + Sonnet 子）</text>
+  <text x="476" y="143" font-size="9.8" fill="#3b352c">代价 ≈15x token；方差 ~80% 由 token 用量解释</text>
+
+  <rect x="460" y="174" width="376" height="88" rx="10" fill="#e9f4e3" stroke="#bfd9b1" stroke-width="1"/>
+  <text x="476" y="198" font-size="11" font-weight="700" fill="#2f6b3f">② 长上下文会变笨（Chroma / TACL）</text>
+  <text x="476" y="221" font-size="9.8" fill="#3b352c">Context Rot：18 模型 · 19 万次调用，输入越长准确率越低</text>
+  <text x="476" y="239" font-size="9.8" fill="#3b352c">Lost in the Middle：75.8% → 53.8% → 63.2%（老模型）</text>
+
+  <rect x="460" y="270" width="376" height="80" rx="10" fill="#eef6ea" stroke="#c6dcb8" stroke-width="1"/>
+  <text x="476" y="294" font-size="11" font-weight="700" fill="#2f6b3f">③ 隔离式读长文（Chain of Agents）</text>
+  <text x="476" y="317" font-size="9.8" fill="#3b352c">Google 2024：分块读 + 汇总，长上下文任务比</text>
+  <text x="476" y="335" font-size="9.8" fill="#3b352c">RAG / 全上下文高 10%</text>
+
+  <rect x="460" y="358" width="376" height="80" rx="10" fill="#fbeee6" stroke="#eccdb8" stroke-width="1"/>
+  <text x="476" y="382" font-size="11" font-weight="700" fill="#a04a2a">反面（AgentWorld / MAST）</text>
+  <text x="476" y="405" font-size="9.8" fill="#3b352c">多代理团队最高任务成功率 52.0%</text>
+  <text x="476" y="423" font-size="9.8" fill="#3b352c">MAST 从 1600+ 条轨迹归纳出 14 类失败模式</text>
+
+  <text x="24" y="474" font-size="9.8" fill="#6e6557">没有公开数字的收益（并行提速、权限隔离、可审计、容错）→ 引用权威定性，再用自己的配对 A/B 补测（standard vs maxDepth = 0）。</text>
+</svg>

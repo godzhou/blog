@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="456" viewBox="0 0 860 456" role="img" aria-label="一次委派是怎么跑的：父干自己的，子干子的">
+  <defs>
+    <marker id="mBlue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#4a5fb5"/></marker>
+    <marker id="mGreen" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#3f8a58"/></marker>
+    <marker id="mDark" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#8a7f6c"/></marker>
+  </defs>
+  <style>text{font-family:"PingFang SC","Microsoft YaHei","Noto Sans SC","Hiragino Sans GB",sans-serif}</style>
+  <rect x="0" y="0" width="860" height="456" rx="16" fill="#fbf8f1"/>
+  <text x="24" y="36" font-size="19" font-weight="700" fill="#1c1812">一次委派是怎么跑的：父干自己的，子干子的</text>
+  <text x="24" y="58" font-size="11" fill="#6e6557">派出去立刻返回，不阻塞父；子干完了再通知</text>
+
+  <text x="40" y="86" font-size="11.5" font-weight="700" fill="#2f4490">父 Agent（根会话 lead）</text>
+  <text x="472" y="86" font-size="11.5" font-weight="700" fill="#2f6b3f">子 Agent（例如 reviewer）</text>
+
+  <!-- ① -->
+  <rect x="24" y="98" width="380" height="56" rx="10" fill="#e6e9fa" stroke="#bcc4ea" stroke-width="1"/>
+  <text x="42" y="121" font-size="11.5" font-weight="700" fill="#2f4490">① 决定派活：调用 subagent 工具</text>
+  <text x="42" y="140" font-size="10" fill="#3b352c">写清任务说明：目标 / 输出 / 边界</text>
+
+  <!-- ② -->
+  <rect x="24" y="168" width="380" height="52" rx="10" fill="#e6e9fa" stroke="#bcc4ea" stroke-width="1"/>
+  <text x="42" y="190" font-size="11.5" font-weight="700" fill="#2f4490">② 立刻拿到回执，继续干自己的活</text>
+  <text x="42" y="208" font-size="10" fill="#3b352c">started subagent reviewer，也可一次多派几个</text>
+
+  <!-- ③ -->
+  <rect x="456" y="166" width="380" height="56" rx="10" fill="#e9f4e3" stroke="#bfd9b1" stroke-width="1"/>
+  <text x="472" y="189" font-size="11.5" font-weight="700" fill="#2f6b3f">③ 子自己跑循环</text>
+  <text x="472" y="208" font-size="10" fill="#3b352c">想 → 用工具 → 再想…… 直到干完</text>
+
+  <!-- ④ -->
+  <rect x="456" y="240" width="380" height="56" rx="10" fill="#e9f4e3" stroke="#bfd9b1" stroke-width="1"/>
+  <text x="472" y="263" font-size="11.5" font-weight="700" fill="#2f6b3f">④ 交回结论（可带结构化结果）</text>
+  <text x="472" y="282" font-size="10" fill="#3b352c">然后触发父的完成通知</text>
+
+  <!-- ⑤ -->
+  <rect x="24" y="316" width="380" height="56" rx="10" fill="#e6e9fa" stroke="#bcc4ea" stroke-width="1"/>
+  <text x="42" y="339" font-size="11.5" font-weight="700" fill="#2f4490">⑤ 收到完成通知（子的最终答复）</text>
+  <text x="42" y="358" font-size="10" fill="#3b352c">验收 → 合并 → 接着下一步</text>
+
+  <!-- 箭头 -->
+  <line x1="214" y1="155" x2="214" y2="165" stroke="#8a7f6c" stroke-width="1.3" marker-end="url(#mDark)"/>
+  <path d="M404,126 H424 V194 H450" fill="none" stroke="#4a5fb5" stroke-width="1.4" marker-end="url(#mBlue)"/>
+  <text x="430" y="158" font-size="9.6" font-weight="700" fill="#4a5fb5">派任务</text>
+  <line x1="646" y1="223" x2="646" y2="237" stroke="#8a7f6c" stroke-width="1.3" marker-end="url(#mDark)"/>
+  <path d="M456,268 H442 V344 H408" fill="none" stroke="#3f8a58" stroke-width="1.4" marker-end="url(#mGreen)"/>
+  <text x="448" y="304" font-size="9.6" font-weight="700" fill="#3f8a58">完成通知</text>
+
+  <text x="24" y="400" font-size="10" fill="#6e6557">整个过程是异步的：父不会被卡住，子代理之间也互不阻塞。</text>
+  <text x="24" y="418" font-size="10" fill="#6e6557">两个会话各记各的账：父的账本是任务说明 + 最终结果；子的账本是全部折腾过程（可点进去看、可重放）。</text>
+  <text x="24" y="436" font-size="10" fill="#6e6557">spawn / fork 的子会话会保留，之后还能继续追问；外部后端只跑一次。</text>
+</svg>

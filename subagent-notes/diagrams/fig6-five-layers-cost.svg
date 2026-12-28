@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="570" viewBox="0 0 860 570" role="img" aria-label="想改「怎么派子代理」：要爬到第几层、花多少成本">
+  <style>text{font-family:"PingFang SC","Microsoft YaHei","Noto Sans SC","Hiragino Sans GB",sans-serif}</style>
+  <rect x="0" y="0" width="860" height="570" rx="16" fill="#fbf8f1"/>
+  <text x="24" y="36" font-size="19" font-weight="700" fill="#1c1812">想改「怎么派子代理」：要爬到第几层、花多少成本</text>
+  <text x="24" y="58" font-size="11" fill="#6e6557">层越往下越接近机制本身；「改不了」只发生在「闭源且没有扩展点」的产品上</text>
+
+  <!-- 表头 -->
+  <text x="28" y="82" font-size="10.2" font-weight="700" fill="#8a7f6c">改哪一层</text>
+  <text x="248" y="82" font-size="10.2" font-weight="700" fill="#8a7f6c">dsh：最低成本做法</text>
+  <text x="554" y="82" font-size="10.2" font-weight="700" fill="#8a7f6c">其他家：最低成本做法</text>
+  <line x1="24" y1="90" x2="836" y2="90" stroke="#ddd2bf" stroke-width="1"/>
+
+  <!-- L1 -->
+  <rect x="24" y="98" width="208" height="72" rx="9" fill="#f5eefb" stroke="#d6c5e8" stroke-width="1"/>
+  <text x="40" y="128" font-size="11.3" font-weight="700" fill="#5b3f8a">L1 引导文案</text>
+  <text x="40" y="148" font-size="9.5" fill="#6e5a8a">何时派、怎么描述</text>
+  <rect x="244" y="98" width="294" height="72" rx="9" fill="#fffdf9" stroke="#e0d6c2" stroke-width="1"/>
+  <text x="260" y="141" font-size="9.9" fill="#3b352c">写插件挂提示词段 / 预设 persona（小时级）</text>
+  <rect x="550" y="98" width="286" height="72" rx="9" fill="#fffdf9" stroke="#e0d6c2" stroke-width="1"/>
+  <text x="566" y="128" font-size="9.9" fill="#3b352c">改子代理 description / 项目约定文件</text>
+  <text x="566" y="148" font-size="9.9" fill="#3b352c">Claude Code、Codex、Gemini、Antigravity：分钟级</text>
+
+  <!-- L2 -->
+  <rect x="24" y="182" width="208" height="72" rx="9" fill="#e6e9fa" stroke="#bcc4ea" stroke-width="1"/>
+  <text x="40" y="212" font-size="11.3" font-weight="700" fill="#2f4490">L2 子代理定义</text>
+  <text x="40" y="232" font-size="9.5" fill="#47598f">工具 · 模型 · 权限</text>
+  <rect x="244" y="182" width="294" height="72" rx="9" fill="#fffdf9" stroke="#e0d6c2" stroke-width="1"/>
+  <text x="260" y="212" font-size="9.9" fill="#3b352c">改 preset 的 toolFilter / persona /</text>
+  <text x="260" y="232" font-size="9.9" fill="#3b352c">agentOptions：allowedAgentPresets（配置）</text>
+  <rect x="550" y="182" width="286" height="72" rx="9" fill="#fffdf9" stroke="#e0d6c2" stroke-width="1"/>
+  <text x="566" y="212" font-size="9.9" fill="#3b352c">都是配置：md frontmatter / TOML /</text>
+  <text x="566" y="232" font-size="9.9" fill="#3b352c">agent.md（分钟级）</text>
+
+  <!-- L3 -->
+  <rect x="24" y="266" width="208" height="72" rx="9" fill="#e9f4e3" stroke="#bfd9b1" stroke-width="1"/>
+  <text x="40" y="296" font-size="11.3" font-weight="700" fill="#2f6b3f">L3 委派参数</text>
+  <text x="40" y="316" font-size="9.5" fill="#41693f">深度 · 并发 · 路由</text>
+  <rect x="244" y="266" width="294" height="72" rx="9" fill="#fffdf9" stroke="#e0d6c2" stroke-width="1"/>
+  <text x="260" y="296" font-size="9.9" fill="#3b352c">maxDepth、并发上限、modelSelection</text>
+  <text x="260" y="316" font-size="9.9" fill="#3b352c">全是配置（分钟级）</text>
+  <rect x="550" y="266" width="286" height="72" rx="9" fill="#fffdf9" stroke="#e0d6c2" stroke-width="1"/>
+  <text x="566" y="296" font-size="9.9" fill="#3b352c">Codex：config.toml 有并发 / 嵌套深度</text>
+  <text x="566" y="316" font-size="9.9" fill="#3b352c">Claude Code：无开关，只能 hooks 近似</text>
+
+  <!-- L4 -->
+  <rect x="24" y="350" width="208" height="72" rx="9" fill="#fbf1e6" stroke="#e8cda9" stroke-width="1"/>
+  <text x="40" y="380" font-size="11.3" font-weight="700" fill="#8a4a1f">L4 委派机制</text>
+  <text x="40" y="400" font-size="9.5" fill="#8a6a4a">新调度 · 换后端</text>
+  <rect x="244" y="350" width="294" height="72" rx="9" fill="#fffdf9" stroke="#e0d6c2" stroke-width="1"/>
+  <text x="260" y="380" font-size="9.9" fill="#3b352c">写插件：新 provider / 自定义委派工具</text>
+  <text x="260" y="400" font-size="9.9" fill="#3b352c">或 dsh-workflow 脚本（小时~天，不动源码）</text>
+  <rect x="550" y="350" width="286" height="72" rx="9" fill="#fffdf9" stroke="#e0d6c2" stroke-width="1"/>
+  <text x="566" y="380" font-size="9.9" fill="#3b352c">Claude Code：插件 / hooks / SDK 只能绕</text>
+  <text x="566" y="400" font-size="9.9" fill="#3b352c">Codex、Gemini：开源可 fork（天~周）</text>
+
+  <!-- L5 -->
+  <rect x="24" y="434" width="208" height="72" rx="9" fill="#f3eee3" stroke="#ddd2bf" stroke-width="1"/>
+  <text x="40" y="464" font-size="11.3" font-weight="700" fill="#5b5348">L5 内核</text>
+  <text x="40" y="484" font-size="9.5" fill="#7a705f">loop · 上下文组装</text>
+  <rect x="244" y="434" width="294" height="72" rx="9" fill="#fffdf9" stroke="#e0d6c2" stroke-width="1"/>
+  <text x="260" y="477" font-size="9.9" fill="#3b352c">钩子 / 替换服务 / 换插件（天级）</text>
+  <rect x="550" y="434" width="286" height="72" rx="9" fill="#fffdf9" stroke="#e0d6c2" stroke-width="1"/>
+  <text x="566" y="477" font-size="9.9" fill="#3b352c">开源 fork 才改得动，闭源：改不了</text>
+
+  <text x="24" y="534" font-size="10" fill="#6e6557">一句话：L1 / L2 各家都便宜；L3 开始分化；L4 / L5 dsh 写插件就行，开源 CLI 得 fork。</text>
+  <text x="24" y="552" font-size="10" fill="#6e6557">唯一谁都改不了的：模型自己的行为倾向（只能换模型，或靠提示词 / 工具设计去引导）。</text>
+</svg>

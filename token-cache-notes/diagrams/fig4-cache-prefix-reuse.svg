@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="486" viewBox="0 0 860 486" role="img" aria-label="缓存原理：前缀一样，就不用再算一遍">
+  <style>text{font-family:"PingFang SC","Microsoft YaHei","Noto Sans SC","Hiragino Sans GB",sans-serif}</style>
+  <rect x="0" y="0" width="860" height="486" rx="16" fill="#fbf8f1"/>
+  <text x="24" y="36" font-size="19" font-weight="700" fill="#1c1812">缓存原理：前缀一样，就不用再算一遍</text>
+  <text x="24" y="58" font-size="11" fill="#6e6557">第 n 个 token 的 K/V 只取决于它自己和前面的 token——前缀一样就能复用；上一轮的新增，下一轮也成了前缀</text>
+
+  <!-- 第 1 轮请求 -->
+  <text x="24" y="96" font-size="11" font-weight="700" fill="#1c1812">第 1 轮请求</text>
+  <rect x="24" y="106" width="380" height="42" rx="7" fill="#e9f0fb" stroke="#bccbe8"/>
+  <text x="214" y="132" font-size="10.4" font-weight="600" fill="#3a5580" text-anchor="middle">前缀：system prompt + tools + 历史</text>
+  <rect x="408" y="106" width="148" height="42" rx="7" fill="#fbf1e6" stroke="#e8cda9"/>
+  <text x="482" y="132" font-size="10.4" font-weight="600" fill="#8a4a1f" text-anchor="middle">第 1 轮新增</text>
+  <text x="24" y="170" font-size="10" fill="#3b352c">prefill：整段都要算一遍 → 算出每层的 K/V → 存进缓存（写缓存，贵一点）</text>
+
+  <!-- 第 2 轮请求 -->
+  <text x="24" y="204" font-size="11" font-weight="700" fill="#1c1812">第 2 轮请求</text>
+  <rect x="24" y="214" width="238" height="42" rx="7" fill="#e9f4e3" stroke="#bfd9b1"/>
+  <text x="143" y="240" font-size="10.2" font-weight="600" fill="#2f6b3f" text-anchor="middle">前缀（一模一样）→ 命中缓存</text>
+  <rect x="266" y="214" width="152" height="42" rx="7" fill="#f0f7ec" stroke="#cfe1c4"/>
+  <text x="342" y="232" font-size="9.4" font-weight="600" fill="#2f6b3f" text-anchor="middle">上一轮新增</text>
+  <text x="342" y="247" font-size="9.2" fill="#3f5f45" text-anchor="middle">（也进历史了）</text>
+  <rect x="422" y="214" width="134" height="42" rx="7" fill="#fbf1e6" stroke="#e8cda9"/>
+  <text x="489" y="240" font-size="10.4" font-weight="600" fill="#8a4a1f" text-anchor="middle">本轮新增</text>
+  <text x="24" y="278" font-size="10" fill="#3b352c">prefill：前缀和上一轮新增都跳过 → 只算本轮新增（读缓存，便宜）</text>
+  <text x="24" y="296" font-size="9.5" fill="#6e6557">这一轮跑完，本轮新增也会进历史——下一轮又能命中；聊得越久，能复用的前缀越长。</text>
+
+  <!-- 两个阶段 -->
+  <text x="24" y="326" font-size="10.5" font-weight="700" fill="#1c1812">两个阶段：</text>
+  <text x="24" y="344" font-size="9.8" fill="#3b352c">· 预填充（prefill）：把 prompt 一次性读一遍、算 K/V——大头在这，首字延迟也在这</text>
+  <text x="24" y="360" font-size="9.8" fill="#3b352c">· 解码（decode）：拿前面的 K/V 一个 token 一个 token 往外写</text>
+  <text x="24" y="382" font-size="9.2" fill="#6e6557">（条形长度是示意：真实场景里前缀往往远长于新增）</text>
+
+  <!-- 右侧三张卡 -->
+  <rect x="580" y="84" width="256" height="112" rx="9" fill="#e9f0fb" stroke="#bccbe8"/>
+  <text x="594" y="106" font-size="11" font-weight="700" fill="#3a5580">第 1 轮</text>
+  <text x="594" y="128" font-size="9.8" fill="#3b352c">整段都要 prefill</text>
+  <text x="594" y="146" font-size="9.8" fill="#3b352c">算完把 K/V 写进缓存</text>
+  <text x="594" y="166" font-size="10.2" font-weight="600" fill="#3a5580">≈ 1.25~2 倍价</text>
+
+  <rect x="580" y="208" width="256" height="118" rx="9" fill="#e9f4e3" stroke="#bfd9b1"/>
+  <text x="594" y="230" font-size="11" font-weight="700" fill="#2f6b3f">第 2 轮</text>
+  <text x="594" y="252" font-size="9.8" fill="#3b352c">前缀 + 上一轮新增都命中</text>
+  <text x="594" y="270" font-size="9.8" font-weight="600" fill="#2f6b3f">命中部分 ≈ 0.1 倍价</text>
+  <text x="594" y="289" font-size="9.8" fill="#3b352c">只算本轮新增的一截</text>
+
+  <rect x="580" y="338" width="256" height="106" rx="9" fill="#f4efe4" stroke="#d9cfba"/>
+  <text x="594" y="360" font-size="11" font-weight="700" fill="#5a4a2e">被跳过的是</text>
+  <text x="594" y="381" font-size="9.8" fill="#3b352c">每层、每个 token 的</text>
+  <text x="594" y="398" font-size="9.8" fill="#3b352c">Q/K/V 和注意力计算</text>
+  <text x="594" y="418" font-size="9.8" fill="#6e6557">——省的是 GPU 时间</text>
+
+  <!-- 一句话 -->
+  <text x="24" y="466" font-size="10.6" font-weight="600" fill="#1c1812">一句话：缓存存的是「这半篇已经算过的中间结果」，不是「问题的答案」。</text>
+</svg>

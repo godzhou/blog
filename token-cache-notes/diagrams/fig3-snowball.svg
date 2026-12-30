@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="470" viewBox="0 0 860 470" role="img" aria-label="越聊越贵：每轮都把历史重发一遍">
+  <style>text{font-family:"PingFang SC","Microsoft YaHei","Noto Sans SC","Hiragino Sans GB",sans-serif}</style>
+  <rect x="0" y="0" width="860" height="470" rx="16" fill="#fbf8f1"/>
+  <text x="24" y="36" font-size="19" font-weight="700" fill="#1c1812">越聊越贵：每轮都把历史重发一遍</text>
+  <text x="24" y="58" font-size="11" fill="#6e6557">假设第 1 轮输入 1,000 token，之后每轮新增 500——单轮输入一路涨，10 轮累计 32,500</text>
+
+  <!-- 网格与坐标轴 -->
+  <line x1="64" y1="285.3" x2="560" y2="285.3" stroke="#ddd3c0" stroke-width="1" stroke-dasharray="3 4"/>
+  <line x1="64" y1="198.7" x2="560" y2="198.7" stroke="#ddd3c0" stroke-width="1" stroke-dasharray="3 4"/>
+  <text x="58" y="288.5" font-size="9" fill="#8a8170" text-anchor="end">2,000</text>
+  <text x="58" y="201.9" font-size="9" fill="#8a8170" text-anchor="end">4,000</text>
+  <line x1="64" y1="372" x2="560" y2="372" stroke="#b9a98a" stroke-width="1.2"/>
+
+  <!-- 柱：1..10 轮 -->
+  <rect x="73" y="328.7" width="30" height="43.3" rx="4" fill="#e9edf4" stroke="#cdd6e6"/>
+  <text x="88" y="322.7" font-size="9.2" fill="#3b352c" text-anchor="middle">1,000</text>
+  <text x="88" y="391" font-size="9.5" fill="#6e6557" text-anchor="middle">1</text>
+
+  <rect x="123" y="307" width="30" height="65" rx="4" fill="#e9edf4" stroke="#cdd6e6"/>
+  <text x="138" y="301" font-size="9.2" fill="#3b352c" text-anchor="middle">1,500</text>
+  <text x="138" y="391" font-size="9.5" fill="#6e6557" text-anchor="middle">2</text>
+
+  <rect x="173" y="285.3" width="30" height="86.7" rx="4" fill="#e9edf4" stroke="#cdd6e6"/>
+  <text x="188" y="279.3" font-size="9.2" fill="#3b352c" text-anchor="middle">2,000</text>
+  <text x="188" y="391" font-size="9.5" fill="#6e6557" text-anchor="middle">3</text>
+
+  <rect x="223" y="263.7" width="30" height="108.3" rx="4" fill="#e9edf4" stroke="#cdd6e6"/>
+  <text x="238" y="257.7" font-size="9.2" fill="#3b352c" text-anchor="middle">2,500</text>
+  <text x="238" y="391" font-size="9.5" fill="#6e6557" text-anchor="middle">4</text>
+
+  <rect x="273" y="242" width="30" height="130" rx="4" fill="#e9edf4" stroke="#cdd6e6"/>
+  <text x="288" y="236" font-size="9.2" fill="#3b352c" text-anchor="middle">3,000</text>
+  <text x="288" y="391" font-size="9.5" fill="#6e6557" text-anchor="middle">5</text>
+
+  <rect x="323" y="220.3" width="30" height="151.7" rx="4" fill="#e9edf4" stroke="#cdd6e6"/>
+  <text x="338" y="214.3" font-size="9.2" fill="#3b352c" text-anchor="middle">3,500</text>
+  <text x="338" y="391" font-size="9.5" fill="#6e6557" text-anchor="middle">6</text>
+
+  <rect x="373" y="198.7" width="30" height="173.3" rx="4" fill="#e9edf4" stroke="#cdd6e6"/>
+  <text x="388" y="192.7" font-size="9.2" fill="#3b352c" text-anchor="middle">4,000</text>
+  <text x="388" y="391" font-size="9.5" fill="#6e6557" text-anchor="middle">7</text>
+
+  <rect x="423" y="177" width="30" height="195" rx="4" fill="#e9edf4" stroke="#cdd6e6"/>
+  <text x="438" y="171" font-size="9.2" fill="#3b352c" text-anchor="middle">4,500</text>
+  <text x="438" y="391" font-size="9.5" fill="#6e6557" text-anchor="middle">8</text>
+
+  <rect x="473" y="155.3" width="30" height="216.7" rx="4" fill="#e9edf4" stroke="#cdd6e6"/>
+  <text x="488" y="149.3" font-size="9.2" fill="#3b352c" text-anchor="middle">5,000</text>
+  <text x="488" y="391" font-size="9.5" fill="#6e6557" text-anchor="middle">9</text>
+
+  <rect x="523" y="133.7" width="30" height="238.3" rx="4" fill="#fbf1e6" stroke="#e8cda9"/>
+  <text x="538" y="127.7" font-size="9.2" fill="#8a4a1f" text-anchor="middle">5,500</text>
+  <text x="538" y="391" font-size="9.5" fill="#6e6557" text-anchor="middle">10</text>
+
+  <text x="312" y="411" font-size="9.5" fill="#6e6557" text-anchor="middle">轮次</text>
+
+  <!-- 右侧三张数卡 -->
+  <rect x="590" y="84" width="246" height="86" rx="9" fill="#eceefb" stroke="#c5c9ea"/>
+  <text x="606" y="122" font-size="24" font-weight="700" fill="#3b4fa8">32,500</text>
+  <text x="606" y="146" font-size="9.8" fill="#4a4f6e">10 轮累计输入（token）</text>
+
+  <rect x="590" y="184" width="246" height="86" rx="9" fill="#e9f4e3" stroke="#bfd9b1"/>
+  <text x="606" y="222" font-size="24" font-weight="700" fill="#2f6b3f">5,500</text>
+  <text x="606" y="246" font-size="9.8" fill="#3f5f45">这些内容只算一遍</text>
+
+  <rect x="590" y="284" width="246" height="86" rx="9" fill="#fbf1e6" stroke="#e8cda9"/>
+  <text x="606" y="321" font-size="22" font-weight="700" fill="#a15a1f">约 6 倍</text>
+  <text x="606" y="346" font-size="9.8" fill="#7a4a2a">被重复送了好几遍</text>
+
+  <!-- 脚注 -->
+  <text x="24" y="438" font-size="9.4" fill="#6e6557">算法：第 n 轮输入 = 1,000 + (n−1)×500；10 轮累计 = 10×1,000 + 500×(0+1+…+9) = 32,500。</text>
+  <text x="24" y="456" font-size="9.4" fill="#6e6557">缓存和上下文压缩，都是为了按住这个雪球。</text>
+</svg>

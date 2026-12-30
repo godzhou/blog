@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="590" viewBox="0 0 860 590" role="img" aria-label="算一笔账：开缓存，省的是「输入前缀」的单价">
+  <style>text{font-family:"PingFang SC","Microsoft YaHei","Noto Sans SC","Hiragino Sans GB",sans-serif}</style>
+  <rect x="0" y="0" width="860" height="590" rx="16" fill="#fbf8f1"/>
+  <text x="24" y="36" font-size="19" font-weight="700" fill="#1c1812">算一笔账：开缓存，省的是「输入前缀」的单价</text>
+  <text x="24" y="58" font-size="11" fill="#6e6557">每轮：前缀 8,000 + 新增 200（输入） + 输出 300；输出单价按输入的 4 倍算（示意）· 柱高 = 折成原价的费用</text>
+
+  <!-- 图例 -->
+  <rect x="420" y="74" width="10" height="10" rx="2" fill="#ece4f6" stroke="#d6c5e8"/>
+  <text x="434" y="83" font-size="9.3" fill="#5b4a7a">写缓存（1.25×）</text>
+  <rect x="534" y="74" width="10" height="10" rx="2" fill="#dff0d5" stroke="#bfd9b1"/>
+  <text x="548" y="83" font-size="9.3" fill="#2f6b3f">读缓存（0.1×）</text>
+  <rect x="648" y="74" width="10" height="10" rx="2" fill="#f7e6d3" stroke="#e8cda9"/>
+  <text x="662" y="83" font-size="9.3" fill="#8a4a1f">新增输入</text>
+  <rect x="736" y="74" width="10" height="10" rx="2" fill="#f8e3e6" stroke="#e6b8b8"/>
+  <text x="750" y="83" font-size="9.3" fill="#a13c3c">输出（×4）</text>
+
+  <!-- 分组标题 -->
+  <text x="48" y="110" font-size="11.5" font-weight="700" fill="#1c1812">不开缓存</text>
+  <text x="48" y="126" font-size="9.4" fill="#6e6557">每轮：输入 8,200 token + 输出 300 token ×4 = 9,400</text>
+  <text x="433" y="110" font-size="11.5" font-weight="700" fill="#1c1812">开缓存</text>
+  <text x="433" y="126" font-size="9.4" fill="#6e6557">每轮：前缀 8,000 + 新增 200（输入）+ 输出 300</text>
+
+  <!-- 虚线分隔 -->
+  <line x1="400" y1="100" x2="400" y2="478" stroke="#ddd3c0" stroke-width="1" stroke-dasharray="4 4"/>
+
+  <!-- 左组：不开缓存，5 根 9,400 -->
+  <g>
+    <rect x="48" y="248.6" width="34" height="23.2" rx="3" fill="#f8e3e6" stroke="#e6b8b8"/>
+    <rect x="48" y="271.8" width="34" height="158.2" rx="3" fill="#e9edf4" stroke="#cdd6e6"/>
+    <text x="65" y="240.6" font-size="9.6" font-weight="600" fill="#1c1812" text-anchor="middle">9,400</text>
+    <text x="65" y="448" font-size="9.2" fill="#3b352c" text-anchor="middle">第1轮</text>
+    <text x="65" y="464" font-size="8.4" fill="#8a8170" text-anchor="middle">8,200 + 300</text>
+
+    <rect x="106" y="248.6" width="34" height="23.2" rx="3" fill="#f8e3e6" stroke="#e6b8b8"/>
+    <rect x="106" y="271.8" width="34" height="158.2" rx="3" fill="#e9edf4" stroke="#cdd6e6"/>
+    <text x="123" y="240.6" font-size="9.6" font-weight="600" fill="#1c1812" text-anchor="middle">9,400</text>
+    <text x="123" y="448" font-size="9.2" fill="#3b352c" text-anchor="middle">第2轮</text>
+    <text x="123" y="464" font-size="8.4" fill="#8a8170" text-anchor="middle">8,200 + 300</text>
+
+    <rect x="164" y="248.6" width="34" height="23.2" rx="3" fill="#f8e3e6" stroke="#e6b8b8"/>
+    <rect x="164" y="271.8" width="34" height="158.2" rx="3" fill="#e9edf4" stroke="#cdd6e6"/>
+    <text x="181" y="240.6" font-size="9.6" font-weight="600" fill="#1c1812" text-anchor="middle">9,400</text>
+    <text x="181" y="448" font-size="9.2" fill="#3b352c" text-anchor="middle">第3轮</text>
+    <text x="181" y="464" font-size="8.4" fill="#8a8170" text-anchor="middle">8,200 + 300</text>
+
+    <rect x="222" y="248.6" width="34" height="23.2" rx="3" fill="#f8e3e6" stroke="#e6b8b8"/>
+    <rect x="222" y="271.8" width="34" height="158.2" rx="3" fill="#e9edf4" stroke="#cdd6e6"/>
+    <text x="239" y="240.6" font-size="9.6" font-weight="600" fill="#1c1812" text-anchor="middle">9,400</text>
+    <text x="239" y="448" font-size="9.2" fill="#3b352c" text-anchor="middle">第4轮</text>
+    <text x="239" y="464" font-size="8.4" fill="#8a8170" text-anchor="middle">8,200 + 300</text>
+
+    <rect x="280" y="248.6" width="34" height="23.2" rx="3" fill="#f8e3e6" stroke="#e6b8b8"/>
+    <rect x="280" y="271.8" width="34" height="158.2" rx="3" fill="#e9edf4" stroke="#cdd6e6"/>
+    <text x="297" y="240.6" font-size="9.6" font-weight="600" fill="#1c1812" text-anchor="middle">9,400</text>
+    <text x="297" y="448" font-size="9.2" fill="#3b352c" text-anchor="middle">第5轮</text>
+    <text x="297" y="464" font-size="8.4" fill="#8a8170" text-anchor="middle">8,200 + 300</text>
+  </g>
+
+  <!-- 右组：开缓存 第 1 轮 11,400（写缓存） -->
+  <rect x="433" y="210" width="34" height="23.2" rx="3" fill="#f8e3e6" stroke="#e6b8b8"/>
+  <rect x="433" y="233.2" width="34" height="3.9" fill="#f7e6d3" stroke="#e8cda9" stroke-width="0.6"/>
+  <rect x="433" y="237.1" width="34" height="192.9" rx="3" fill="#ece4f6" stroke="#d6c5e8"/>
+  <text x="450" y="201.5" font-size="9.6" font-weight="600" fill="#1c1812" text-anchor="middle">11,400</text>
+  <text x="450" y="448" font-size="9.2" fill="#3b352c" text-anchor="middle">第1轮</text>
+  <text x="450" y="464" font-size="8.4" fill="#8a8170" text-anchor="middle">8,200 + 300</text>
+
+  <!-- 右组：开缓存 第 2~5 轮 2,200（读缓存） -->
+  <rect x="503" y="387.5" width="34" height="23.2" rx="3" fill="#f8e3e6" stroke="#e6b8b8"/>
+  <rect x="503" y="410.7" width="34" height="3.9" fill="#f7e6d3" stroke="#e8cda9" stroke-width="0.6"/>
+  <rect x="503" y="414.6" width="34" height="15.4" rx="3" fill="#dff0d5" stroke="#bfd9b1"/>
+  <text x="520" y="379" font-size="9.6" font-weight="600" fill="#1c1812" text-anchor="middle">2,200</text>
+  <text x="520" y="448" font-size="9.2" fill="#3b352c" text-anchor="middle">第2轮</text>
+  <text x="520" y="464" font-size="8.4" fill="#8a8170" text-anchor="middle">8,200 + 300</text>
+
+  <rect x="573" y="387.5" width="34" height="23.2" rx="3" fill="#f8e3e6" stroke="#e6b8b8"/>
+  <rect x="573" y="410.7" width="34" height="3.9" fill="#f7e6d3" stroke="#e8cda9" stroke-width="0.6"/>
+  <rect x="573" y="414.6" width="34" height="15.4" rx="3" fill="#dff0d5" stroke="#bfd9b1"/>
+  <text x="590" y="379" font-size="9.6" font-weight="600" fill="#1c1812" text-anchor="middle">2,200</text>
+  <text x="590" y="448" font-size="9.2" fill="#3b352c" text-anchor="middle">第3轮</text>
+  <text x="590" y="464" font-size="8.4" fill="#8a8170" text-anchor="middle">8,200 + 300</text>
+
+  <rect x="643" y="387.5" width="34" height="23.2" rx="3" fill="#f8e3e6" stroke="#e6b8b8"/>
+  <rect x="643" y="410.7" width="34" height="3.9" fill="#f7e6d3" stroke="#e8cda9" stroke-width="0.6"/>
+  <rect x="643" y="414.6" width="34" height="15.4" rx="3" fill="#dff0d5" stroke="#bfd9b1"/>
+  <text x="660" y="379" font-size="9.6" font-weight="600" fill="#1c1812" text-anchor="middle">2,200</text>
+  <text x="660" y="448" font-size="9.2" fill="#3b352c" text-anchor="middle">第4轮</text>
+  <text x="660" y="464" font-size="8.4" fill="#8a8170" text-anchor="middle">8,200 + 300</text>
+
+  <rect x="713" y="387.5" width="34" height="23.2" rx="3" fill="#f8e3e6" stroke="#e6b8b8"/>
+  <rect x="713" y="410.7" width="34" height="3.9" fill="#f7e6d3" stroke="#e8cda9" stroke-width="0.6"/>
+  <rect x="713" y="414.6" width="34" height="15.4" rx="3" fill="#dff0d5" stroke="#bfd9b1"/>
+  <text x="730" y="379" font-size="9.6" font-weight="600" fill="#1c1812" text-anchor="middle">2,200</text>
+  <text x="730" y="448" font-size="9.2" fill="#3b352c" text-anchor="middle">第5轮</text>
+  <text x="730" y="464" font-size="8.4" fill="#8a8170" text-anchor="middle">8,200 + 300</text>
+
+  <!-- 合计 -->
+  <text x="48" y="492" font-size="10.4" font-weight="600" fill="#1c1812">5 轮合计：5 × 9,400 = 47,000</text>
+  <text x="433" y="492" font-size="10.4" font-weight="600" fill="#1c1812">5 轮合计：11,400 + 4 × 2,200 = 20,200</text>
+
+  <!-- 底部结账框 -->
+  <rect x="24" y="508" width="812" height="58" rx="8" fill="#fbf1e6" stroke="#e8cda9"/>
+  <text x="40" y="531" font-size="10.2" font-weight="600" fill="#8a4a1f">只算输入：41,000 → 14,200（省 65%）；加上输出（每轮 300 token、按 4 倍价）：47,000 → 20,200（省 57%）。</text>
+  <text x="40" y="551" font-size="9.6" fill="#6e6557">输出不缓存、单价还更贵——每轮 token 数没变，变的是输入前缀的单价。</text>
+</svg>

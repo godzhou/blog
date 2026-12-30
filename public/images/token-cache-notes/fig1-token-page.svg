@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="460" viewBox="0 0 860 460" role="img" aria-label="token 是什么：模型眼里的「页」">
+  <defs>
+    <marker id="mArrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#b9a98a"/></marker>
+  </defs>
+  <style>text{font-family:"PingFang SC","Microsoft YaHei","Noto Sans SC","Hiragino Sans GB",sans-serif}</style>
+  <rect x="0" y="0" width="860" height="460" rx="16" fill="#fbf8f1"/>
+  <text x="24" y="36" font-size="19" font-weight="700" fill="#1c1812">token 是什么：模型眼里的「页」</text>
+  <text x="24" y="58" font-size="11" fill="#6e6557">模型不按字、也不按词读：先把文本切成一块块 token，再按 token 计费、算窗口、算速度</text>
+
+  <!-- 句子 -> token 块 -->
+  <rect x="24" y="78" width="306" height="40" rx="8" fill="#f4efe4" stroke="#d9cfba"/>
+  <text x="177" y="103" font-size="12.2" font-weight="600" fill="#3b352c" text-anchor="middle">今天天气不错，我们出去走走吧。</text>
+  <line x1="338" y1="98" x2="368" y2="98" stroke="#b9a98a" stroke-width="1.4" marker-end="url(#mArrow)"/>
+
+  <rect x="392" y="80" width="50" height="38" rx="7" fill="#e9f0fb" stroke="#bccbe8"/>
+  <text x="417" y="104" font-size="11.5" font-weight="600" fill="#3a5580" text-anchor="middle">今天</text>
+  <rect x="448" y="80" width="50" height="38" rx="7" fill="#e9f0fb" stroke="#bccbe8"/>
+  <text x="473" y="104" font-size="11.5" font-weight="600" fill="#3a5580" text-anchor="middle">天气</text>
+  <rect x="504" y="80" width="50" height="38" rx="7" fill="#e9f4e3" stroke="#bfd9b1"/>
+  <text x="529" y="104" font-size="11.5" font-weight="600" fill="#2f6b3f" text-anchor="middle">不错</text>
+  <rect x="560" y="80" width="26" height="38" rx="7" fill="#f1ede4" stroke="#ddd3c0"/>
+  <text x="573" y="104" font-size="11.5" font-weight="600" fill="#6e6557" text-anchor="middle">，</text>
+  <rect x="592" y="80" width="50" height="38" rx="7" fill="#f3ecf9" stroke="#d6c5e8"/>
+  <text x="617" y="104" font-size="11.5" font-weight="600" fill="#5b4a7a" text-anchor="middle">我们</text>
+  <rect x="648" y="80" width="50" height="38" rx="7" fill="#e9f0fb" stroke="#bccbe8"/>
+  <text x="673" y="104" font-size="11.5" font-weight="600" fill="#3a5580" text-anchor="middle">出去</text>
+  <rect x="704" y="80" width="64" height="38" rx="7" fill="#e9f4e3" stroke="#bfd9b1"/>
+  <text x="736" y="104" font-size="11.5" font-weight="600" fill="#2f6b3f" text-anchor="middle">走走吧</text>
+  <rect x="774" y="80" width="26" height="38" rx="7" fill="#f1ede4" stroke="#ddd3c0"/>
+  <text x="787" y="104" font-size="11.5" font-weight="600" fill="#6e6557" text-anchor="middle">。</text>
+
+  <text x="24" y="138" font-size="9.6" fill="#6e6557">（切法只是示意：各家分词器不同，同一句话切出来的块数也不一样）</text>
+
+  <!-- 三种看不见的 token -->
+  <text x="24" y="170" font-size="12" font-weight="700" fill="#1c1812">还有三种「看不见的 token」</text>
+
+  <rect x="24" y="182" width="252" height="80" rx="9" fill="#f3ecf9" stroke="#d6c5e8"/>
+  <text x="40" y="205" font-size="11.5" font-weight="700" fill="#5b4a7a">角色标记</text>
+  <text x="40" y="227" font-size="9.8" fill="#3b352c">谁在说话：</text>
+  <text x="40" y="245" font-size="9.8" fill="#3b352c">system / user / assistant</text>
+
+  <rect x="292" y="182" width="252" height="80" rx="9" fill="#e9f4e3" stroke="#bfd9b1"/>
+  <text x="308" y="205" font-size="11.5" font-weight="700" fill="#2f6b3f">工具调用的结构</text>
+  <text x="308" y="227" font-size="9.8" fill="#3b352c">函数名、参数 JSON：</text>
+  <text x="308" y="245" font-size="9.8" fill="#3b352c">每个字符都在花 token</text>
+
+  <rect x="560" y="182" width="252" height="80" rx="9" fill="#fbf1e6" stroke="#e8cda9"/>
+  <text x="576" y="205" font-size="11.5" font-weight="700" fill="#8a4a1f">图片</text>
+  <text x="576" y="227" font-size="9.8" fill="#3b352c">按像素折算成「视觉 token」</text>
+  <text x="576" y="245" font-size="9.8" fill="#3b352c">dsh：14px 小格，单图最多 1024</text>
+
+  <!-- 换算条 -->
+  <rect x="24" y="276" width="812" height="58" rx="9" fill="#f4efe4" stroke="#d9cfba"/>
+  <text x="40" y="300" font-size="10.8" font-weight="600" fill="#3b352c">换算（DeepSeek 官方口径）：1 个中文字符 ≈ 0.6 token；1 个英文字符 ≈ 0.3 token</text>
+  <text x="40" y="320" font-size="9.8" fill="#6e6557">「4 个字符 ≈ 1 个 token」是英文经验——拿来估中文会低估。实际以模型返回的 usage 为准。</text>
+
+  <!-- 三个地方都按 token 算 -->
+  <text x="24" y="362" font-size="12" font-weight="700" fill="#1c1812">三个地方都按 token 算</text>
+
+  <rect x="24" y="374" width="252" height="60" rx="9" fill="#e9f0fb" stroke="#bccbe8"/>
+  <text x="40" y="397" font-size="11" font-weight="700" fill="#3a5580">钱</text>
+  <text x="40" y="417" font-size="9.8" fill="#3b352c">按 token 计费</text>
+
+  <rect x="292" y="374" width="252" height="60" rx="9" fill="#f3ecf9" stroke="#d6c5e8"/>
+  <text x="308" y="397" font-size="11" font-weight="700" fill="#5b4a7a">上下文窗口</text>
+  <text x="308" y="417" font-size="9.8" fill="#3b352c">按 token 算能装多少</text>
+
+  <rect x="560" y="374" width="252" height="60" rx="9" fill="#e9f4e3" stroke="#bfd9b1"/>
+  <text x="576" y="397" font-size="11" font-weight="700" fill="#2f6b3f">速度</text>
+  <text x="576" y="417" font-size="9.8" fill="#3b352c">模型一次只吐一个 token</text>
+</svg>

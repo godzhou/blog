@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="450" viewBox="0 0 860 450" role="img" aria-label="前缀缓存：改哪儿，就从哪儿开始失效">
+  <style>text{font-family:"PingFang SC","Microsoft YaHei","Noto Sans SC","Hiragino Sans GB",sans-serif}</style>
+  <rect x="0" y="0" width="860" height="450" rx="16" fill="#fbf8f1"/>
+  <text x="24" y="36" font-size="19" font-weight="700" fill="#1c1812">前缀缓存：改哪儿，就从哪儿开始失效</text>
+  <text x="24" y="58" font-size="11" fill="#6e6557">按最长公共前缀匹配：前面一模一样才命中；第一个不一样的位置之后，全部重算</text>
+
+  <!-- 图例 -->
+  <rect x="612" y="44" width="10" height="10" rx="2" fill="#dfeed6" stroke="#bfd9b1"/>
+  <text x="626" y="53" font-size="9.3" fill="#2f6b3f">命中（用缓存）</text>
+  <rect x="716" y="44" width="10" height="10" rx="2" fill="#f7dcdc" stroke="#e6b8b8"/>
+  <text x="730" y="53" font-size="9.3" fill="#a13c3c">重算（prefill）</text>
+
+  <!-- ① 改历史 -->
+  <text x="24" y="138" font-size="10.6" font-weight="700" fill="#3b352c">① 改历史里的一个字</text>
+  <rect x="228" y="112" width="330" height="44" rx="6" fill="#dfeed6" stroke="#bfd9b1"/>
+  <text x="393" y="139" font-size="10.8" font-weight="700" fill="#2f6b3f" text-anchor="middle">命中</text>
+  <rect x="558" y="112" width="278" height="44" rx="6" fill="#f7dcdc" stroke="#e6b8b8"/>
+  <text x="697" y="139" font-size="10.8" font-weight="700" fill="#a13c3c" text-anchor="middle">从这儿起重算</text>
+  <text x="558" y="108" font-size="12" font-weight="700" fill="#a13c3c" text-anchor="middle">×</text>
+
+  <!-- ② 改工具顺序 / 增删工具 -->
+  <text x="24" y="214" font-size="10.6" font-weight="700" fill="#3b352c">② 改工具顺序 / 增删工具</text>
+  <rect x="228" y="188" width="110" height="44" rx="6" fill="#dfeed6" stroke="#bfd9b1"/>
+  <text x="283" y="215" font-size="10.8" font-weight="700" fill="#2f6b3f" text-anchor="middle">命中</text>
+  <rect x="338" y="188" width="498" height="44" rx="6" fill="#f7dcdc" stroke="#e6b8b8"/>
+  <text x="587" y="215" font-size="10.8" font-weight="700" fill="#a13c3c" text-anchor="middle">从这儿起重算</text>
+  <text x="338" y="184" font-size="12" font-weight="700" fill="#a13c3c" text-anchor="middle">×</text>
+
+  <!-- ③ system 里塞时间戳 -->
+  <text x="24" y="290" font-size="10.6" font-weight="700" fill="#3b352c">③ system 里塞时间戳</text>
+  <rect x="228" y="264" width="608" height="44" rx="6" fill="#f7dcdc" stroke="#e6b8b8"/>
+  <text x="532" y="291" font-size="10.8" font-weight="700" fill="#a13c3c" text-anchor="middle">从第 1 个 token 起全部重算</text>
+  <text x="228" y="260" font-size="12" font-weight="700" fill="#a13c3c" text-anchor="middle">×</text>
+
+  <!-- 脚注 -->
+  <text x="24" y="342" font-size="9.6" fill="#6e6557">命中条件：从第 1 个 token 起一字不差（逐 token 比，不看语义）——所以压缩 / 换模型也会从改动点起失效。</text>
+  <text x="24" y="360" font-size="9.6" fill="#6e6557">布局守则：稳定在前、易变在后；只追加、不改旧账；工具顺序固定。</text>
+
+  <!-- 底部一句 -->
+  <rect x="24" y="382" width="812" height="44" rx="8" fill="#e9f4e3" stroke="#bfd9b1"/>
+  <text x="430" y="409" font-size="10.6" font-weight="600" fill="#2f6b3f" text-anchor="middle">命中率是设计出来的，不是撞出来的。</text>
+</svg>

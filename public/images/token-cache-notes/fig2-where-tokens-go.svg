@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="420" viewBox="0 0 860 420" role="img" aria-label="一次请求，token 都花在哪">
+  <style>text{font-family:"PingFang SC","Microsoft YaHei","Noto Sans SC","Hiragino Sans GB",sans-serif}</style>
+  <rect x="0" y="0" width="860" height="420" rx="16" fill="#fbf8f1"/>
+  <text x="24" y="36" font-size="19" font-weight="700" fill="#1c1812">一次请求，token 都花在哪</text>
+  <text x="24" y="58" font-size="11" fill="#6e6557">输入：每一轮都整份重发；输出：本次生成——而输出下一轮又变成输入</text>
+
+  <!-- 输入 -->
+  <text x="24" y="88" font-size="11" font-weight="700" fill="#3a5580">输入（每一轮都重发）</text>
+  <g>
+    <rect x="24" y="98" width="112" height="54" rx="7" fill="#e9f0fb" stroke="#bccbe8"/>
+    <text x="80" y="130" font-size="10.2" font-weight="600" fill="#3a5580" text-anchor="middle">system prompt</text>
+
+    <rect x="140" y="98" width="152" height="54" rx="7" fill="#e9f4e3" stroke="#bfd9b1"/>
+    <text x="216" y="130" font-size="9.8" font-weight="600" fill="#2f6b3f" text-anchor="middle">tools（JSON Schema）</text>
+
+    <rect x="296" y="98" width="230" height="54" rx="7" fill="#f3ecf9" stroke="#d6c5e8"/>
+    <text x="411" y="130" font-size="10.2" font-weight="600" fill="#5b4a7a" text-anchor="middle">历史 messages（含工具结果）</text>
+
+    <rect x="530" y="98" width="146" height="54" rx="7" fill="#f1ede4" stroke="#ddd3c0"/>
+    <text x="603" y="130" font-size="10.2" font-weight="600" fill="#5a4a2e" text-anchor="middle">注入上下文</text>
+
+    <rect x="680" y="98" width="72" height="54" rx="7" fill="#eef4e6" stroke="#cfe1c4"/>
+    <text x="716" y="130" font-size="10.2" font-weight="600" fill="#2f6b3f" text-anchor="middle">本轮输入</text>
+
+    <rect x="756" y="98" width="80" height="54" rx="7" fill="#fbf1e6" stroke="#e8cda9"/>
+    <text x="796" y="130" font-size="10.2" font-weight="600" fill="#8a4a1f" text-anchor="middle">图片</text>
+  </g>
+
+  <!-- 输出 -->
+  <text x="24" y="182" font-size="11" font-weight="700" fill="#8a4a1f">输出（本次生成）</text>
+  <g>
+    <rect x="24" y="192" width="318" height="54" rx="7" fill="#f3ecf9" stroke="#d6c5e8"/>
+    <text x="183" y="224" font-size="10.2" font-weight="600" fill="#5b4a7a" text-anchor="middle">思考（reasoning）</text>
+
+    <rect x="346" y="192" width="250" height="54" rx="7" fill="#e9f0fb" stroke="#bccbe8"/>
+    <text x="471" y="224" font-size="10.2" font-weight="600" fill="#3a5580" text-anchor="middle">回答正文</text>
+
+    <rect x="600" y="192" width="236" height="54" rx="7" fill="#e9f4e3" stroke="#bfd9b1"/>
+    <text x="718" y="224" font-size="10.2" font-weight="600" fill="#2f6b3f" text-anchor="middle">工具调用参数（JSON）</text>
+  </g>
+
+  <!-- 两个提示卡 -->
+  <rect x="24" y="266" width="400" height="102" rx="9" fill="#fbeaea" stroke="#e6c2c2"/>
+  <text x="40" y="290" font-size="11" font-weight="700" fill="#a13c3c">三个大胃王</text>
+  <text x="40" y="312" font-size="9.8" fill="#3b352c">图片：按视觉 token 算，可能很贵</text>
+  <text x="40" y="330" font-size="9.8" fill="#3b352c">工具结果：读文件、跑命令的返回，常是大头</text>
+  <text x="40" y="348" font-size="9.8" fill="#3b352c">JSON Schema：工具定义，每次请求都带着</text>
+
+  <rect x="436" y="266" width="400" height="102" rx="9" fill="#fbf1e6" stroke="#e8cda9"/>
+  <text x="452" y="290" font-size="11" font-weight="700" fill="#8a4a1f">两个容易忽略的事实</text>
+  <text x="452" y="312" font-size="9.8" fill="#3b352c">输出单价通常是输入的几倍（常见 3~5 倍）</text>
+  <text x="452" y="330" font-size="9.8" fill="#3b352c">输出下一轮会变成输入，再算一遍钱</text>
+
+  <text x="24" y="394" font-size="9.4" fill="#6e6557">（条形宽度只是示意，不是真实比例）</text>
+</svg>

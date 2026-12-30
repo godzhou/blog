@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="400" viewBox="0 0 860 400" role="img" aria-label="为什么输出更贵：批发和零售">
+  <defs>
+    <marker id="mArrowO" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#c99b6a"/></marker>
+  </defs>
+  <style>text{font-family:"PingFang SC","Microsoft YaHei","Noto Sans SC","Hiragino Sans GB",sans-serif}</style>
+  <rect x="0" y="0" width="860" height="400" rx="16" fill="#fbf8f1"/>
+  <text x="24" y="36" font-size="19" font-weight="700" fill="#1c1812">为什么输出更贵：批发和零售</text>
+  <text x="24" y="58" font-size="11" fill="#6e6557">同一个模型，两段活的「形状」不一样：预填充可以并排算，解码只能一个 token 一个 token 来</text>
+
+  <!-- 左：输入 · 预填充 -->
+  <rect x="24" y="78" width="396" height="230" rx="10" fill="#e9f0fb" stroke="#bccbe8"/>
+  <text x="40" y="101" font-size="12" font-weight="700" fill="#3a5580">输入 · 预填充：批发</text>
+  <text x="40" y="123" font-size="9.8" fill="#3b352c">所有 token 一次并排进 GPU：</text>
+  <g fill="#ffffff" stroke="#bccbe8">
+    <rect x="40" y="134" width="22" height="22" rx="4"/>
+    <rect x="68" y="134" width="22" height="22" rx="4"/>
+    <rect x="96" y="134" width="22" height="22" rx="4"/>
+    <rect x="124" y="134" width="22" height="22" rx="4"/>
+    <rect x="152" y="134" width="22" height="22" rx="4"/>
+    <rect x="180" y="134" width="22" height="22" rx="4"/>
+    <rect x="208" y="134" width="22" height="22" rx="4"/>
+    <rect x="236" y="134" width="22" height="22" rx="4"/>
+    <rect x="264" y="134" width="22" height="22" rx="4"/>
+    <rect x="292" y="134" width="22" height="22" rx="4"/>
+    <rect x="320" y="134" width="22" height="22" rx="4"/>
+    <rect x="348" y="134" width="22" height="22" rx="4"/>
+  </g>
+  <text x="40" y="188" font-size="9.8" fill="#3b352c">· 每层一次大矩阵乘法：几千个位置一起算</text>
+  <text x="40" y="206" font-size="9.8" fill="#3b352c">· GPU 算力被吃得满满的</text>
+  <text x="40" y="224" font-size="9.8" fill="#3b352c">· 一份成本摊到几千个 token 上 → 每个都便宜</text>
+  <text x="40" y="262" font-size="11.5" font-weight="700" fill="#3a5580">大头是「算力」——批发价</text>
+
+  <!-- 右：输出 · 解码 -->
+  <rect x="428" y="78" width="408" height="230" rx="10" fill="#fbf1e6" stroke="#e8cda9"/>
+  <text x="444" y="101" font-size="12" font-weight="700" fill="#8a4a1f">输出 · 解码：零售</text>
+
+  <rect x="444" y="114" width="96" height="42" rx="7" fill="#fdf8f0" stroke="#e0c6a4"/>
+  <text x="492" y="140" font-size="10.2" font-weight="600" fill="#6b3f1e" text-anchor="middle">这个 token</text>
+  <line x1="542" y1="135" x2="556" y2="135" stroke="#c99b6a" stroke-width="1.4" marker-end="url(#mArrowO)"/>
+
+  <rect x="560" y="114" width="96" height="42" rx="7" fill="#fdf8f0" stroke="#e0c6a4"/>
+  <text x="608" y="140" font-size="10.2" font-weight="600" fill="#6b3f1e" text-anchor="middle">读一遍权重</text>
+  <line x1="658" y1="135" x2="672" y2="135" stroke="#c99b6a" stroke-width="1.4" marker-end="url(#mArrowO)"/>
+
+  <rect x="676" y="114" width="96" height="42" rx="7" fill="#fdf8f0" stroke="#e0c6a4"/>
+  <text x="724" y="140" font-size="10.2" font-weight="600" fill="#6b3f1e" text-anchor="middle">下一个 token</text>
+
+  <path d="M724,156 L724,176 L492,176 L492,158" fill="none" stroke="#c99b6a" stroke-width="1.3" marker-end="url(#mArrowO)"/>
+  <text x="608" y="192" font-size="9.6" fill="#8a4a1f" text-anchor="middle">一步一步，串行</text>
+
+  <text x="444" y="218" font-size="9.8" fill="#3b352c">· 只能串行：下一个要等上一个算完</text>
+  <text x="444" y="236" font-size="9.8" fill="#3b352c">· 每吐一个 token，都要把整个模型权重读一遍</text>
+  <text x="444" y="254" font-size="9.8" fill="#3b352c">· 卡在显存带宽上：算力大部分时间在等数据</text>
+  <text x="444" y="284" font-size="11.5" font-weight="700" fill="#8a4a1f">大头是「带宽」——零售价</text>
+
+  <!-- 底部结论 -->
+  <rect x="24" y="332" width="812" height="44" rx="8" fill="#f4efe4" stroke="#d9cfba"/>
+  <text x="430" y="359" font-size="10.8" font-weight="600" fill="#3b352c" text-anchor="middle">所以：输出单价常见是输入的 3~5 倍；缓存只能给输入前缀打折（约 0.1 倍价），输出没有折扣。</text>
+</svg>

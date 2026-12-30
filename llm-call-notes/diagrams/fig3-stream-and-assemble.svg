@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="484" viewBox="0 0 860 484" role="img" aria-label="收流与组块：把零碎的流拼回一条完整回复">
+  <defs>
+    <marker id="mArrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#b9a98a"/></marker>
+  </defs>
+  <style>text{font-family:"PingFang SC","Microsoft YaHei","Noto Sans SC","Hiragino Sans GB",sans-serif}</style>
+  <rect x="0" y="0" width="860" height="484" rx="16" fill="#fbf8f1"/>
+  <text x="24" y="36" font-size="19" font-weight="700" fill="#1c1812">收流与组块：把零碎的流拼回一条完整回复</text>
+  <text x="24" y="58" font-size="11" fill="#6e6557">各家流格式不同 → 先归一化成自己的小协议 → 再按编号把碎片拼成内容块</text>
+
+  <!-- col titles -->
+  <text x="24" y="88" font-size="11.5" font-weight="700" fill="#1c1812">原始流（两种主流风格）</text>
+  <text x="286" y="88" font-size="11.5" font-weight="700" fill="#1c1812">归一化成 7 种分片（dsh 为例）</text>
+  <text x="574" y="88" font-size="11.5" font-weight="700" fill="#1c1812">组块：拼回内容块</text>
+
+  <!-- col1 -->
+  <rect x="24" y="102" width="228" height="112" rx="10" fill="#e6e9fa" stroke="#bcc4ea"/>
+  <text x="38" y="126" font-size="11" font-weight="700" fill="#2f4490">扁平增量（OpenAI 老接口）</text>
+  <text x="38" y="150" font-size="10" fill="#3b352c">每个事件一小片：</text>
+  <text x="38" y="170" font-size="10" fill="#3b352c">文字 或 工具参数碎片</text>
+
+  <rect x="24" y="228" width="228" height="108" rx="10" fill="#f5eefb" stroke="#d6c5e8"/>
+  <text x="38" y="252" font-size="11" font-weight="700" fill="#5b3f8a">结构化块事件（Anthropic 等）</text>
+  <text x="38" y="276" font-size="10" fill="#3b352c">先宣告「块开始」</text>
+  <text x="38" y="296" font-size="10" fill="#3b352c">一串增量后「块结束」</text>
+  <text x="38" y="316" font-size="10" fill="#3b352c">（直接给拼好的整块）</text>
+
+  <line x1="252" y1="168" x2="282" y2="168" stroke="#b9a98a" stroke-width="1.4" marker-end="url(#mArrow)"/>
+  <line x1="252" y1="268" x2="282" y2="268" stroke="#b9a98a" stroke-width="1.4" marker-end="url(#mArrow)"/>
+
+  <!-- col2 rows -->
+  <rect x="286" y="102" width="256" height="38" rx="7" fill="#fbf9f4" stroke="#e6dcc8"/>
+  <text x="296" y="126" font-size="10" font-weight="700" fill="#2a251d">块开始</text>
+  <text x="382" y="126" font-size="9.2" fill="#5c5346">编号 0 · 文本块</text>
+
+  <rect x="286" y="146" width="256" height="38" rx="7" fill="#fbf9f4" stroke="#e6dcc8"/>
+  <text x="296" y="170" font-size="10" font-weight="700" fill="#2a251d">文本增量</text>
+  <text x="382" y="170" font-size="9.2" fill="#5c5346">编号 0 ·「让我看看…」</text>
+
+  <rect x="286" y="190" width="256" height="38" rx="7" fill="#fbf9f4" stroke="#e6dcc8"/>
+  <text x="296" y="214" font-size="10" font-weight="700" fill="#2a251d">思考增量</text>
+  <text x="382" y="214" font-size="9.2" fill="#5c5346">编号 1 ·「先读文件」</text>
+
+  <rect x="286" y="234" width="256" height="38" rx="7" fill="#fbf9f4" stroke="#e6dcc8"/>
+  <text x="296" y="258" font-size="10" font-weight="700" fill="#2a251d">工具参数增量</text>
+  <text x="382" y="258" font-size="9.2" fill="#5c5346">编号 2 · { path: …</text>
+
+  <rect x="286" y="278" width="256" height="38" rx="7" fill="#fbf9f4" stroke="#e6dcc8"/>
+  <text x="296" y="302" font-size="10" font-weight="700" fill="#2a251d">块结束</text>
+  <text x="382" y="302" font-size="9.2" fill="#5c5346">编号 1 → 思考块（完整）</text>
+
+  <rect x="286" y="322" width="256" height="38" rx="7" fill="#fbf9f4" stroke="#e6dcc8"/>
+  <text x="296" y="346" font-size="10" font-weight="700" fill="#2a251d">用量</text>
+  <text x="382" y="346" font-size="9.2" fill="#5c5346">用了多少 token</text>
+
+  <rect x="286" y="366" width="256" height="38" rx="7" fill="#fbf9f4" stroke="#e6dcc8"/>
+  <text x="296" y="390" font-size="10" font-weight="700" fill="#2a251d">结束</text>
+  <text x="382" y="390" font-size="9.0" fill="#5c5346">成功 / 失败 / 取消（只有一个）</text>
+
+  <line x1="542" y1="238" x2="570" y2="238" stroke="#b9a98a" stroke-width="1.4" marker-end="url(#mArrow)"/>
+
+  <!-- col3 -->
+  <rect x="574" y="102" width="262" height="72" rx="10" fill="#e6e9fa" stroke="#bcc4ea"/>
+  <text x="588" y="126" font-size="10.6" font-weight="700" fill="#2f4490">文本块</text>
+  <text x="588" y="150" font-size="10" fill="#3b352c">「让我看看需求…」</text>
+
+  <rect x="574" y="186" width="262" height="72" rx="10" fill="#f5eefb" stroke="#d6c5e8"/>
+  <text x="588" y="210" font-size="10.6" font-weight="700" fill="#5b3f8a">思考块</text>
+  <text x="588" y="234" font-size="10" fill="#3b352c">「先读一下这个文件」</text>
+
+  <rect x="574" y="270" width="262" height="108" rx="10" fill="#e9f4e3" stroke="#bfd9b1"/>
+  <text x="588" y="294" font-size="10.6" font-weight="700" fill="#2f6b3f">工具调用块</text>
+  <text x="588" y="320" font-size="10" fill="#3b352c">read_file({ path: … })</text>
+  <text x="588" y="346" font-size="9.6" fill="#6e6557">（可能有多个）</text>
+
+  <line x1="24" y1="420" x2="836" y2="420" stroke="#e2d8c4"/>
+  <text x="24" y="442" font-size="9.6" fill="#6e6557">三条硬约定：① 一个流只有一个结束（成功 / 失败 / 取消） ② 用量必须在结束之前到 ③ 工具参数全是半成品文字</text>
+  <text x="24" y="462" font-size="9.6" fill="#8a4a1f">提醒：结束原因是「长度上限」时，工具调用会被丢掉 —— 半截的调用不能执行。</text>
+</svg>

@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="494" viewBox="0 0 860 494" role="img" aria-label="四家方言：同一句话，四种口音">
+  <style>text{font-family:"PingFang SC","Microsoft YaHei","Noto Sans SC","Hiragino Sans GB",sans-serif}</style>
+  <rect x="0" y="0" width="860" height="494" rx="16" fill="#fbf8f1"/>
+  <text x="24" y="36" font-size="19" font-weight="700" fill="#1c1812">四家方言：同一句话，四种口音</text>
+  <text x="24" y="58" font-size="11" fill="#6e6557">差的就这几处：系统提示放哪、工具调用怎么表示、思考怎么回放、缓存怎么声明（括号里是各家的字段名）</text>
+
+  <!-- headers -->
+  <rect x="100" y="78" width="178" height="52" rx="8" fill="#e6e9fa" stroke="#bcc4ea"/>
+  <text x="112" y="100" font-size="11" font-weight="700" fill="#2f4490">OpenAI 对话补全</text>
+  <text x="112" y="118" font-size="9.4" fill="#5a6a9a">Chat Completions</text>
+
+  <rect x="286" y="78" width="178" height="52" rx="8" fill="#e3f2f1" stroke="#b3d6d2"/>
+  <text x="298" y="100" font-size="11" font-weight="700" fill="#256b66">OpenAI 响应接口</text>
+  <text x="298" y="118" font-size="9.4" fill="#4d8a84">Responses</text>
+
+  <rect x="472" y="78" width="178" height="52" rx="8" fill="#f5eefb" stroke="#d6c5e8"/>
+  <text x="484" y="100" font-size="11" font-weight="700" fill="#5b3f8a">Anthropic 消息接口</text>
+  <text x="484" y="118" font-size="9.4" fill="#7f669e">Messages</text>
+
+  <rect x="658" y="78" width="178" height="52" rx="8" fill="#fbf1e6" stroke="#e8cda9"/>
+  <text x="670" y="100" font-size="11" font-weight="700" fill="#8a4a1f">Google Gemini</text>
+  <text x="670" y="118" font-size="9.4" fill="#a9784a">generateContent</text>
+
+  <!-- row labels -->
+  <rect x="24" y="140" width="68" height="62" rx="8" fill="#f0e9da" stroke="#dcd0b8"/>
+  <text x="58" y="176" font-size="10.8" font-weight="700" fill="#5a4a2e" text-anchor="middle">系统提示</text>
+
+  <rect x="24" y="210" width="68" height="80" rx="8" fill="#f0e9da" stroke="#dcd0b8"/>
+  <text x="58" y="254" font-size="10.8" font-weight="700" fill="#5a4a2e" text-anchor="middle">工具调用</text>
+
+  <rect x="24" y="298" width="68" height="80" rx="8" fill="#f0e9da" stroke="#dcd0b8"/>
+  <text x="58" y="342" font-size="10.8" font-weight="700" fill="#5a4a2e" text-anchor="middle">思考回放</text>
+
+  <rect x="24" y="386" width="68" height="54" rx="8" fill="#f0e9da" stroke="#dcd0b8"/>
+  <text x="58" y="417" font-size="10.8" font-weight="700" fill="#5a4a2e" text-anchor="middle">缓存</text>
+
+  <!-- row 1 -->
+  <rect x="100" y="140" width="178" height="62" rx="8" fill="#fbf9f4" stroke="#e6dcc8"/>
+  <text x="112" y="168" font-size="10.2" font-weight="600" fill="#2a251d">一条系统消息</text>
+  <text x="112" y="187" font-size="9.2" fill="#7a6f5d">(system)</text>
+
+  <rect x="286" y="140" width="178" height="62" rx="8" fill="#fbf9f4" stroke="#e6dcc8"/>
+  <text x="298" y="168" font-size="10.2" font-weight="600" fill="#2a251d">独立字段</text>
+  <text x="298" y="187" font-size="9.2" fill="#7a6f5d">(instructions)</text>
+
+  <rect x="472" y="140" width="178" height="62" rx="8" fill="#fbf9f4" stroke="#e6dcc8"/>
+  <text x="484" y="168" font-size="10.2" font-weight="600" fill="#2a251d">顶层字段</text>
+  <text x="484" y="187" font-size="9.2" fill="#7a6f5d">(system)</text>
+
+  <rect x="658" y="140" width="178" height="62" rx="8" fill="#fbf9f4" stroke="#e6dcc8"/>
+  <text x="670" y="168" font-size="10.2" font-weight="600" fill="#2a251d">顶层字段</text>
+  <text x="670" y="187" font-size="9.2" fill="#7a6f5d">(systemInstruction)</text>
+
+  <!-- row 2 -->
+  <rect x="100" y="210" width="178" height="80" rx="8" fill="#fbf9f4" stroke="#e6dcc8"/>
+  <text x="112" y="238" font-size="10.2" font-weight="600" fill="#2a251d">工具调用列表 + 工具消息</text>
+  <text x="112" y="257" font-size="9" fill="#7a6f5d">(tool_calls / role: tool)</text>
+
+  <rect x="286" y="210" width="178" height="80" rx="8" fill="#fbf9f4" stroke="#e6dcc8"/>
+  <text x="298" y="238" font-size="10.2" font-weight="600" fill="#2a251d">工具调用条目</text>
+  <text x="298" y="257" font-size="9.2" fill="#7a6f5d">(function_call)</text>
+
+  <rect x="472" y="210" width="178" height="80" rx="8" fill="#fbf9f4" stroke="#e6dcc8"/>
+  <text x="484" y="240" font-size="10.2" font-weight="600" fill="#2a251d">工具调用块 → 工具结果块</text>
+  <text x="484" y="259" font-size="9.2" fill="#7a6f5d">(tool_use / tool_result)</text>
+
+  <rect x="658" y="210" width="178" height="80" rx="8" fill="#fbf9f4" stroke="#e6dcc8"/>
+  <text x="670" y="240" font-size="10.2" font-weight="600" fill="#2a251d">函数调用 / 函数结果</text>
+  <text x="670" y="259" font-size="9" fill="#7a6f5d">(functionCall / functionResponse)</text>
+
+  <!-- row 3 -->
+  <rect x="100" y="298" width="178" height="80" rx="8" fill="#fbf9f4" stroke="#e6dcc8"/>
+  <text x="112" y="332" font-size="10.2" font-weight="600" fill="#2a251d">少见（多数不回放）</text>
+
+  <rect x="286" y="298" width="178" height="80" rx="8" fill="#fbf9f4" stroke="#e6dcc8"/>
+  <text x="298" y="328" font-size="10.2" font-weight="600" fill="#2a251d">加密的思考内容</text>
+  <text x="298" y="347" font-size="9.2" fill="#7a6f5d">(encrypted_content)</text>
+
+  <rect x="472" y="298" width="178" height="80" rx="8" fill="#fbf9f4" stroke="#e6dcc8"/>
+  <text x="484" y="328" font-size="10.2" font-weight="600" fill="#2a251d">思考块 + 签名</text>
+  <text x="484" y="347" font-size="9.2" fill="#7a6f5d">(thinking + signature)</text>
+
+  <rect x="658" y="298" width="178" height="80" rx="8" fill="#fbf9f4" stroke="#e6dcc8"/>
+  <text x="670" y="328" font-size="10.2" font-weight="600" fill="#2a251d">思考块 + 签名</text>
+  <text x="670" y="347" font-size="9.2" fill="#7a6f5d">(thought + signature)</text>
+
+  <!-- row 4 -->
+  <rect x="100" y="386" width="178" height="54" rx="8" fill="#fbf9f4" stroke="#e6dcc8"/>
+  <text x="189" y="417" font-size="10.2" font-weight="600" fill="#2a251d" text-anchor="middle">自动</text>
+
+  <rect x="286" y="386" width="178" height="54" rx="8" fill="#fbf9f4" stroke="#e6dcc8"/>
+  <text x="375" y="417" font-size="10.2" font-weight="600" fill="#2a251d" text-anchor="middle">自动</text>
+
+  <rect x="472" y="386" width="178" height="54" rx="8" fill="#fbf9f4" stroke="#e6dcc8"/>
+  <text x="484" y="409" font-size="10.2" font-weight="600" fill="#2a251d">显式缓存标记</text>
+  <text x="484" y="426" font-size="9.2" fill="#7a6f5d">(cache_control)</text>
+
+  <rect x="658" y="386" width="178" height="54" rx="8" fill="#fbf9f4" stroke="#e6dcc8"/>
+  <text x="747" y="417" font-size="10.2" font-weight="600" fill="#2a251d" text-anchor="middle">显式 / 隐式</text>
+
+  <text x="24" y="466" font-size="9.8" fill="#6e6557">记不住字段名没关系：只要知道「四家各不相同、都要适配器来翻译」就够了。</text>
+</svg>

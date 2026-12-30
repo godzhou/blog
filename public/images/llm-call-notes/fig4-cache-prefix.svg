@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="462" viewBox="0 0 860 462" role="img" aria-label="缓存前缀：为什么「只追加、不改旧账」最省钱">
+  <defs>
+    <marker id="mArrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#8a8a8a"/></marker>
+  </defs>
+  <style>text{font-family:"PingFang SC","Microsoft YaHei","Noto Sans SC","Hiragino Sans GB",sans-serif}</style>
+  <rect x="0" y="0" width="860" height="462" rx="16" fill="#fbf8f1"/>
+  <text x="24" y="36" font-size="19" font-weight="700" fill="#1c1812">缓存前缀：为什么「只追加、不改旧账」最省钱</text>
+  <text x="24" y="58" font-size="11" fill="#6e6557">提示词缓存（prompt caching）本质是前缀匹配：两次请求开头一模一样，前一半就不用重算</text>
+
+  <!-- dashed prefix box -->
+  <rect x="74" y="74" width="548" height="140" rx="10" fill="none" stroke="#9a8f7a" stroke-width="1.2" stroke-dasharray="5 4"/>
+
+  <text x="24" y="116" font-size="11" font-weight="700" fill="#5a4a2e">上一轮</text>
+  <text x="24" y="182" font-size="11" font-weight="700" fill="#5a4a2e">这一轮</text>
+
+  <!-- row 1 -->
+  <rect x="84" y="86" width="116" height="50" rx="7" fill="#f3ecf9" stroke="#d6c5e8"/>
+  <text x="142" y="116" font-size="10.2" font-weight="600" fill="#5b4a7a" text-anchor="middle">系统提示</text>
+
+  <rect x="204" y="86" width="78" height="50" rx="7" fill="#f3ecf9" stroke="#d6c5e8"/>
+  <text x="243" y="116" font-size="10.2" font-weight="600" fill="#5b4a7a" text-anchor="middle">工具</text>
+
+  <rect x="286" y="86" width="128" height="50" rx="7" fill="#f3ecf9" stroke="#d6c5e8"/>
+  <text x="350" y="116" font-size="10.2" font-weight="600" fill="#5b4a7a" text-anchor="middle">历史（前几轮）</text>
+
+  <rect x="418" y="86" width="196" height="50" rx="7" fill="#f3ecf9" stroke="#d6c5e8"/>
+  <text x="516" y="116" font-size="10.2" font-weight="600" fill="#5b4a7a" text-anchor="middle">上一轮输入 + 输出</text>
+
+  <!-- row 1 right: reuse -->
+  <rect x="622" y="86" width="214" height="50" rx="7" fill="#e9f4e3" stroke="#bfd9b1"/>
+  <text x="729" y="116" font-size="10.6" font-weight="700" fill="#2f6b3f" text-anchor="middle">前缀一样 → 直接复用</text>
+
+  <!-- row 2 -->
+  <rect x="84" y="152" width="116" height="50" rx="7" fill="#e9f0fb" stroke="#bccbe8"/>
+  <text x="142" y="182" font-size="10.2" font-weight="600" fill="#3a5580" text-anchor="middle">系统提示</text>
+
+  <rect x="204" y="152" width="78" height="50" rx="7" fill="#e9f0fb" stroke="#bccbe8"/>
+  <text x="243" y="182" font-size="10.2" font-weight="600" fill="#3a5580" text-anchor="middle">工具</text>
+
+  <rect x="286" y="152" width="128" height="50" rx="7" fill="#e9f0fb" stroke="#bccbe8"/>
+  <text x="350" y="182" font-size="10.2" font-weight="600" fill="#3a5580" text-anchor="middle">历史（前几轮）</text>
+
+  <rect x="418" y="152" width="196" height="50" rx="7" fill="#e9f0fb" stroke="#bccbe8"/>
+  <text x="516" y="182" font-size="10.2" font-weight="600" fill="#3a5580" text-anchor="middle">上一轮输入 + 输出</text>
+
+  <rect x="622" y="152" width="214" height="50" rx="7" fill="#fbf1e6" stroke="#e8cda9"/>
+  <text x="729" y="182" font-size="10.6" font-weight="700" fill="#8a4a1f" text-anchor="middle">新增：这一轮</text>
+
+  <line x1="618" y1="132" x2="618" y2="152" stroke="#9a8f7a" stroke-width="1" stroke-dasharray="3 3"/>
+  <text x="729" y="226" font-size="9.8" fill="#8a4a1f" text-anchor="middle">只算这一截（新增）</text>
+
+  <!-- invalidation -->
+  <text x="24" y="262" font-size="12" font-weight="700" fill="#1c1812">改写哪儿，就从哪儿开始失效</text>
+
+  <rect x="24" y="274" width="196" height="74" rx="8" fill="#fbeaea" stroke="#e6c2c2"/>
+  <text x="36" y="300" font-size="10.6" font-weight="700" fill="#a13c3c">① 改历史里的字</text>
+  <text x="36" y="322" font-size="9.8" fill="#7a4a4a">从那一点起，后面全废</text>
+
+  <rect x="228" y="274" width="196" height="74" rx="8" fill="#fbeaea" stroke="#e6c2c2"/>
+  <text x="240" y="300" font-size="10.6" font-weight="700" fill="#a13c3c">② 改工具顺序或增删</text>
+  <text x="240" y="322" font-size="9.8" fill="#7a4a4a">从工具段起失效</text>
+
+  <rect x="432" y="274" width="196" height="74" rx="8" fill="#fbeaea" stroke="#e6c2c2"/>
+  <text x="444" y="300" font-size="10.6" font-weight="700" fill="#a13c3c">③ 系统提示里塞时间戳</text>
+  <text x="444" y="322" font-size="9.8" fill="#7a4a4a">从开头就失效</text>
+
+  <rect x="636" y="274" width="196" height="74" rx="8" fill="#fbeaea" stroke="#e6c2c2"/>
+  <text x="648" y="300" font-size="10.6" font-weight="700" fill="#a13c3c">④ 压缩或替换历史</text>
+  <text x="648" y="322" font-size="9.8" fill="#7a4a4a">从被替换的地方起失效</text>
+
+  <!-- rules -->
+  <rect x="24" y="362" width="812" height="36" rx="8" fill="#e9f4e3" stroke="#bfd9b1"/>
+  <text x="430" y="385" font-size="10.6" font-weight="600" fill="#2f6b3f" text-anchor="middle">三条守则：稳定在前 · 易变在后 · 只追加、不改旧账（工具顺序也要固定）</text>
+
+  <text x="24" y="420" font-size="9.4" fill="#6e6557">怎么开：Anthropic 在内容块上显式打缓存标记（最多 4 个断点，5 分钟 / 可申请 1 小时）；OpenAI、DeepSeek 自动。</text>
+  <text x="24" y="438" font-size="9.4" fill="#6e6557">价格（公开资料）：写入约 1.25~2 倍，命中读取约 0.1 倍。</text>
+</svg>

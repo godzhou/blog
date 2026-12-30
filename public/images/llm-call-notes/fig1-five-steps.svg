@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="452" viewBox="0 0 860 452" role="img" aria-label="一次模型调用的 5 步：从组装到结账">
+  <defs>
+    <marker id="mArrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#b9a98a"/></marker>
+    <marker id="mDown" viewBox="0 0 10 10" refX="5" refY="8" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,0 L5,10 Z" fill="#b9a98a"/></marker>
+  </defs>
+  <style>text{font-family:"PingFang SC","Microsoft YaHei","Noto Sans SC","Hiragino Sans GB",sans-serif}</style>
+  <rect x="0" y="0" width="860" height="452" rx="16" fill="#fbf8f1"/>
+  <text x="24" y="36" font-size="19" font-weight="700" fill="#1c1812">一次模型调用的 5 步：从组装到结账</text>
+  <text x="24" y="58" font-size="11" fill="#6e6557">一次尝试（attempt）从开始到结束的时间线；上面那几条横切面，跨多次调用都成立</text>
+
+  <!-- 横切面 band -->
+  <rect x="24" y="76" width="812" height="92" rx="10" fill="#f1ebdd" stroke="#d9cfba" stroke-width="1"/>
+  <text x="40" y="97" font-size="11.5" font-weight="700" fill="#5a4a2e">横切面（跨多次调用，按能力切）—— 套在整条流水线上</text>
+
+  <rect x="40" y="106" width="148" height="50" rx="7" fill="#e6e9fa" stroke="#bcc4ea"/>
+  <text x="52" y="126" font-size="10.5" font-weight="700" fill="#2f4490">调度 · 路由</text>
+  <text x="52" y="144" font-size="9.6" fill="#3b352c">谁在调 / 用哪个模型</text>
+
+  <rect x="196" y="106" width="148" height="50" rx="7" fill="#e9f4e3" stroke="#bfd9b1"/>
+  <text x="208" y="126" font-size="10.5" font-weight="700" fill="#2f6b3f">缓存 · 前缀</text>
+  <text x="208" y="144" font-size="9.6" fill="#3b352c">让「前一半」复用</text>
+
+  <rect x="352" y="106" width="148" height="50" rx="7" fill="#f5eefb" stroke="#d6c5e8"/>
+  <text x="364" y="126" font-size="10.5" font-weight="700" fill="#5b3f8a">上下文 · 压缩</text>
+  <text x="364" y="144" font-size="9.6" fill="#3b352c">满了怎么腾地方</text>
+
+  <rect x="508" y="106" width="148" height="50" rx="7" fill="#fbf1e6" stroke="#e8cda9"/>
+  <text x="520" y="126" font-size="10.5" font-weight="700" fill="#8a4a1f">失败 · 重试</text>
+  <text x="520" y="144" font-size="9.6" fill="#3b352c">错了怎么恢复</text>
+
+  <rect x="664" y="106" width="148" height="50" rx="7" fill="#e3f2f1" stroke="#b3d6d2"/>
+  <text x="676" y="126" font-size="10.5" font-weight="700" fill="#256b66">观测 · 成本</text>
+  <text x="676" y="144" font-size="9.6" fill="#3b352c">把账算清</text>
+
+  <line x1="430" y1="168" x2="430" y2="184" stroke="#b9a98a" stroke-width="1.2" stroke-dasharray="3 3" marker-end="url(#mDown)"/>
+
+  <!-- step cards -->
+  <rect x="26" y="190" width="144" height="184" rx="10" fill="#e6e9fa" stroke="#bcc4ea"/>
+  <text x="38" y="216" font-size="11.5" font-weight="700" fill="#2f4490">① 组装请求</text>
+  <text x="38" y="244" font-size="10" fill="#3b352c">system prompt</text>
+  <text x="38" y="262" font-size="10" fill="#3b352c">+ messages</text>
+  <text x="38" y="280" font-size="10" fill="#3b352c">tools + 参数</text>
+  <line x1="38" y1="298" x2="158" y2="298" stroke="#cfd5ef"/>
+  <text x="38" y="320" font-size="9.4" fill="#5a6a9a">写好一张点菜单</text>
+
+  <line x1="171" y1="282" x2="190" y2="282" stroke="#b9a98a" stroke-width="1.4" marker-end="url(#mArrow)"/>
+
+  <rect x="192" y="190" width="144" height="184" rx="10" fill="#e9f4e3" stroke="#bfd9b1"/>
+  <text x="204" y="216" font-size="11.5" font-weight="700" fill="#2f6b3f">② 翻译成方言</text>
+  <text x="204" y="244" font-size="10" fill="#3b352c">翻成这家服务商</text>
+  <text x="204" y="262" font-size="10" fill="#3b352c">听得懂的格式</text>
+  <line x1="204" y1="298" x2="324" y2="298" stroke="#cfe3c4"/>
+  <text x="204" y="320" font-size="9.4" fill="#4f7a5a">服务员翻成后厨行话</text>
+
+  <line x1="337" y1="282" x2="356" y2="282" stroke="#b9a98a" stroke-width="1.4" marker-end="url(#mArrow)"/>
+
+  <rect x="358" y="190" width="144" height="184" rx="10" fill="#f5eefb" stroke="#d6c5e8"/>
+  <text x="370" y="216" font-size="11.5" font-weight="700" fill="#5b3f8a">③ 收流</text>
+  <text x="370" y="244" font-size="10" fill="#3b352c">模型一边想一边</text>
+  <text x="370" y="262" font-size="10" fill="#3b352c">吐字，把流接住</text>
+  <line x1="370" y1="298" x2="490" y2="298" stroke="#e2d4ef"/>
+  <text x="370" y="320" font-size="9.4" fill="#6f5896">后厨边做边报进度</text>
+
+  <line x1="503" y1="282" x2="522" y2="282" stroke="#b9a98a" stroke-width="1.4" marker-end="url(#mArrow)"/>
+
+  <rect x="524" y="190" width="144" height="184" rx="10" fill="#fbf1e6" stroke="#e8cda9"/>
+  <text x="536" y="216" font-size="11.5" font-weight="700" fill="#8a4a1f">④ 组块</text>
+  <text x="536" y="244" font-size="10" fill="#3b352c">碎片拼回一段话</text>
+  <text x="536" y="262" font-size="10" fill="#3b352c">+ 几个工具调用</text>
+  <line x1="536" y1="298" x2="656" y2="298" stroke="#eedcc2"/>
+  <text x="536" y="320" font-size="9.4" fill="#9a6436">把进度拼成一桌菜</text>
+
+  <line x1="669" y1="282" x2="688" y2="282" stroke="#b9a98a" stroke-width="1.4" marker-end="url(#mArrow)"/>
+
+  <rect x="690" y="190" width="144" height="184" rx="10" fill="#e3f2f1" stroke="#b3d6d2"/>
+  <text x="702" y="216" font-size="11.5" font-weight="700" fill="#256b66">⑤ 记用量</text>
+  <text x="702" y="244" font-size="10" fill="#3b352c">这次花了多少</text>
+  <text x="702" y="262" font-size="10" fill="#3b352c">token，记下来</text>
+  <text x="702" y="280" font-size="10" fill="#3b352c">（usage）</text>
+  <line x1="702" y1="298" x2="822" y2="298" stroke="#c5e0dd"/>
+  <text x="702" y="320" font-size="9.4" fill="#3d7d77">最后结账</text>
+
+  <!-- footnotes -->
+  <line x1="24" y1="392" x2="836" y2="392" stroke="#e2d8c4"/>
+  <text x="24" y="412" font-size="9.6" fill="#6e6557">· 一次尝试（attempt）= 一次真正发到模型服务商（provider）的请求；失败重试一次，就是新的一次尝试。</text>
+  <text x="24" y="430" font-size="9.6" fill="#6e6557">· 横切面不是第 6、第 7 步，而是「套在每一步上」的主题；第七节展开。</text>
+</svg>

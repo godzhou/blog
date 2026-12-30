@@ -194,3 +194,4 @@ for f in fig1-x fig2-x; do curl -sS -o /dev/null -w "%{http_code} %{size_downloa
 | 2026-12-26 | `agent-notes` | 读懂 Agent：Harness、Session 与一次对话的上下文 | 5 | 5441b49 / d841817 |
 | 2026-12-27 | `dsh-adv-notes` | 读懂 dsh 进阶：Skill 加载、Cordis 机制、运行预设与会话记忆 | 5 | 0e436c7 / e62d9e6 |
 | 2026-12-28 | `subagent-notes` | 读懂子代理：委派、上下文隔离与各家的分工策略 | 6 | f9864b9 |
+| 2026-12-30 | `llm-call-notes` | 读懂 LLM 调用：一次大模型请求的 5 步，与各家 Agent 的改造 | 6 | 83f0195 |

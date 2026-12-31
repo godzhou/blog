@@ -196,3 +196,4 @@ for f in fig1-x fig2-x; do curl -sS -o /dev/null -w "%{http_code} %{size_downloa
 | 2026-12-28 | `subagent-notes` | 读懂子代理：委派、上下文隔离与各家的分工策略 | 6 | f9864b9 |
 | 2026-12-30 | `llm-call-notes` | 读懂 LLM 调用：一次大模型请求的 5 步，与各家 Agent 的改造 | 6 | 83f0195 |
 | 2026-12-30 | `token-cache-notes` | 读懂 token 与缓存：大模型怎么计费，缓存怎么省钱 | 7 | 281bb5f |
+| 2026-12-31 | `thinking-notes` | 读懂模型思考：大模型的「深度思考」到底在做什么 | 8 | 3182a86 |

@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="570" viewBox="0 0 860 570" role="img" aria-label="档位 = 在同一条能力曲线上取一个点">
+  <style>text{font-family:"PingFang SC","Microsoft YaHei","Noto Sans SC","Hiragino Sans GB",sans-serif}</style>
+  <rect x="0" y="0" width="860" height="570" rx="16" fill="#fbf8f1"/>
+  <text x="24" y="36" font-size="19" font-weight="700" fill="#1c1812">档位 = 在同一条能力曲线上取一个点</text>
+  <text x="24" y="58" font-size="11" fill="#6e6557">同一个模型、同一套权重：RL 先练出「可变长度思考」的能力曲线，推理时的档位只是在曲线上挑一处</text>
+
+  <!-- 左侧四张卡 -->
+  <rect x="24" y="80" width="280" height="82" rx="9" fill="#f1ede4" stroke="#d9cfba"/>
+  <text x="40" y="102" font-size="11" font-weight="700" fill="#5a4a2e">硬预算</text>
+  <text x="40" y="122" font-size="9.2" fill="#3b352c">给思考 token 定上限，到点强制收尾</text>
+  <text x="40" y="140" font-size="9.2" fill="#3b352c">例：budget_tokens、thinking_budget</text>
+  <text x="40" y="156" font-size="8.8" fill="#8a8170">Claude 早期、Gemini 2.5</text>
+
+  <rect x="24" y="170" width="280" height="96" rx="9" fill="#f3ecf9" stroke="#d6c5e8"/>
+  <text x="40" y="192" font-size="11" font-weight="700" fill="#5b4a7a">软档位</text>
+  <text x="40" y="212" font-size="9.2" fill="#3b352c">给一个档位名，模型决定想多长</text>
+  <text x="40" y="230" font-size="9.2" fill="#3b352c">例：reasoning_effort、thinking_level、effort</text>
+  <text x="40" y="248" font-size="8.8" fill="#8a8170">GPT-5、Gemini 3、Claude 新代</text>
+
+  <rect x="24" y="274" width="280" height="82" rx="9" fill="#e9f4e3" stroke="#bfd9b1"/>
+  <text x="40" y="296" font-size="11" font-weight="700" fill="#2f6b3f">自适应 / 混合</text>
+  <text x="40" y="316" font-size="9.2" fill="#3b352c">模型按题自己选长度，也能关掉</text>
+  <text x="40" y="334" font-size="9.2" fill="#3b352c">例：adaptive thinking、dynamic thinking</text>
+  <text x="40" y="350" font-size="8.8" fill="#8a8170">Claude、Gemini、Qwen3</text>
+
+  <rect x="24" y="364" width="280" height="92" rx="9" fill="#fbf1e6" stroke="#e8cda9"/>
+  <text x="40" y="386" font-size="10.2" font-weight="700" fill="#8a4a1f">还有一招：预算强制（budget forcing）</text>
+  <text x="40" y="406" font-size="8.8" fill="#3b352c">想让它多想：追加「Wait」；想让它停：到点强制结束</text>
+  <text x="40" y="424" font-size="8.8" fill="#3b352c">s1：1000 条样本、16 张 H100、26 分钟</text>
+  <text x="40" y="442" font-size="8.8" fill="#3b352c">竞赛数学超过 o1-preview 约 27%</text>
+
+  <!-- 能力曲线 -->
+  <line x1="350" y1="100" x2="350" y2="430" stroke="#b9a98a" stroke-width="1.2"/>
+  <line x1="350" y1="430" x2="780" y2="430" stroke="#b9a98a" stroke-width="1.2"/>
+  <text x="350" y="92" font-size="9.4" fill="#6e6557">答对率</text>
+  <text x="780" y="92" font-size="8.8" fill="#8a8170" text-anchor="end">（曲线为示意：不是实测数据）</text>
+  <text x="354" y="448" font-size="9.2" fill="#6e6557">短</text>
+  <text x="780" y="448" font-size="9.2" fill="#6e6557" text-anchor="end">思考长度（token 数）</text>
+
+  <line x1="420" y1="360" x2="420" y2="430" stroke="#ddd3c0" stroke-width="1" stroke-dasharray="3 3"/>
+  <line x1="500" y1="290" x2="500" y2="430" stroke="#ddd3c0" stroke-width="1" stroke-dasharray="3 3"/>
+  <line x1="590" y1="235" x2="590" y2="430" stroke="#ddd3c0" stroke-width="1" stroke-dasharray="3 3"/>
+  <line x1="685" y1="210" x2="685" y2="430" stroke="#ddd3c0" stroke-width="1" stroke-dasharray="3 3"/>
+
+  <path d="M365,415 C385,392 395,375 420,360 C443,332 470,310 500,290 C528,268 560,248 590,235 C625,222 655,215 685,210 L760,207" fill="none" stroke="#4a3f9e" stroke-width="2.4"/>
+
+  <circle cx="420" cy="360" r="4.5" fill="#fffdf9" stroke="#4a3f9e" stroke-width="1.8"/>
+  <text x="420" y="345" font-size="9.4" fill="#3a3580" text-anchor="middle">low</text>
+  <circle cx="500" cy="290" r="4.5" fill="#fffdf9" stroke="#4a3f9e" stroke-width="1.8"/>
+  <text x="500" y="275" font-size="9.4" fill="#3a3580" text-anchor="middle">medium</text>
+  <circle cx="590" cy="235" r="4.5" fill="#fffdf9" stroke="#4a3f9e" stroke-width="1.8"/>
+  <text x="590" y="220" font-size="9.4" fill="#3a3580" text-anchor="middle">high</text>
+  <circle cx="685" cy="210" r="4.5" fill="#fffdf9" stroke="#4a3f9e" stroke-width="1.8"/>
+  <text x="685" y="195" font-size="9.4" fill="#3a3580" text-anchor="middle">max</text>
+
+  <text x="420" y="420" font-size="8.8" fill="#6e6557">越往右，每多一张草稿纸换来的提升越小</text>
+
+  <!-- 要点 -->
+  <rect x="24" y="478" width="812" height="70" rx="9" fill="#f4efe4" stroke="#d9cfba"/>
+  <text x="42" y="503" font-size="10.2" font-weight="600" fill="#1c1812">要点：档位不是「换个更聪明的模型」，而是「同一套权重，草稿纸发多长」——所以收益递减是常态。</text>
+  <text x="42" y="525" font-size="9.2" fill="#6e6557">各家默认档还在变；生产环境建议显式设置。</text>
+</svg>

@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="450" viewBox="0 0 860 450" role="img" aria-label="同一个自回归循环：普通回答 vs 带思考的回答">
+  <defs>
+    <marker id="mArrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#b9a98a"/></marker>
+    <marker id="mArrowB" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#3a5580"/></marker>
+    <marker id="mArrowP" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#5b4a7a"/></marker>
+  </defs>
+  <style>text{font-family:"PingFang SC","Microsoft YaHei","Noto Sans SC","Hiragino Sans GB",sans-serif}</style>
+  <rect x="0" y="0" width="860" height="450" rx="16" fill="#fbf8f1"/>
+  <text x="24" y="36" font-size="19" font-weight="700" fill="#1c1812">同一个自回归循环：普通回答 vs 带思考的回答</text>
+  <text x="24" y="58" font-size="11" fill="#6e6557">每个新 token 立刻成为下一步的输入——机制完全一样，区别在训练出来的用法与配置</text>
+
+  <!-- 普通回答 -->
+  <text x="24" y="96" font-size="11" font-weight="700" fill="#1c1812">普通回答</text>
+  <rect x="24" y="108" width="88" height="38" rx="7" fill="#f1ede4" stroke="#d9cfba"/>
+  <text x="68" y="132" font-size="10.2" font-weight="600" fill="#5a4a2e" text-anchor="middle">用户消息</text>
+  <line x1="116" y1="127" x2="130" y2="127" stroke="#b9a98a" stroke-width="1.3" marker-end="url(#mArrow)"/>
+
+  <rect x="130" y="108" width="104" height="38" rx="7" fill="#e9f0fb" stroke="#bccbe8"/>
+  <text x="182" y="132" font-size="10" font-weight="600" fill="#3a5580" text-anchor="middle">答案 token 1</text>
+  <line x1="238" y1="127" x2="252" y2="127" stroke="#b9a98a" stroke-width="1.3" marker-end="url(#mArrow)"/>
+
+  <rect x="256" y="108" width="104" height="38" rx="7" fill="#e9f0fb" stroke="#bccbe8"/>
+  <text x="308" y="132" font-size="10" font-weight="600" fill="#3a5580" text-anchor="middle">答案 token 2</text>
+
+  <text x="374" y="132" font-size="13" fill="#8a8170" text-anchor="middle">……</text>
+
+  <line x1="384" y1="127" x2="398" y2="127" stroke="#b9a98a" stroke-width="1.3" marker-end="url(#mArrow)"/>
+  <rect x="402" y="108" width="104" height="38" rx="7" fill="#e9f0fb" stroke="#bccbe8"/>
+  <text x="454" y="132" font-size="10" font-weight="600" fill="#3a5580" text-anchor="middle">答案 token n</text>
+  <line x1="510" y1="127" x2="524" y2="127" stroke="#b9a98a" stroke-width="1.3" marker-end="url(#mArrow)"/>
+  <text x="534" y="132" font-size="10.4" font-weight="600" fill="#5a4a2e">答完</text>
+
+  <path d="M454,146 L454,166 L68,166 L68,150" fill="none" stroke="#3a5580" stroke-width="1.1" stroke-dasharray="3 3" marker-end="url(#mArrowB)"/>
+  <text x="261" y="184" font-size="9.4" fill="#6e6557" text-anchor="middle">每个输出立刻接回上下文，成为下一步输入</text>
+
+  <!-- 带思考的回答 -->
+  <text x="24" y="220" font-size="11" font-weight="700" fill="#1c1812">带思考的回答</text>
+  <text x="295" y="240" font-size="9.6" font-weight="600" fill="#5b4a7a" text-anchor="middle">思考段（草稿：给模型自己用）</text>
+  <text x="570" y="240" font-size="9.6" font-weight="600" fill="#3a5580" text-anchor="middle">答案段（给用户看）</text>
+
+  <rect x="24" y="248" width="88" height="38" rx="7" fill="#f1ede4" stroke="#d9cfba"/>
+  <text x="68" y="272" font-size="10.2" font-weight="600" fill="#5a4a2e" text-anchor="middle">用户消息</text>
+  <line x1="116" y1="267" x2="130" y2="267" stroke="#b9a98a" stroke-width="1.3" marker-end="url(#mArrow)"/>
+
+  <rect x="134" y="248" width="96" height="38" rx="7" fill="#f3ecf9" stroke="#d6c5e8"/>
+  <text x="182" y="272" font-size="9.6" font-weight="600" fill="#5b4a7a" text-anchor="middle">思考 token 1</text>
+  <rect x="234" y="248" width="96" height="38" rx="7" fill="#f3ecf9" stroke="#d6c5e8"/>
+  <text x="282" y="272" font-size="9.6" font-weight="600" fill="#5b4a7a" text-anchor="middle">思考 token 2</text>
+  <text x="345" y="272" font-size="13" fill="#8a8170" text-anchor="middle">……</text>
+  <rect x="360" y="248" width="96" height="38" rx="7" fill="#f3ecf9" stroke="#d6c5e8"/>
+  <text x="408" y="272" font-size="9.6" font-weight="600" fill="#5b4a7a" text-anchor="middle">思考 token k</text>
+  <line x1="460" y1="267" x2="474" y2="267" stroke="#b9a98a" stroke-width="1.3" marker-end="url(#mArrow)"/>
+
+  <rect x="478" y="248" width="90" height="38" rx="7" fill="#e9f0fb" stroke="#bccbe8"/>
+  <text x="523" y="272" font-size="9.6" font-weight="600" fill="#3a5580" text-anchor="middle">答案 token 1</text>
+  <rect x="572" y="248" width="90" height="38" rx="7" fill="#e9f0fb" stroke="#bccbe8"/>
+  <text x="617" y="272" font-size="9.6" font-weight="600" fill="#3a5580" text-anchor="middle">答案 token n</text>
+  <line x1="666" y1="267" x2="680" y2="267" stroke="#b9a98a" stroke-width="1.3" marker-end="url(#mArrow)"/>
+  <text x="690" y="272" font-size="10.4" font-weight="600" fill="#5a4a2e">答完</text>
+
+  <path d="M617,286 L617,304 L68,304 L68,290" fill="none" stroke="#5b4a7a" stroke-width="1.1" stroke-dasharray="3 3" marker-end="url(#mArrowP)"/>
+  <text x="430" y="322" font-size="9.4" fill="#6e6557" text-anchor="middle">思考段写出来的 token 也一样：成为下一步的输入，直到切到答案段</text>
+
+  <!-- 三张卡 -->
+  <rect x="24" y="340" width="256" height="86" rx="9" fill="#e9f0fb" stroke="#bccbe8"/>
+  <text x="40" y="362" font-size="11" font-weight="700" fill="#3a5580">机制：同一台发动机</text>
+  <text x="40" y="382" font-size="9.4" fill="#3b352c">普通回答也是自回归：</text>
+  <text x="40" y="399" font-size="9.4" fill="#3b352c">逐 token，输出立刻接回输入</text>
+
+  <rect x="292" y="340" width="256" height="86" rx="9" fill="#f3ecf9" stroke="#d6c5e8"/>
+  <text x="308" y="362" font-size="11" font-weight="700" fill="#5b4a7a">训练：用法是练出来的</text>
+  <text x="308" y="382" font-size="9.4" fill="#3b352c">普通：「问题 → 答案」</text>
+  <text x="308" y="399" font-size="9.4" fill="#3b352c">带思考：SFT + RL 练「先写草稿」</text>
+
+  <rect x="560" y="340" width="276" height="86" rx="9" fill="#e9f4e3" stroke="#bfd9b1"/>
+  <text x="576" y="362" font-size="11" font-weight="700" fill="#2f6b3f">配置：分段与档位</text>
+  <text x="576" y="382" font-size="9.4" fill="#3b352c">特殊标记划出思考段</text>
+  <text x="576" y="399" font-size="9.4" fill="#3b352c">档位 / 预算调长短；回放带签名</text>
+</svg>

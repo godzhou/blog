@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="446" viewBox="0 0 860 446" role="img" aria-label="怎么练出来：提示 → SFT → RL → 蒸馏">
+  <defs>
+    <marker id="mArrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#b9a98a"/></marker>
+  </defs>
+  <style>text{font-family:"PingFang SC","Microsoft YaHei","Noto Sans SC","Hiragino Sans GB",sans-serif}</style>
+  <rect x="0" y="0" width="860" height="446" rx="16" fill="#fbf8f1"/>
+  <text x="24" y="36" font-size="19" font-weight="700" fill="#1c1812">怎么练出来：提示 → SFT → RL → 蒸馏</text>
+  <text x="24" y="58" font-size="11" fill="#6e6557">生成没变——变的是训练：RL 只按最终对错给奖励，把「验证、回溯」筛出来放大</text>
+
+  <!-- ① 预训练 -->
+  <rect x="28" y="78" width="148" height="132" rx="9" fill="#e9f0fb" stroke="#bccbe8"/>
+  <text x="42" y="100" font-size="10.4" font-weight="700" fill="#3a5580">① 预训练</text>
+  <text x="42" y="124" font-size="8.8" fill="#3b352c">语料里有大量</text>
+  <text x="42" y="141" font-size="8.8" fill="#3b352c">带步骤的解答、教程；</text>
+  <text x="42" y="158" font-size="8.8" fill="#3b352c">会写，只是默认不写</text>
+
+  <line x1="180" y1="144" x2="188" y2="144" stroke="#b9a98a" stroke-width="1.3" marker-end="url(#mArrow)"/>
+
+  <!-- ② CoT 提示 -->
+  <rect x="192" y="78" width="148" height="132" rx="9" fill="#e9f4e3" stroke="#bfd9b1"/>
+  <text x="206" y="100" font-size="10.4" font-weight="700" fill="#2f6b3f">② CoT 提示</text>
+  <text x="206" y="124" font-size="8.8" fill="#3b352c">不改权重，给示例</text>
+  <text x="206" y="141" font-size="8.8" fill="#3b352c">它就开始写步骤</text>
+  <text x="206" y="158" font-size="8.8" fill="#3b352c">GSM8K 17.9→56.9%</text>
+
+  <line x1="344" y1="144" x2="352" y2="144" stroke="#b9a98a" stroke-width="1.3" marker-end="url(#mArrow)"/>
+
+  <!-- ③ SFT -->
+  <rect x="356" y="78" width="148" height="132" rx="9" fill="#e3f2f1" stroke="#b3d6d2"/>
+  <text x="370" y="100" font-size="10.4" font-weight="700" fill="#256b66">③ SFT 冷启动</text>
+  <text x="370" y="124" font-size="8.8" fill="#3b352c">几千条长思考示范</text>
+  <text x="370" y="141" font-size="8.8" fill="#3b352c">教「先写草稿」的</text>
+  <text x="370" y="158" font-size="8.8" fill="#3b352c">格式与语气（R1）</text>
+
+  <line x1="508" y1="144" x2="516" y2="144" stroke="#b9a98a" stroke-width="1.3" marker-end="url(#mArrow)"/>
+
+  <!-- ④ RL -->
+  <rect x="520" y="78" width="148" height="132" rx="9" fill="#fbf1e6" stroke="#e8cda9"/>
+  <text x="534" y="100" font-size="10.4" font-weight="700" fill="#8a4a1f">④ RL（关键）</text>
+  <text x="534" y="124" font-size="8.8" fill="#3b352c">只按最终对错奖励</text>
+  <text x="534" y="141" font-size="8.8" fill="#3b352c">GRPO 组内相对更新</text>
+  <text x="534" y="158" font-size="8.8" fill="#3b352c">R1-Zero 8.2k 步 aha</text>
+
+  <line x1="672" y1="144" x2="680" y2="144" stroke="#b9a98a" stroke-width="1.3" marker-end="url(#mArrow)"/>
+
+  <!-- ⑤ 蒸馏 -->
+  <rect x="684" y="78" width="148" height="132" rx="9" fill="#f3ecf9" stroke="#d6c5e8"/>
+  <text x="698" y="100" font-size="10.4" font-weight="700" fill="#5b4a7a">⑤ 蒸馏</text>
+  <text x="698" y="124" font-size="8.8" fill="#3b352c">强模型采样、挑对的</text>
+  <text x="698" y="141" font-size="8.8" fill="#3b352c">SFT 教小模型</text>
+  <text x="698" y="158" font-size="8.8" fill="#3b352c">R1 蒸 6 个 /</text>
+  <text x="698" y="173" font-size="8.8" fill="#3b352c">s1 1000 条</text>
+
+  <!-- 两张补充卡 -->
+  <rect x="24" y="222" width="400" height="92" rx="9" fill="#f3ecf9" stroke="#d6c5e8"/>
+  <text x="40" y="244" font-size="10.8" font-weight="700" fill="#5b4a7a">为什么 RL 能冒出「验证 / 回溯」</text>
+  <text x="40" y="264" font-size="9.2" fill="#3b352c">模型本来就会偶尔验证、换路；</text>
+  <text x="40" y="281" font-size="9.2" fill="#3b352c">这类轨迹更容易答对 → 奖励更高 → 被放大。</text>
+  <text x="40" y="298" font-size="9.2" fill="#3b352c">不是人写规则，是把概率里的好策略筛出来。</text>
+
+  <rect x="436" y="222" width="400" height="92" rx="9" fill="#f4efe4" stroke="#d9cfba"/>
+  <text x="452" y="244" font-size="10.8" font-weight="700" fill="#5a4a2e">另一条路：过程奖励（PRM）</text>
+  <text x="452" y="264" font-size="9.2" fill="#3b352c">每一步打分（OpenAI《Let's Verify Step by Step》）；</text>
+  <text x="452" y="281" font-size="9.2" fill="#3b352c">R1 没采用：难训、容易被钻空子。</text>
+  <text x="452" y="298" font-size="9.2" fill="#3b352c">现在主流：可验证奖励上的 RL（RLVR）。</text>
+
+  <!-- 推理时 -->
+  <rect x="24" y="324" width="812" height="74" rx="9" fill="#e9f4e3" stroke="#bfd9b1"/>
+  <text x="40" y="346" font-size="10.8" font-weight="700" fill="#2f6b3f">推理时：还是一模一样的自回归</text>
+  <text x="40" y="366" font-size="9.4" fill="#3b352c">特殊标记分段（思考段 / 答案段）· 档位 / 预算调长度 · 跨轮回放带签名</text>
+  <text x="40" y="384" font-size="9.4" fill="#3b352c">给不给用户看是企业选择：R1 公开 reasoning_content；o1 只给思考摘要。</text>
+
+  <text x="24" y="422" font-size="9.8" fill="#6e6557">一句话：预训练给先验，提示唤醒它，SFT 教格式，RL 把「有用的思考」筛成习惯，蒸馏把它复制给小模型。</text>
+</svg>

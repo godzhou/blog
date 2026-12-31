@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="490" viewBox="0 0 860 490" role="img" aria-label="为什么这样有效：五个机制">
+  <style>text{font-family:"PingFang SC","Microsoft YaHei","Noto Sans SC","Hiragino Sans GB",sans-serif}</style>
+  <rect x="0" y="0" width="860" height="490" rx="16" fill="#fbf8f1"/>
+  <text x="24" y="36" font-size="19" font-weight="700" fill="#1c1812">为什么这样有效：五个机制</text>
+  <text x="24" y="58" font-size="11" fill="#6e6557">把草稿上的动作，对应到它能起作用的原因</text>
+
+  <rect x="24" y="78" width="812" height="52" rx="9" fill="#e9f0fb" stroke="#bccbe8"/>
+  <text x="44" y="109" font-size="11.5" font-weight="700" fill="#3a5580">① 串行算力</text>
+  <text x="210" y="109" font-size="10.2" fill="#3b352c">每个 token 的计算量固定；写 K 个思考 token = 把计算深度从 1 步延成 K 步</text>
+
+  <rect x="24" y="138" width="812" height="52" rx="9" fill="#e9f4e3" stroke="#bfd9b1"/>
+  <text x="44" y="169" font-size="11.5" font-weight="700" fill="#2f6b3f">② 外部工作记忆</text>
+  <text x="210" y="169" font-size="10.2" fill="#3b352c">中间量写成 token 进上下文，下一步的注意力直接看得见——不用挤在隐状态里</text>
+
+  <rect x="24" y="198" width="812" height="52" rx="9" fill="#e3f2f1" stroke="#b3d6d2"/>
+  <text x="44" y="229" font-size="11.5" font-weight="700" fill="#256b66">③ 搜索 + 验证</text>
+  <text x="210" y="229" font-size="10.2" fill="#3b352c">尝试写在纸面上，才有「回头改」的位置；RL 又把验证 / 回溯练成有回报的习惯</text>
+
+  <rect x="24" y="258" width="812" height="52" rx="9" fill="#fbf1e6" stroke="#e8cda9"/>
+  <text x="44" y="289" font-size="11.5" font-weight="700" fill="#8a4a1f">④ 化难为易</text>
+  <text x="210" y="289" font-size="10.2" fill="#3b352c">一步「题目 → 答案」是少见的长变换；拆成算术、代入、检查这些训练里见过的短操作</text>
+
+  <rect x="24" y="318" width="812" height="52" rx="9" fill="#f3ecf9" stroke="#d6c5e8"/>
+  <text x="44" y="349" font-size="11.5" font-weight="700" fill="#5b4a7a">⑤ 多了纠错点</text>
+  <text x="210" y="349" font-size="10.2" fill="#3b352c">生成不是一次定稿，后面的 token 能挽回前面的错（过头 = 反复自我怀疑）</text>
+
+  <rect x="24" y="388" width="812" height="78" rx="9" fill="#fbf1e6" stroke="#e8cda9"/>
+  <text x="44" y="412" font-size="10.8" font-weight="700" fill="#8a4a1f">它补不了什么：</text>
+  <text x="44" y="436" font-size="9.8" fill="#3b352c">缺信息 → 该检索 / 用工具（想再久也是编）；简单题 → 一次映射就够；不可验证的开放题 → 思考容易变事后合理化。</text>
+</svg>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="400" viewBox="0 0 860 400" role="img" aria-label="在 dsh 里：思考怎么开、怎么发、怎么回放">
+  <defs>
+    <marker id="mArrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#b9a98a"/></marker>
+  </defs>
+  <style>text{font-family:"PingFang SC","Microsoft YaHei","Noto Sans SC","Hiragino Sans GB",sans-serif}</style>
+  <rect x="0" y="0" width="860" height="400" rx="16" fill="#fbf8f1"/>
+  <text x="24" y="36" font-size="19" font-weight="700" fill="#1c1812">在 dsh 里：思考怎么开、怎么发、怎么回放</text>
+  <text x="24" y="58" font-size="11" fill="#6e6557">dsh-llm-deepseek 把思考做成配置项：一个旋钮 off / low / high / max（默认 high）</text>
+
+  <rect x="24" y="78" width="250" height="122" rx="9" fill="#e9f0fb" stroke="#bccbe8"/>
+  <text x="40" y="100" font-size="11" font-weight="700" fill="#3a5580">① 配置</text>
+  <text x="40" y="122" font-size="9.2" fill="#3b352c">reasoningEffort：</text>
+  <text x="40" y="139" font-size="9.2" fill="#3b352c">off / low / high / max，默认 high</text>
+  <text x="40" y="157" font-size="9.2" fill="#3b352c">thinking: disabled（部署策略）</text>
+  <text x="40" y="175" font-size="9.2" fill="#3b352c">→ 整个部署锁成 off，谁调都没用</text>
+
+  <line x1="278" y1="140" x2="296" y2="140" stroke="#b9a98a" stroke-width="1.3" marker-end="url(#mArrow)"/>
+
+  <rect x="302" y="78" width="250" height="122" rx="9" fill="#f3ecf9" stroke="#d6c5e8"/>
+  <text x="318" y="100" font-size="11" font-weight="700" fill="#5b4a7a">② 适配器</text>
+  <text x="318" y="122" font-size="9.2" fill="#3b352c">dsh-llm-deepseek</text>
+  <text x="318" y="140" font-size="9.2" fill="#3b352c">按强度递进公布 efforts 和选择指引；</text>
+  <text x="318" y="158" font-size="9.2" fill="#3b352c">调用方可以逐次切换强度；</text>
+  <text x="318" y="176" font-size="9.2" fill="#3b352c">回放元数据保留模型与思考签名。</text>
+
+  <line x1="556" y1="140" x2="574" y2="140" stroke="#b9a98a" stroke-width="1.3" marker-end="url(#mArrow)"/>
+
+  <rect x="580" y="78" width="256" height="122" rx="9" fill="#fbf1e6" stroke="#e8cda9"/>
+  <text x="596" y="100" font-size="11" font-weight="700" fill="#8a4a1f">③ 发给 DeepSeek API</text>
+  <text x="596" y="122" font-size="9" fill="#3b352c">off → thinking.type: disabled</text>
+  <text x="596" y="140" font-size="8.6" fill="#3b352c">low / high / max → output_config.effort</text>
+  <text x="596" y="160" font-size="9" fill="#3b352c">开了思考时：temperature 被忽略</text>
+  <text x="596" y="176" font-size="8.8" fill="#6e6557">（DeepSeek 接受参数，但不用它的值）</text>
+
+  <text x="24" y="222" font-size="10" font-weight="700" fill="#1c1812">回来的路：流式（SSE）里先到思考段、再到答案段；下一轮怎么回放——</text>
+
+  <rect x="24" y="234" width="400" height="82" rx="9" fill="#e9f4e3" stroke="#bfd9b1"/>
+  <text x="40" y="256" font-size="10.6" font-weight="700" fill="#2f6b3f">④ 回放：思考块 + 签名一起进历史</text>
+  <text x="40" y="276" font-size="9.2" fill="#3b352c">每轮都把推理内容原样传回（不管有没有调工具）</text>
+  <text x="40" y="293" font-size="9.2" fill="#3b352c">签名无效只告警并省略，不丢文本和历史</text>
+
+  <rect x="436" y="234" width="400" height="82" rx="9" fill="#f4efe4" stroke="#d9cfba"/>
+  <text x="452" y="256" font-size="10.6" font-weight="700" fill="#5a4a2e">计数：dsh-token-meter</text>
+  <text x="452" y="276" font-size="9.2" fill="#3b352c">reasoning 是可选汇总项——所有参与尝试都上报才计入</text>
+  <text x="452" y="293" font-size="9.2" fill="#3b352c">上一轮的思考，下一轮会变成输入再算一次钱</text>
+
+  <rect x="24" y="330" width="812" height="44" rx="8" fill="#f4efe4" stroke="#d9cfba"/>
+  <text x="430" y="357" font-size="10.4" font-weight="600" fill="#1c1812" text-anchor="middle">所以：档位不只影响这一次的输出账单——想得越长，下一轮要带的输入也越长。</text>
+</svg>

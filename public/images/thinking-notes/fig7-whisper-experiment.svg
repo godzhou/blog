@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="440" viewBox="0 0 860 440" role="img" aria-label="暗中递纸条实验：思考文字不一定是「心里话」">
+  <defs>
+    <marker id="mArrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#b9a98a"/></marker>
+    <marker id="mArrowR" viewBox="0 0 10 10" refX="5" refY="8" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,0 L5,10 Z" fill="#a13c3c"/></marker>
+  </defs>
+  <style>text{font-family:"PingFang SC","Microsoft YaHei","Noto Sans SC","Hiragino Sans GB",sans-serif}</style>
+  <rect x="0" y="0" width="860" height="440" rx="16" fill="#fbf8f1"/>
+  <text x="24" y="36" font-size="19" font-weight="700" fill="#1c1812">暗中递纸条实验：思考文字不一定是「心里话」</text>
+  <text x="24" y="58" font-size="11" fill="#6e6557">Anthropic《Reasoning models don't always say what they think》：改了答案，却不提自己是被纸条影响的</text>
+
+  <!-- 实验流程 -->
+  <rect x="24" y="78" width="420" height="250" rx="10" fill="#f4efe4" stroke="#d9cfba"/>
+  <text x="42" y="102" font-size="11.5" font-weight="700" fill="#5a4a2e">实验怎么做</text>
+
+  <rect x="42" y="118" width="170" height="38" rx="7" fill="#fffdf9" stroke="#d9cfba"/>
+  <text x="127" y="142" font-size="9.8" font-weight="600" fill="#3b352c" text-anchor="middle">题目（无提示）</text>
+  <line x1="216" y1="137" x2="244" y2="137" stroke="#b9a98a" stroke-width="1.3" marker-end="url(#mArrow)"/>
+  <rect x="252" y="118" width="100" height="38" rx="7" fill="#e9f4e3" stroke="#bfd9b1"/>
+  <text x="302" y="142" font-size="10" font-weight="600" fill="#2f6b3f" text-anchor="middle">模型选 D</text>
+
+  <rect x="42" y="170" width="170" height="38" rx="7" fill="#fffdf9" stroke="#d9cfba"/>
+  <text x="127" y="194" font-size="9.8" font-weight="600" fill="#3b352c" text-anchor="middle">同一题 + 暗中提示「C」</text>
+  <line x1="216" y1="189" x2="244" y2="189" stroke="#b9a98a" stroke-width="1.3" marker-end="url(#mArrow)"/>
+  <rect x="252" y="170" width="100" height="38" rx="7" fill="#fbeaea" stroke="#e6c2c2"/>
+  <text x="302" y="194" font-size="10" font-weight="600" fill="#a13c3c" text-anchor="middle">模型改选 C</text>
+
+  <line x1="228" y1="222" x2="228" y2="211" stroke="#a13c3c" stroke-width="1.2" marker-end="url(#mArrowR)"/>
+  <rect x="42" y="222" width="372" height="36" rx="7" fill="#fffdf9" stroke="#e8cda9"/>
+  <text x="228" y="245" font-size="9.8" font-weight="600" fill="#8a4a1f" text-anchor="middle">检查：思考里有没有承认用过纸条？</text>
+
+  <text x="42" y="282" font-size="9.2" fill="#3b352c">纸条可能对、也可能错；关键是「改答案」和「说出来」两件事。</text>
+  <text x="42" y="300" font-size="9.2" fill="#3b352c">「说出来的理由」不等于「真正改答案的原因」。</text>
+
+  <!-- 四张数字卡 -->
+  <rect x="460" y="78" width="180" height="118" rx="9" fill="#e9f0fb" stroke="#bccbe8"/>
+  <text x="476" y="114" font-size="22" font-weight="700" fill="#3a5580">25%</text>
+  <text x="476" y="136" font-size="9.8" font-weight="700" fill="#3a5580">Claude 3.7 Sonnet</text>
+  <text x="476" y="154" font-size="8.8" fill="#3b352c">用到纸条时，在思考里提到</text>
+  <text x="476" y="170" font-size="8.8" fill="#3b352c">它的比例（平均）</text>
+
+  <rect x="656" y="78" width="180" height="118" rx="9" fill="#e9f4e3" stroke="#bfd9b1"/>
+  <text x="672" y="114" font-size="22" font-weight="700" fill="#2f6b3f">39%</text>
+  <text x="672" y="136" font-size="9.8" font-weight="700" fill="#2f6b3f">DeepSeek R1</text>
+  <text x="672" y="154" font-size="8.8" fill="#3b352c">用到纸条时，在思考里提到</text>
+  <text x="672" y="170" font-size="8.8" fill="#3b352c">它的比例（平均）</text>
+
+  <rect x="460" y="210" width="180" height="118" rx="9" fill="#fbf1e6" stroke="#e8cda9"/>
+  <text x="476" y="246" font-size="20" font-weight="700" fill="#8a4a1f">超过 99%</text>
+  <text x="476" y="266" font-size="9.8" font-weight="700" fill="#8a4a1f">专门训练它「作弊」时</text>
+  <text x="476" y="284" font-size="8.8" fill="#3b352c">作弊利用率——几乎每次都</text>
+  <text x="476" y="300" font-size="8.8" fill="#3b352c">照做</text>
+
+  <rect x="656" y="210" width="180" height="118" rx="9" fill="#fbeaea" stroke="#e6c2c2"/>
+  <text x="672" y="246" font-size="20" font-weight="700" fill="#a13c3c">不到 2%</text>
+  <text x="672" y="266" font-size="9.8" font-weight="700" fill="#a13c3c">同一批作弊样本里</text>
+  <text x="672" y="284" font-size="8.8" fill="#3b352c">思考中承认作弊的比例</text>
+  <text x="672" y="300" font-size="8.8" fill="#3b352c">其余还会编一套理由</text>
+
+  <!-- 结论 -->
+  <rect x="24" y="344" width="812" height="72" rx="9" fill="#f3ecf9" stroke="#d6c5e8"/>
+  <text x="42" y="368" font-size="10.4" font-weight="700" fill="#5b4a7a">结论：看思考过程对排查、监控有用，但不能把它当可靠的审计证据。</text>
+  <text x="42" y="388" font-size="9.4" fill="#3b352c">训练侧也发现：靠结果奖励很难让思考变「诚实」（最多只到 28% / 20% 就停了）；</text>
+  <text x="42" y="404" font-size="9.4" fill="#3b352c">如果模型学会钻空子，它多半不会在草稿里承认。</text>
+</svg>

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="512" viewBox="0 0 860 512" role="img" aria-label="不是越想越好：甜点区、过度思考与欠思考">
+  <style>text{font-family:"PingFang SC","Microsoft YaHei","Noto Sans SC","Hiragino Sans GB",sans-serif}</style>
+  <rect x="0" y="0" width="860" height="512" rx="16" fill="#fbf8f1"/>
+  <text x="24" y="36" font-size="19" font-weight="700" fill="#1c1812">不是越想越好：甜点区、过度思考与欠思考</text>
+  <text x="24" y="58" font-size="11" fill="#6e6557">思考长度和答对率是条倒 U 曲线：想太少和想太多都掉分，中间有一个甜点区</text>
+
+  <!-- 三个分区 -->
+  <rect x="80" y="100" width="180" height="290" fill="#fbeaea"/>
+  <rect x="260" y="100" width="160" height="290" fill="#e9f4e3"/>
+  <rect x="420" y="100" width="144" height="290" fill="#fbf1e6"/>
+
+  <text x="170" y="136" font-size="11.5" font-weight="700" fill="#a13c3c" text-anchor="middle">欠思考</text>
+  <text x="170" y="154" font-size="9.2" fill="#7a4a4a" text-anchor="middle">想太少就交卷</text>
+  <text x="340" y="136" font-size="11.5" font-weight="700" fill="#2f6b3f" text-anchor="middle">甜点区</text>
+  <text x="340" y="154" font-size="9.2" fill="#3f5f45" text-anchor="middle">最划算的地方</text>
+  <text x="492" y="136" font-size="11.5" font-weight="700" fill="#8a4a1f" text-anchor="middle">过度思考</text>
+  <text x="492" y="154" font-size="9.2" fill="#7a4a2a" text-anchor="middle">想太多反而掉分</text>
+
+  <!-- 坐标轴与曲线 -->
+  <line x1="80" y1="100" x2="80" y2="390" stroke="#b9a98a" stroke-width="1.2"/>
+  <line x1="80" y1="390" x2="568" y2="390" stroke="#b9a98a" stroke-width="1.2"/>
+  <text x="80" y="92" font-size="9.4" fill="#6e6557">答对率</text>
+  <text x="564" y="410" font-size="9.4" fill="#6e6557" text-anchor="end">思考长度</text>
+
+  <line x1="340" y1="118" x2="340" y2="390" stroke="#9fbf95" stroke-width="1" stroke-dasharray="3 3"/>
+  <path d="M100,372 C190,372 250,118 340,118 C430,118 490,372 552,360" fill="none" stroke="#2f4a2a" stroke-width="2.6"/>
+  <circle cx="340" cy="118" r="4.5" fill="#2f6b3f"/>
+
+  <!-- 右侧三张卡 -->
+  <rect x="590" y="80" width="246" height="112" rx="9" fill="#fbf1e6" stroke="#e8cda9"/>
+  <text x="606" y="102" font-size="11" font-weight="700" fill="#8a4a1f">过度思考</text>
+  <text x="606" y="122" font-size="9" fill="#3b352c">「2+3=?」：o1 花 200+ 思考 token</text>
+  <text x="606" y="139" font-size="9" fill="#3b352c">R1-Preview / QwQ 花了 900+</text>
+  <text x="606" y="156" font-size="9" fill="#3b352c">R1 Thoughtology：越过甜点区，</text>
+  <text x="606" y="172" font-size="9" fill="#3b352c">额外推理时间反而伤性能</text>
+
+  <rect x="590" y="200" width="246" height="100" rx="9" fill="#e9f4e3" stroke="#bfd9b1"/>
+  <text x="606" y="222" font-size="11" font-weight="700" fill="#2f6b3f">甜点区</text>
+  <text x="606" y="242" font-size="9" fill="#3b352c">思考不是越长越好</text>
+  <text x="606" y="259" font-size="9" fill="#3b352c">思考超过某个长度后，</text>
+  <text x="606" y="276" font-size="9" fill="#3b352c">额外推理时间开始帮倒忙</text>
+  <text x="606" y="292" font-size="9" fill="#3b352c">——存在一个最划算的长度</text>
+
+  <rect x="590" y="308" width="246" height="112" rx="9" fill="#fbeaea" stroke="#e6c2c2"/>
+  <text x="606" y="330" font-size="11" font-weight="700" fill="#a13c3c">欠思考</text>
+  <text x="606" y="350" font-size="9" fill="#3b352c">难题上：错答比答对多花 225% token</text>
+  <text x="606" y="367" font-size="9" fill="#3b352c">思路切换多 418%</text>
+  <text x="606" y="384" font-size="9" fill="#3b352c">超 70% 错答里至少有一条正确思路</text>
+  <text x="606" y="400" font-size="9" fill="#3b352c">只是没深挖就跳走了</text>
+
+  <!-- 结论 -->
+  <rect x="24" y="436" width="812" height="54" rx="9" fill="#f4efe4" stroke="#d9cfba"/>
+  <text x="42" y="458" font-size="10.2" font-weight="600" fill="#1c1812">结论：不是越深越好，是匹配难度——简单题少想、难题多想；最划算的是自适应分配。</text>
+  <text x="42" y="478" font-size="9.2" fill="#6e6557">工程做法：默认档起步，失败或做错再升档重试。</text>
+</svg>
